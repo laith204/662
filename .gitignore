@@ -1,0 +1,63 @@
+# Zephyr, sysbuild, CMake, and Ninja outputs
+build*/
+cmake-build*/
+/IEEE802_15_4SendReceive/OzturkLab/
+CMakeFiles/
+CMakeCache.txt
+CMakeCache.tmp
+CMakeCache.txt.tmp
+cmake_install.cmake
+compile_commands.json
+build.ninja
+.ninja_deps
+.ninja_log
+.vscode-nrf-connect*.json
+
+# Install SDKs/toolchains outside this repository; do not re-add archives.
+/ncs/
+/sdk/
+/toolchains/
+/zips/
+/exe/
+*.zip
+*.tar
+*.tar.gz
+*.tar.xz
+*.tar.bz2
+*.tgz
+*.7z
+*.rar
+*.exe
+*.msi
+*.dmg
+*.pkg
+*.part-*
+
+# Generated test records and firmware images (keep bundled sniffer firmware).
+/docs/test_results/
+*.elf
+*.bin
+*.map
+*.hex
+!/nRF-Sniffer-for-802.15.4/nrf802154_sniffer/*.hex
+
+# macOS metadata
+__MACOSX/
+.DS_Store
+._*
+
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local captures and logs; force-add selected assignment evidence deliberately.
+*.log
+*.pcap
+*.pcapng
+*.jsonl
+
+v3.4.0/
+.vscode/
