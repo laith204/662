@@ -154,8 +154,8 @@ static void print_tree_line(struct node *node, const struct address_record *reco
 }
 
 /* Every few seconds print a summary, one NETWORK line per cluster, and one
- * TREE line per board (network 1 and every other cluster), so the logs (and
- * gui) always show the whole tree as the root sees it.
+ * TREE line per board (network 1 and every other cluster), so the logs
+ * always show the whole tree as the root sees it.
  */
 void root_status_tick(struct node *node)
 {
@@ -276,7 +276,7 @@ static void clusterhead_member_heard(struct node *node, const struct message *me
 int on_data(struct node *node, const struct message *message, const struct node_rx *rx)
 {
     if (!is_registered(node) || message->destination != ROOT_ADDRESS ||
-        !message_node_address_valid(message->source) || message->assigned != message->source) {
+        !message_node_address_valid(message->source)) {
         return -EINVAL;
     }
     if (node->role != ROLE_ROOT) {
@@ -285,6 +285,9 @@ int on_data(struct node *node, const struct message *message, const struct node_
         }
         if (ADDRESS_NODE(message->source) == CLUSTERHEAD_NODE && came_from(rx, message->source)) {
             clusterhead_confirmed(node, message); /* In case its JOIN_ACK was lost. */
+        }
+        if (node->repairing) {
+            return -ENETUNREACH; /* No parent until the repair finds one. */
         }
         return forward_message(node, message, node->parent);
     }

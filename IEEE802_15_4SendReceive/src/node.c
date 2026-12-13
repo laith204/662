@@ -1,5 +1,6 @@
 /* The protocol core: start-up, the two entry points (node_tick and
- * node_receive), and helpers every phase uses (sending, state changes, rejoin).
+ * node_receive), and helpers every phase uses (sending, state changes,
+ * rejoin, and local repair of a cluster head that lost its parent).
  */
 
 #include "node_internal.h"
@@ -86,6 +87,7 @@ struct message new_message(struct node *node, enum message_type type)
     message.uid = node->uid;
     message.session = node->session;
     message.status = MESSAGE_OK;
+    message.link_rssi = MESSAGE_RSSI_NONE;
     return message;
 }
 
@@ -108,8 +110,8 @@ int16_t listening_power(const struct node *node)
 }
 
 /* Pick the transmit power, encode, send, and log the message.
- *   PROBE            -> the current sweep power;
- *   to our parent    -> the uplink power chosen by the sweep;
+ *   PROBE            -> full power (NODE_PROBE_POWER_DBM);
+ *   to our parent    -> the uplink power worked out from the path loss;
  *   probe reply      -> as loud as the probe, but at least the listening power;
  *   everything else  -> the listening power (normal, or loud for a far child).
  * The packet records the power it was sent at, then the radio goes back to the
@@ -119,31 +121,28 @@ int16_t listening_power(const struct node *node)
  */
 int send_message(struct node *node, const struct message *message, uint16_t mac_destination)
 {
-    static const int16_t powers[] = NODE_DISCOVERY_POWERS_DBM;
-    uint8_t data[MESSAGE_WIRE_SIZE];
+    uint8_t data[MESSAGE_MAX_SIZE];
     bool to_parent = node->role == ROLE_NODE && mac_destination == node->parent &&
                      node->parent != UNASSIGNED_ADDRESS;
     bool probe_reply = message->type == MESSAGE_HEARTBEAT &&
-                       message->destination == UNASSIGNED_ADDRESS;
+                       (message->flags & MESSAGE_FLAG_PROBE_REPLY) != 0;
     int16_t listen = listening_power(node);
     int16_t power = listen;
     struct message copy = *message;
     int ret;
 
     if (message->type == MESSAGE_PROBE) {
-        power = powers[node->power_index];
+        power = NODE_PROBE_POWER_DBM;
     } else if (to_parent) {
         power = node->uplink_power_dbm;
     } else if (probe_reply && message->tx_dbm > power) {
         power = message->tx_dbm;
     }
     copy.tx_dbm = (int8_t)power;
-    ret = message_encode(&copy, data, sizeof(data));
+    int size = message_encode(&copy, data, sizeof(data));
+    ret = size < 0 ? size : platform_set_tx_power(node, power);
     if (ret == 0) {
-        ret = platform_set_tx_power(node, power);
-    }
-    if (ret == 0) {
-        ret = platform_send(node, data, sizeof(data), mac_destination);
+        ret = platform_send(node, data, (size_t)size, mac_destination);
     }
     if (power != listen) {
         (void)platform_set_tx_power(node, listen);
@@ -196,22 +195,77 @@ int change_address(struct node *node, uint16_t address)
     return ret;
 }
 
-/* Forget the parent and address and start discovery from scratch. */
+/* Forget the parent and address and start discovery from scratch.
+ * If we were registered, our old children still think we are their parent
+ * for up to NODE_PARENT_TIMEOUT_MS; we wait that long (plus two heartbeats,
+ * so they can tell their own children) before listening, and ignore any
+ * neighbor whose parent is our old address, so we never pick our own subtree.
+ */
 void rejoin(struct node *node, const char *reason)
 {
+    bool was_registered = is_registered(node);
+
     node_log(node, "REJOIN reason=%s old_address=0x%04x", reason, (unsigned int)node->address);
+    if (was_registered) {
+        node->old_address = node->address;
+    }
     set_state(node, NODE_UNREGISTERED);
     node->parent = UNASSIGNED_ADDRESS;
     node->hop = 0xff;
+    node->connected = false;
+    node->repairing = false;
     node->send_failures = 0;
-    node->discovery_end_ms = 0;
+    node->listen_end_ms = 0;
+    node->empty_windows = 0;
     node->uplink_power_dbm = IEEE802154_TX_POWER_DBM;
     memset(node->routes, 0, sizeof(node->routes));
     memset(node->network_routes, 0, sizeof(node->network_routes));
     memset(node->replies, 0, sizeof(node->replies));
     address_init(&node->pool, 0); /* A cluster head's members must join again too. */
     (void)change_address(node, UNASSIGNED_ADDRESS);
-    node->next_probe_ms = node->now_ms + 100u + jitter(node, 300);
+    node->next_listen_ms = node->now_ms + 100u + jitter(node, 300) +
+                           (was_registered ? NODE_PARENT_TIMEOUT_MS + 2u * NODE_HEARTBEAT_MS : 0u);
+}
+
+/* Our parent is gone (no heartbeats, no radio ACKs, or it rebooted).
+ * A member's addresses come from its parent (its cluster head), so it must
+ * join again. A cluster head (not the root) keeps its network and members and
+ * looks for a new parent: local repair. Its heartbeats say "not connected"
+ * meanwhile, so its own subtree is never picked.
+ */
+void parent_lost(struct node *node, const char *reason)
+{
+    if (!is_clusterhead(node) || node->role == ROLE_ROOT) {
+        rejoin(node, reason);
+        return;
+    }
+    node_log(node, "REPAIR_START reason=%s network=%u old_parent=%u:%u", reason,
+             (unsigned int)ADDRESS_NETWORK(node->address), node->parent >> 8,
+             node->parent & 0xffu);
+    node->repairing = true;
+    node->connected = false;
+    node->empty_windows = 0;
+    node->send_failures = 0;
+    node->next_heartbeat_ms = node->now_ms; /* Tell our members right away. */
+    discovery_start(node);
+}
+
+/* Repair found a new parent (discovery.c already set parent, hop and power).
+ * No handshake is needed: we keep our address. Our next DATA names the new
+ * parent, which makes it a ROUTER and tells the root where network N is now.
+ */
+void repair_done(struct node *node)
+{
+    node_log(node, "REPAIRED network=%u parent=%u:%u hop=%u uplink_dbm=%d",
+             (unsigned int)ADDRESS_NETWORK(node->address), node->parent >> 8,
+             node->parent & 0xffu, (unsigned int)node->hop, (int)node->uplink_power_dbm);
+    node->repairing = false;
+    node->connected = true;
+    node->send_failures = 0;
+    node->parent_seen_ms = node->now_ms;
+    node->parent_session = 0; /* Learned from the new parent's next heartbeat. */
+    node->next_heartbeat_ms = node->now_ms;
+    node->next_data_ms = node->now_ms;
 }
 
 int node_init(struct node *node, enum node_role role, uint64_t uid,
@@ -229,6 +283,8 @@ int node_init(struct node *node, enum node_role role, uint64_t uid,
     node->control_sequence = 1;
     node->data_sequence = 1;
     node->transaction = 1;
+    node->old_address = UNASSIGNED_ADDRESS;
+    node->refused_parent = UNASSIGNED_ADDRESS;
     node->uplink_power_dbm = IEEE802154_TX_POWER_DBM;
     address_init(&node->pool, 0);
 
@@ -239,13 +295,14 @@ int node_init(struct node *node, enum node_role role, uint64_t uid,
         node->address = ROOT_ADDRESS;
         node->parent = ROOT_ADDRESS;
         node->hop = 0;
+        node->connected = true;
         node->next_heartbeat_ms = now_ms;
     } else {
         node->state = NODE_UNREGISTERED;
         node->address = UNASSIGNED_ADDRESS;
         node->parent = UNASSIGNED_ADDRESS;
         node->hop = 0xff;
-        node->next_probe_ms = now_ms + jitter(node, 200);
+        node->next_listen_ms = now_ms + jitter(node, 1000); /* Spread out boards powered together. */
     }
     node_log(node, "START role=%s state=%s address=%u:%u uid=%016llx session=%u",
              role == ROLE_ROOT ? "ROOT" : "NODE", node_state_name(node->state),
@@ -279,10 +336,10 @@ void node_tick(struct node *node, uint64_t now_ms)
 
     switch (node->state) {
     case NODE_UNREGISTERED:
-        if (now_ms >= node->next_probe_ms) {
+        if (now_ms >= node->next_listen_ms) {
             if (node->address != UNASSIGNED_ADDRESS &&
                 change_address(node, UNASSIGNED_ADDRESS) != 0) {
-                node->next_probe_ms = now_ms + NODE_PROBE_INTERVAL_MS;
+                node->next_listen_ms = now_ms + NODE_LISTEN_MS;
                 break;
             }
             set_state(node, NODE_PROBING);
@@ -298,17 +355,23 @@ void node_tick(struct node *node, uint64_t now_ms)
     case NODE_REGISTERED:
     case NODE_ROUTER:
     case NODE_CLUSTERHEAD:
-        if (node->send_failures >= NODE_SEND_FAILURE_LIMIT) {
-            rejoin(node, "parent stopped acknowledging");
+        if (node->repairing) {
+            discovery_tick(node);   /* Listening for a new parent. */
+        } else if (node->send_failures >= NODE_SEND_FAILURE_LIMIT) {
+            parent_lost(node, "parent stopped acknowledging");
         } else if (now_ms - node->parent_seen_ms >= NODE_PARENT_TIMEOUT_MS) {
-            rejoin(node, "no heartbeat from parent");
-        } else {
-            if (node->state == NODE_CLUSTERHEAD) {
-                clusterhead_join_tick(node); /* Our own members' joins. */
-                clusterhead_data_tick(node);
-            }
-            heartbeat_tick(node);
-            data_tick(node);
+            parent_lost(node, "no heartbeat from parent");
+        }
+        if (!is_registered(node)) {
+            break;                  /* Repair gave up: now UNREGISTERED. */
+        }
+        if (node->state == NODE_CLUSTERHEAD) {
+            clusterhead_join_tick(node); /* Our own members' joins. */
+            clusterhead_data_tick(node);
+        }
+        heartbeat_tick(node);
+        if (!node->repairing) {
+            data_tick(node);        /* No parent to send it to while repairing. */
         }
         break;
     }
@@ -332,7 +395,7 @@ int node_receive(struct node *node, const uint8_t *data, size_t length,
     }
     node_log(node,
              "RX type=%s src=%u:%u dst=%u:%u assigned=%u:%u parent=%u:%u "
-             "seq=%u txn=%u state=%s uid=%016llx flags=%u rssi=%d rssi_valid=%u",
+             "seq=%u txn=%u state=%s uid=%016llx flags=%u tx_dbm=%d rssi=%d rssi_valid=%u",
              message_type_name(message.type),
              message.source >> 8, message.source & 0xffu,
              message.destination >> 8, message.destination & 0xffu,
@@ -340,7 +403,8 @@ int node_receive(struct node *node, const uint8_t *data, size_t length,
              message.parent >> 8, message.parent & 0xffu,
              (unsigned int)message.sequence, (unsigned int)message.transaction,
              node_state_name(node->state), (unsigned long long)message.uid,
-             (unsigned int)message.flags, (int)rx->rssi, rx->rssi_available ? 1u : 0u);
+             (unsigned int)message.flags, (int)message.tx_dbm, (int)rx->rssi,
+             rx->rssi_available ? 1u : 0u);
 
     /* A child of ours sending louder than normal needs us that loud too. */
     if (message.parent == node->address && message.tx_dbm > IEEE802154_TX_POWER_DBM &&

@@ -2,16 +2,18 @@
  *
  * State machine (ordinary nodes; the root is always CLUSTERHEAD of network 1):
  *
- *   UNREGISTERED --probe timer--> PROBING --sweep found parent--> WAITING_FOR_JOIN_RESPONSE
- *        ^                           |                                   |
- *        |                           | no parent: keep probing           | JOIN_RESP OK
- *        |                                                               v
- *        +---- join refused / retries used up / parent lost ---- REGISTERED (member N:1..253)
- *                                                                 or CLUSTERHEAD (N:254)
+ *   UNREGISTERED --start--> PROBING --heard a parent--> WAITING_FOR_JOIN_RESPONSE
+ *        ^            (listen 4 s; probe only            |
+ *        |             if a window was empty)            | JOIN_RESP OK
+ *        |                                               v
+ *        +-- join refused / retries used up / parent lost -- REGISTERED (member N:1..253)
+ *                                                          or CLUSTERHEAD (N:254)
  *   REGISTERED --a new board joins through us, root gives it a network ID--> ROUTER
+ *   CLUSTERHEAD --parent lost--> (repair: listen for a new parent, keep the
+ *        network and members; after NODE_REPAIR_WINDOWS empty windows -> UNREGISTERED)
  *
- * Code map:  node.c       init, main dispatch, sending, rejoin
- *            discovery.c  PROBE, HEARTBEAT, power sweep, parent choice
+ * Code map:  node.c       init, main dispatch, sending, rejoin, repair
+ *            discovery.c  listening, PROBE, HEARTBEAT, parent and power choice
  *            join.c       JOIN_REQ / JOIN_RESP / JOIN_ACK (joiner, cluster head)
  *            cluster.c    NETID_REQ / NETID_RESP (router, relays, root)
  *            data.c       sensor DATA, root bookkeeping and status print
@@ -50,16 +52,19 @@ struct node_rx {
     bool rssi_available;
 };
 
-/* A neighbor heard during discovery. */
+/* A neighbor heard during one listen window. */
 struct parent_candidate {
     bool valid;
     uint16_t address;
-    uint16_t parent;
+    uint16_t parent;        /* Its parent (to avoid picking our own child). */
     uint8_t hop;
-    int16_t rssi;           /* Weaker of the two directions. */
-    bool rssi_available;
-    uint8_t power_index;    /* Lowest power level where it qualified. */
-    uint8_t reply_mask;     /* Bit n = answered probe n at this level. */
+    uint8_t flags;          /* MESSAGE_FLAG_* from its latest heartbeat. */
+    bool rssi_known;
+    int16_t loss_db;        /* Worst path loss seen: transmit power - RSSI. */
+    uint16_t first_sequence;/* Periodic heartbeat counters heard, to count losses. */
+    uint16_t last_sequence;
+    uint8_t heard;          /* Periodic heartbeats heard this window. */
+    bool probe_reply;       /* It answered our probe. */
 };
 
 /* A router remembers which joiner a NETID_REQ was for, and every node that
@@ -73,6 +78,7 @@ struct join_route {
     uint32_t session;
     uint16_t transaction;
     uint16_t next_hop;      /* Child relay, or BROADCAST for a direct (unassigned) child. */
+    int16_t request_rssi;   /* Router: RSSI of the joiner's JOIN_REQ, sent back in its JOIN_RESP. */
     uint64_t expires_ms;
 };
 
@@ -105,11 +111,8 @@ struct network_record {
 /* A probe we will answer after a short random delay (avoids collisions). */
 struct probe_reply {
     bool used;
-    uint64_t uid;
-    uint32_t session;
-    uint16_t sequence;
-    int16_t rssi;
-    bool rssi_available;
+    uint64_t uid;       /* The prober (it has no address yet). */
+    int16_t rssi;       /* What we measured on its probe (MESSAGE_RSSI_NONE if unknown). */
     int16_t power_dbm;  /* Answer as loud as the probe was. */
     uint64_t due_ms;
 };
@@ -126,17 +129,17 @@ struct node {
 
     /* Counters */
     uint16_t control_sequence;  /* Sequence for control messages. */
-    uint16_t probe_sequence;    /* Sequence of the latest probe (replies must echo it). */
+    uint16_t heartbeat_sequence;/* Periodic heartbeats only, so listeners can count losses. */
     uint16_t transaction;       /* Join attempt number; same for every retry. */
     uint16_t data_sequence;     /* Sensor sample number. */
 
-    /* Discovery */
-    uint8_t power_index;        /* Current level in the sweep. */
-    uint8_t probes_at_power;
-    uint64_t next_probe_ms;
-    uint64_t discovery_end_ms;  /* 0 = no reply window open. */
-    struct parent_candidate best;
-    struct parent_candidate heard[NODE_CANDIDATE_CAPACITY]; /* This power level only. */
+    /* Discovery (and repair) */
+    uint64_t next_listen_ms;    /* UNREGISTERED: when to start listening. */
+    uint64_t listen_end_ms;     /* 0 = not listening. */
+    uint8_t empty_windows;      /* Windows in a row with no usable parent. */
+    uint16_t old_address;       /* Our address before a rejoin: ignore its children. */
+    uint16_t refused_parent;    /* Refused our join: skipped at the next parent choice. */
+    struct parent_candidate heard[NODE_CANDIDATE_CAPACITY]; /* This window only. */
     int16_t uplink_power_dbm;   /* Power used for sends to the parent. */
     int16_t loud_child_dbm;     /* A far child needs us this loud... */
     uint64_t loud_child_until_ms; /* ...until this time (refreshed by its packets). */
@@ -146,6 +149,8 @@ struct node {
     uint64_t join_deadline_ms;
 
     /* Registered */
+    bool connected;             /* We have a path to the root (sent in our heartbeats). */
+    bool repairing;             /* Cluster head looking for a new parent (listen_end_ms set). */
     uint8_t send_failures;      /* Consecutive sends to the parent with no radio ACK. */
     uint64_t parent_seen_ms;
     uint32_t parent_session;    /* Parent's session and join number, from its heartbeat. */

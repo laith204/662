@@ -35,6 +35,7 @@ struct address_record {
     uint64_t deadline_ms;     /* PENDING: give up on the ACK. ACTIVE: no DATA since. */
     uint64_t next_response_ms;/* When to resend the JOIN_RESP while PENDING. */
     uint8_t responses;        /* How many JOIN_RESPs were sent. */
+    int16_t request_rssi;     /* RSSI of its JOIN_REQ, sent back in the JOIN_RESP. */
     uint16_t expected_sequence; /* Next DATA sample number the root expects. */
     uint32_t received;        /* DATA samples received. */
     uint32_t missing;         /* DATA samples that never arrived. */

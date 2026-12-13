@@ -1,4 +1,5 @@
-/* The application packet: message types, addresses, and the 37-byte format.
+/* The application packet: message types, addresses, and the wire format
+ * (a 12-byte common header plus a body that depends on the type).
  * Every board uses message_encode()/message_decode() so all of them agree on
  * the same byte layout. The full table is in docs/PROTOCOL.md.
  */
@@ -29,9 +30,14 @@ enum message_status {
     MESSAGE_INVALID_PARENT = 2,    /* The parent named in the request cannot be used. */
 };
 
-/* Flag bits. */
-#define MESSAGE_FLAG_RSSI_VALID 1    /* link_rssi holds a real measurement. */
-#define MESSAGE_FLAG_ADVERTISEMENT 2 /* Periodic parent broadcast, not a probe reply. */
+/* HEARTBEAT flag bits. */
+#define MESSAGE_FLAG_ACCEPTING 1   /* A joiner may pick us: a cluster head with room, or a member. */
+#define MESSAGE_FLAG_CONNECTED 2   /* We have a working path to the root. */
+#define MESSAGE_FLAG_PROBE_REPLY 4 /* Answer to one PROBE (adds the prober's uid and its RSSI). */
+#define MESSAGE_FLAG_ALL (MESSAGE_FLAG_ACCEPTING | MESSAGE_FLAG_CONNECTED | MESSAGE_FLAG_PROBE_REPLY)
+
+/* link_rssi value that means "not measured". */
+#define MESSAGE_RSSI_NONE 127
 
 /* Address = network:node packed into 16 bits, e.g. 1:254 is 0x01FE.
  * Node 254 of every network is its cluster head: 1:254 is the root (cluster
@@ -48,30 +54,42 @@ enum message_status {
 #define BROADCAST_ADDRESS 0xffffu  /* 255:255 */
 #define UNASSIGNED_ADDRESS 0xfffeu /* 255:254, used before the root assigns one. */
 
-#define MESSAGE_PROTOCOL_VERSION 4
-#define MESSAGE_WIRE_SIZE 37
+#define MESSAGE_PROTOCOL_VERSION 5
+#define MESSAGE_HEADER_SIZE 12
+#define MESSAGE_MAX_SIZE 31   /* Largest packet (HEARTBEAT probe reply, JOIN_RESP, DATA). */
 #define MESSAGE_MAX_TTL 16
 
+/* One C struct for every type keeps the protocol code simple. Only some
+ * fields travel in each type (see message.c); the decoder sets the others
+ * to 0, or to UNASSIGNED_ADDRESS for addresses.
+ *
+ * Common header (every type): type, source, destination, sequence, ttl, tx_dbm.
+ */
 struct message {
     enum message_type type;
     uint16_t source;       /* Who created the message (kept when relayed). */
     uint16_t destination;  /* Final destination (not the next radio hop). */
-    uint16_t parent;       /* Sender's parent, or the parent a joiner selected. */
-    uint16_t assigned;     /* Address given by the root / sender's own address. */
-    uint8_t hop;           /* Distance from the root (root = 0). */
+    uint16_t sequence;     /* Duplicate detection; DATA: sample number; periodic HEARTBEAT: its own counter. */
     uint8_t ttl;           /* Hops left before a relayed message is dropped. */
-    uint16_t sequence;     /* Duplicate detection; DATA uses it as the sample number. */
-    uint16_t transaction;  /* Same number on every retry of one join attempt. */
-    uint16_t value;        /* Sensor value. */
-    uint64_t uid;          /* Hardware ID of the node this message is about. */
-    uint32_t session;      /* Random number picked at boot; tells reboots apart. */
     int8_t tx_dbm;         /* Transmit power this packet was sent at (filled in by send_message). */
-    enum message_status status;
-    uint8_t flags;
-    int16_t link_rssi;     /* RSSI the replying parent measured on the probe. */
+
+    /* Body fields, depending on the type. */
+    uint16_t parent;       /* HEARTBEAT, DATA: sender's parent. JOIN_REQ: the chosen parent (= destination). */
+    uint16_t assigned;     /* JOIN_RESP: address given. NETID_RESP: the new cluster head N:254. */
+    uint8_t hop;           /* Distance from the root (root = 0) of the board the message is about. */
+    uint16_t transaction;  /* Same number on every retry of one join attempt. */
+    uint16_t value;        /* DATA: sensor value. */
+    uint64_t uid;          /* Hardware ID of the board the message is about (probe reply: the prober). */
+    uint32_t session;      /* Random number picked at boot; tells reboots apart. */
+    enum message_status status; /* JOIN_RESP, NETID_RESP. */
+    uint8_t flags;         /* HEARTBEAT: MESSAGE_FLAG_*. */
+    int16_t link_rssi;     /* Probe reply: RSSI of the probe. JOIN_RESP: RSSI of the JOIN_REQ. */
 };
 
+/* Returns the number of bytes written (> 0), or a negative error. */
 int message_encode(const struct message *message, uint8_t *buffer, size_t capacity);
+/* Wire size of a message of this type (flags matter for HEARTBEAT); 0 if unknown. */
+size_t message_size(enum message_type type, uint8_t flags);
 int message_decode(const uint8_t *buffer, size_t length, struct message *message);
 const char *message_type_name(enum message_type type);
 /* True for any address a non-root board can be given: N:1 .. N:253 (members)

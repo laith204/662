@@ -29,7 +29,6 @@ static void send_join_request(struct node *node)
 
     request.source = UNASSIGNED_ADDRESS;
     request.destination = node->parent; /* The parent answers it (or asks the root). */
-    request.assigned = UNASSIGNED_ADDRESS;
     request.sequence = node->transaction; /* Same on every retry -> root sees a duplicate. */
     node->join_attempts++;
     node->join_deadline_ms = node->now_ms + NODE_JOIN_RETRY_MS;
@@ -75,12 +74,14 @@ static void send_join_ack(struct node *node)
 static int accept_join_response(struct node *node, const struct message *message)
 {
     if (message->session != node->session || message->transaction != node->transaction ||
-        message->parent != node->parent || message->hop != node->hop) {
+        message->hop != node->hop) {
         return -EINVAL; /* Belongs to an older join attempt. */
     }
     if (message->status != MESSAGE_OK) {
-        node_log(node, "JOIN_REFUSED status=%u", (unsigned int)message->status);
+        node_log(node, "JOIN_REFUSED status=%u parent=%u:%u", (unsigned int)message->status,
+                 node->parent >> 8, node->parent & 0xffu);
         if (node->state == NODE_WAITING_FOR_JOIN_RESPONSE) {
+            node->refused_parent = node->parent; /* Skip it at the next parent choice. */
             rejoin(node, "join refused");
         }
         return -ECONNREFUSED;
@@ -105,6 +106,17 @@ static int accept_join_response(struct node *node, const struct message *message
     if (ret != 0) {
         return ret; /* Retry timer will ask again. */
     }
+    /* The parent measured our JOIN_REQ. If the uplink is weaker than the
+     * heartbeats suggested (links are not always symmetric), go louder.
+     */
+    if (message->link_rssi != MESSAGE_RSSI_NONE) {
+        int16_t needed = uplink_power_for_loss(node->uplink_power_dbm - message->link_rssi);
+        if (needed > node->uplink_power_dbm) {
+            node_log(node, "UPLINK_RAISED from_dbm=%d to_dbm=%d parent_rssi=%d",
+                     (int)node->uplink_power_dbm, (int)needed, (int)message->link_rssi);
+            node->uplink_power_dbm = needed;
+        }
+    }
     if (clusterhead) {
         address_init(&node->pool, ADDRESS_NETWORK(message->assigned));
         node_log(node, "CLUSTERHEAD network=%u address=%u:%u router=%u:%u hop=%u uid=%016llx",
@@ -117,6 +129,8 @@ static int accept_join_response(struct node *node, const struct message *message
         set_state(node, NODE_REGISTERED);
     }
     node->send_failures = 0;
+    node->connected = true;
+    node->old_address = UNASSIGNED_ADDRESS;
     node->parent_seen_ms = node->now_ms;
     node->parent_session = 0; /* Learned from the parent's next heartbeat. */
     node->data_sequence = 1;
@@ -171,9 +185,9 @@ static void send_join_response(struct node *node, struct address_record *record)
     struct message response = new_message(node, MESSAGE_JOIN_RESP);
 
     response.destination = record->address;
-    response.parent = record->parent;
     response.assigned = record->address;
     response.hop = record->hop;
+    response.link_rssi = record->request_rssi; /* So the joiner can check its uplink power. */
     response.sequence = record->transaction;
     response.transaction = record->transaction;
     response.uid = record->uid;
@@ -220,7 +234,8 @@ void clusterhead_join_tick(struct node *node)
     }
 }
 
-static int give_member_address(struct node *node, const struct message *message)
+static int give_member_address(struct node *node, const struct message *message,
+                               const struct node_rx *rx)
 {
     struct address_record *record;
     bool duplicate;
@@ -233,6 +248,7 @@ static int give_member_address(struct node *node, const struct message *message)
         (void)send_join_failure(node, message, BROADCAST_ADDRESS, MESSAGE_ADDRESS_EXHAUSTED);
         return -ENOSPC;
     }
+    record->request_rssi = rx->rssi_available ? rx->rssi : MESSAGE_RSSI_NONE;
     node_log(node, "%s address=%u:%u parent=%u:%u uid=%016llx session=%u txn=%u",
              duplicate ? "DUP_JOIN" : "RESERVE",
              record->address >> 8, record->address & 0xffu,
@@ -250,20 +266,17 @@ static int give_member_address(struct node *node, const struct message *message)
  */
 int on_join_request(struct node *node, const struct message *message, const struct node_rx *rx)
 {
-    (void)rx;
     if (!is_registered(node) || message->source != UNASSIGNED_ADDRESS ||
-        message->destination != node->address || message->assigned != UNASSIGNED_ADDRESS ||
-        message->uid == node->uid) {
-        return -EINVAL;
+        message->destination != node->address || message->uid == node->uid) {
+        return -EINVAL; /* It picked someone else. */
     }
-    if (message->parent != node->address || message->hop != node->hop + 1u ||
-        message->hop > NODE_MAX_HOPS) {
-        return -EINVAL; /* It picked someone else, or its hop count is wrong. */
+    if (message->hop != node->hop + 1u || message->hop > NODE_MAX_HOPS) {
+        return -EINVAL; /* Its hop count is wrong (our hop changed since its window). */
     }
     if (is_clusterhead(node)) {
-        return give_member_address(node, message);
+        return give_member_address(node, message, rx);
     }
-    return start_new_cluster(node, message);
+    return start_new_cluster(node, message, rx);
 }
 
 int on_join_response(struct node *node, const struct message *message, const struct node_rx *rx)

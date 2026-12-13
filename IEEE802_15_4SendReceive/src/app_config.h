@@ -10,43 +10,59 @@
 #define IEEE802154_TX_POWER_DBM 0 /* Normal power: heartbeats, replies, root. */
 #endif
 
-/* ---- Power-sweep discovery ----
- * A node probes at each power, lowest first, NODE_PROBES_PER_POWER times.
- * A neighbor qualifies at a power when it answered at least
- * NODE_MIN_PROBE_REPLIES of those probes with RSSI >= NODE_MIN_DISCOVERY_RSSI_DBM
- * (at the last, loudest level the RSSI limit is not applied).
- * The sweep goes above normal power (+4, +8 dBm, the nRF52840's maximum) so a
- * far node can still join; its parent then answers it just as loud.
- * After the whole sweep the best qualified neighbor becomes the parent.
+/* ---- Listen-first discovery ----
+ * A node that needs a parent listens for NODE_LISTEN_MS. Every registered
+ * board broadcasts a HEARTBEAT about once a second, so it hears each
+ * neighbor about 4 times. A neighbor is a candidate if we heard at least
+ * NODE_MIN_HEARTBEATS of its heartbeats with at most NODE_MAX_MISSED_HEARTBEATS
+ * missing in between (heartbeats carry their own counter), i.e. 3 of 4.
+ * Only if a whole window found nobody does the node send a PROBE, at
+ * NODE_PROBE_POWER_DBM (full power) so a far node is heard; neighbors answer
+ * just as loud. Every later window starts with a probe again.
  */
-#ifndef NODE_DISCOVERY_POWERS_DBM
-#define NODE_DISCOVERY_POWERS_DBM {-20, -16, -12, -8, -4, 0, 4, 8}
+#define NODE_LISTEN_MS 4000
+#define NODE_MIN_HEARTBEATS 3
+#define NODE_MAX_MISSED_HEARTBEATS 1
+#define NODE_PROBE_POWER_DBM 8   /* The nRF52840's maximum. */
+
+/* Uplink power: no sweep, one calculation.
+ *   path loss = power the heartbeat was sent at - RSSI we heard it at
+ *   needed    = NODE_TARGET_RSSI_DBM + path loss
+ * rounded UP to the next level in NODE_TX_POWER_LEVELS_DBM (the settings we
+ * allow the radio), so the parent hears us at about -70 dBm. The JOIN_RESP
+ * carries the RSSI the parent measured on our JOIN_REQ; if that shows the
+ * uplink is worse than estimated, we go louder.
+ */
+#ifndef NODE_TX_POWER_LEVELS_DBM
+#define NODE_TX_POWER_LEVELS_DBM {-20, -16, -12, -8, -4, 0, 4, 8}
 #endif
-#ifndef NODE_PROBES_PER_POWER
-#define NODE_PROBES_PER_POWER 3
-#endif
-#ifndef NODE_MIN_PROBE_REPLIES
-#define NODE_MIN_PROBE_REPLIES 2
-#endif
+#define NODE_TARGET_RSSI_DBM (-70)
+
+/* Parent ranking (discovery.c, better_parent):
+ * - a "strong" link reaches at least NODE_MIN_DISCOVERY_RSSI_DBM at full power;
+ * - when to hop instead of taking the neighbor with fewer hops (usually the root):
+ *   its link is better than NODE_HOP_RSSI_DBM at normal power: take it;
+ *   otherwise take it unless it needs more than NODE_HOP_POWER_MARGIN_DB extra
+ *   transmit power.
+ */
 #define NODE_MIN_DISCOVERY_RSSI_DBM (-80)
-/* When to hop instead of taking the neighbor with fewer hops (usually the root):
- * - its link is better than NODE_HOP_RSSI_DBM (estimated at 0 dBm): take it;
- * - otherwise take it unless it needs more than NODE_HOP_POWER_MARGIN_DB extra
- *   transmit power. With 4 dB steps: one step more -> take it; two or more -> hop.
- */
 #ifndef NODE_HOP_RSSI_DBM
 #define NODE_HOP_RSSI_DBM (-60)
 #endif
 #ifndef NODE_HOP_POWER_MARGIN_DB
 #define NODE_HOP_POWER_MARGIN_DB 5
 #endif
-#define NODE_CANDIDATE_CAPACITY 16  /* Neighbors remembered per power level. */
-#define NODE_PROBE_INTERVAL_MS 1200 /* Time between probes (plus up to 300 ms jitter). */
-#define NODE_DISCOVERY_WINDOW_MS 350 /* How long heartbeats are accepted after a probe. */
+#define NODE_CANDIDATE_CAPACITY 16  /* Neighbors remembered during one window. */
+
+/* Local repair: a cluster head whose parent is lost keeps its network and
+ * members and listens for a new parent for up to NODE_REPAIR_WINDOWS windows;
+ * only then does it give everything up and join from scratch.
+ */
+#define NODE_REPAIR_WINDOWS 2
 
 /* ---- Joining ---- */
 #define NODE_JOIN_RETRY_MS 1000     /* Resend JOIN_REQ if no JOIN_RESP by then. */
-#define NODE_JOIN_ATTEMPTS 6        /* Then give up and probe again. */
+#define NODE_JOIN_ATTEMPTS 6        /* Then give up and listen again. */
 #define NODE_PENDING_MS 10000       /* Cluster head (or root, for a network ID) frees an un-ACKed one. */
 #define NODE_RESPONSE_RETRY_MS 1000 /* JOIN_RESP / NETID_RESP resent while waiting for ACK. */
 #define NODE_RESPONSE_ATTEMPTS 8
@@ -73,8 +89,9 @@
 
 /* ---- Clusters ----
  * A cluster head (the root, or any N:254) takes at most this many members.
- * When full it stops answering probes and refuses JOIN_REQs, so new boards
- * join through a member, which then asks the root for a new network ID.
+ * When full it clears the "accepting" flag in its heartbeats, stops answering
+ * probes and refuses JOIN_REQs, so new boards join through a member, which
+ * then asks the root for a new network ID.
  * Test 9 builds with NODE_TEST_CLUSTER_LIMIT=2.
  */
 #ifndef NODE_TEST_CLUSTER_LIMIT
@@ -88,7 +105,8 @@
 
 /* ---- Fault injection for the required tests (0 = off) ----
  * NODE_TEST_DROP_TYPE/COUNT: pretend the first COUNT sends of that type were lost.
- * NODE_TEST_INVALID_PROBES: send this many probes with a bad signature/version first.
+ * NODE_TEST_INVALID_PROBES: send this many probes with a bad signature/version first
+ *   (this build always probes, even when it already heard a parent).
  * NODE_TEST_HIDE_ROOT: ignore the root's radio so this node must use a relay.
  * NODE_TEST_CLUSTER_LIMIT: see "Clusters" above.
  */

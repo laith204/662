@@ -17,11 +17,14 @@ int send_message(struct node *node, const struct message *message, uint16_t mac_
 int forward_message(struct node *node, const struct message *message, uint16_t next_hop);
 int change_address(struct node *node, uint16_t address);
 void rejoin(struct node *node, const char *reason);
+void parent_lost(struct node *node, const char *reason);
+void repair_done(struct node *node);
 bool is_registered(const struct node *node);
 bool is_clusterhead(const struct node *node);
 bool came_from(const struct node_rx *rx, uint16_t address);
 
 /* discovery.c */
+int16_t uplink_power_for_loss(int loss_db);
 void discovery_start(struct node *node);
 void discovery_tick(struct node *node);
 void heartbeat_tick(struct node *node);
@@ -41,7 +44,8 @@ int on_join_response(struct node *node, const struct message *message, const str
 int on_join_ack(struct node *node, const struct message *message, const struct node_rx *rx);
 
 /* cluster.c */
-int start_new_cluster(struct node *node, const struct message *join_request);
+int start_new_cluster(struct node *node, const struct message *join_request,
+                      const struct node_rx *rx);
 void clusterhead_confirmed(struct node *node, const struct message *ack);
 void root_network_tick(struct node *node);
 int network_heard(struct node *node, const struct message *message);

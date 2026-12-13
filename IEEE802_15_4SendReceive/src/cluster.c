@@ -62,7 +62,8 @@ static void remember_network_route(struct node *node, uint8_t network, uint16_t 
 /* ---------- Router side (an ordinary member that got a JOIN_REQ) ---------- */
 
 /* Called by on_join_request() when we are not a cluster head. */
-int start_new_cluster(struct node *node, const struct message *join_request)
+int start_new_cluster(struct node *node, const struct message *join_request,
+                      const struct node_rx *rx)
 {
     struct message request = *join_request;
 
@@ -70,11 +71,12 @@ int start_new_cluster(struct node *node, const struct message *join_request)
         node_log(node, "DROP route_table_full");
         return -ENOSPC;
     }
+    /* Kept for the JOIN_RESP we send the joiner later. */
+    find_route(node, join_request)->request_rssi =
+        rx->rssi_available ? rx->rssi : MESSAGE_RSSI_NONE;
     request.type = MESSAGE_NETID_REQ;
-    request.source = node->address;      /* The future router. */
+    request.source = node->address;      /* The future router (the new head's parent). */
     request.destination = ROOT_ADDRESS;
-    request.parent = node->address;      /* The new cluster head's parent. */
-    request.assigned = UNASSIGNED_ADDRESS;
     request.ttl = MESSAGE_MAX_TTL;
     /* hop, sequence, uid, session, transaction stay the joiner's. */
     node_log(node, "NETID_REQUEST joiner_uid=%016llx router=%u:%u hop=%u txn=%u",
@@ -109,9 +111,9 @@ static int finish_new_cluster(struct node *node, const struct message *message)
 
     struct message response = new_message(node, MESSAGE_JOIN_RESP);
     response.destination = message->assigned;
-    response.parent = node->address;
     response.assigned = message->assigned;
     response.hop = message->hop;
+    response.link_rssi = route->request_rssi;
     response.sequence = message->transaction;
     response.transaction = message->transaction;
     response.uid = message->uid;
@@ -119,22 +121,24 @@ static int finish_new_cluster(struct node *node, const struct message *message)
     return send_message(node, &response, BROADCAST_ADDRESS);
 }
 
-/* The new cluster head's JOIN_ACK is passing through us on its way to the
- * root: the new cluster is up, so we are now the router between the two.
+/* A cluster head of another network sent us its JOIN_ACK or DATA directly:
+ * it is our child, so we are the router between the two networks. This
+ * happens when a new cluster starts through us, and when a cluster head that
+ * lost its parent re-attaches to us (local repair).
  */
-void clusterhead_confirmed(struct node *node, const struct message *ack)
+void clusterhead_confirmed(struct node *node, const struct message *message)
 {
-    uint8_t network = ADDRESS_NETWORK(ack->source);
+    uint8_t network = ADDRESS_NETWORK(message->source);
 
-    for (size_t i = 0; i < NODE_NETWORK_ROUTE_CAPACITY; i++) {
-        const struct network_route *route = &node->network_routes[i];
-        if (route->used && route->network == network && route->next_hop == ack->source &&
-            node->state == NODE_REGISTERED) {
-            node_log(node, "ROUTER between network=%u and network=%u uid=%016llx",
-                     (unsigned int)ADDRESS_NETWORK(node->address), (unsigned int)network,
-                     (unsigned long long)node->uid);
-            set_state(node, NODE_ROUTER);
-        }
+    if (network == ADDRESS_NETWORK(node->address)) {
+        return;
+    }
+    remember_network_route(node, network, message->source);
+    if (node->state == NODE_REGISTERED) {
+        node_log(node, "ROUTER between network=%u and network=%u uid=%016llx",
+                 (unsigned int)ADDRESS_NETWORK(node->address), (unsigned int)network,
+                 (unsigned long long)node->uid);
+        set_state(node, NODE_ROUTER);
     }
 }
 
@@ -160,7 +164,6 @@ static void send_netid_response(struct node *node, struct network_record *record
     struct message response = new_message(node, MESSAGE_NETID_RESP);
 
     response.destination = record->router;
-    response.parent = record->router;
     response.assigned = MAKE_ADDRESS(record->network, CLUSTERHEAD_NODE);
     response.hop = record->hop;
     response.sequence = record->transaction;
@@ -239,17 +242,58 @@ static int root_give_network(struct node *node, const struct message *request,
     return 0;
 }
 
+/* The root has no record of network N, but its cluster head is sending DATA:
+ * the root rebooted (or freed the ID) while that cluster kept running, e.g.
+ * after a local repair. If the ID is free, take the cluster back as it is.
+ */
+static struct network_record *adopt_network(struct node *node, const struct message *data)
+{
+    uint8_t network = ADDRESS_NETWORK(data->source);
+
+    if (network < FIRST_NETWORK || network - FIRST_NETWORK >= NODE_NETWORK_CAPACITY) {
+        return NULL;
+    }
+    struct network_record *record = &node->networks[network - FIRST_NETWORK];
+    memset(record, 0, sizeof(*record));
+    record->network = network;
+    record->state = ADDRESS_ACTIVE;
+    record->uid = data->uid;
+    record->session = data->session;
+    record->transaction = data->transaction;
+    record->router = data->parent;
+    record->next_hop = BROADCAST_ADDRESS; /* Only used for NETID_RESP, already done. */
+    record->hop = data->hop;
+    node_log(node, "NETWORK_ADOPTED network=%u clusterhead=%u:%u router=%u:%u hop=%u uid=%016llx",
+             (unsigned int)network, (unsigned int)network, (unsigned int)CLUSTERHEAD_NODE,
+             record->router >> 8, record->router & 0xffu, (unsigned int)record->hop,
+             (unsigned long long)record->uid);
+    return record;
+}
+
 /* A JOIN_ACK or DATA from network N arrived at the root.
  * The cluster head's ACK (or its first DATA, if the ACK was lost) makes the
- * network ACTIVE; DATA from anyone in the network keeps it alive.
+ * network ACTIVE; DATA from anyone in the network keeps it alive. The cluster
+ * head's DATA also says who its parent is now, so the root follows a cluster
+ * that moved (local repair).
  */
 int network_heard(struct node *node, const struct message *message)
 {
     struct network_record *record = network_find(node, ADDRESS_NETWORK(message->source));
     bool from_head = ADDRESS_NODE(message->source) == CLUSTERHEAD_NODE;
 
+    if (record == NULL && from_head && message->type == MESSAGE_DATA) {
+        record = adopt_network(node, message);
+    }
     if (record == NULL || (from_head && !network_owned_by(record, message))) {
         return -ESTALE;
+    }
+    if (from_head && message->type == MESSAGE_DATA &&
+        (record->router != message->parent || record->hop != message->hop)) {
+        node_log(node, "NETWORK_MOVED network=%u router=%u:%u -> %u:%u hop=%u",
+                 (unsigned int)record->network, record->router >> 8, record->router & 0xffu,
+                 message->parent >> 8, message->parent & 0xffu, (unsigned int)message->hop);
+        record->router = message->parent;
+        record->hop = message->hop;
     }
     if (record->state == ADDRESS_PENDING) {
         if (!from_head) {
@@ -300,8 +344,7 @@ void root_network_tick(struct node *node)
 int on_netid_request(struct node *node, const struct message *message, const struct node_rx *rx)
 {
     if (!is_registered(node) || message->destination != ROOT_ADDRESS ||
-        !message_node_address_valid(message->source) || message->parent != message->source ||
-        message->assigned != UNASSIGNED_ADDRESS || message->hop < 2 ||
+        !message_node_address_valid(message->source) || message->hop < 2 ||
         message->hop > NODE_MAX_HOPS || !rx->mac_source_available ||
         !message_node_address_valid(rx->mac_source) || rx->mac_source == node->parent) {
         return -EINVAL;
