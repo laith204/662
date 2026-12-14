@@ -1,0 +1,15 @@
+[00:00:39.722,869] <inf> main: RX type=JOIN_REQ src=255:254 dst=1:254 assigned=255:254 parent=1:254 seq=2 txn=2 state=CLUSTERHEAD uid=c0be0a54b95382c4 flags=0 rssi=-58 rssi_valid=1
+[00:00:39.723,083] <inf> main: RESERVE address=1:1 parent=1:254 uid=c0be0a54b95382c4 session=4270032249 txn=2
+[00:00:39.723,144] <wrn> main: TEST_DROP type=4 remaining=0
+[00:00:39.723,327] <inf> main: TX type=JOIN_RESP src=1:254 dst=1:1 assigned=1:1 parent=1:254 seq=2 txn=2 state=CLUSTERHEAD uid=c0be0a54b95382c4 flags=0 tx_dbm=0 result=0
+[00:00:40.720,245] <inf> main: RX type=JOIN_REQ src=255:254 dst=1:254 assigned=255:254 parent=1:254 seq=2 txn=2 state=CLUSTERHEAD uid=c0be0a54b95382c4 flags=0 rssi=-59 rssi_valid=1
+[00:00:40.720,367] <inf> main: DUP_JOIN address=1:1 parent=1:254 uid=c0be0a54b95382c4 session=4270032249 txn=2
+[00:00:40.724,822] <inf> main: TX type=JOIN_RESP src=1:254 dst=1:1 assigned=1:1 parent=1:254 seq=2 txn=2 state=CLUSTERHEAD uid=c0be0a54b95382c4 flags=0 tx_dbm=0 result=0
+[00:00:40.753,051] <inf> main: RX type=JOIN_ACK src=1:1 dst=1:254 assigned=1:1 parent=1:254 seq=27 txn=2 state=CLUSTERHEAD uid=c0be0a54b95382c4 flags=0 rssi=-59 rssi_valid=1
+[00:00:40.753,143] <inf> main: ACTIVE address=1:1 parent=1:254 hop=1 uid=c0be0a54b95382c4
+[00:01:20.637,878] <inf> main: DROP invalid_packet error=-123
+[00:01:50.865,509] <inf> main: RESERVE address=1:2 parent=1:254 uid=1cbd7e1b9accdb76 session=341918250 txn=2
+[00:01:50.896,575] <inf> main: ACTIVE address=1:2 parent=1:254 hop=1 uid=1cbd7e1b9accdb76
+[00:02:14.330,078] <inf> main: DROP invalid_packet error=-22
+[00:02:15.803,985] <inf> main: DROP invalid_packet error=-123
+[00:02:25.049,041] <inf> main: RELEASE address=1:2 state=ACTIVE uid=1cbd7e1b9accdb76 received=18 missing=0

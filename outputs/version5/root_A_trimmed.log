@@ -1,0 +1,63 @@
+[00:00:00.002,441] <inf> main: START role=ROOT state=CLUSTERHEAD address=1:254 uid=9c06ccb0bb496afe session=196893196
+[00:00:00.015,502] <inf> radio: Interface UP: channel=15 PAN=0x1234 address=0x01FE TX=0 dBm
+[00:00:03.349,792] <inf> main: RX type=JOIN_REQ src=255:254 dst=1:254 assigned=255:254 parent=1:254 seq=2 txn=2 state=CLUSTERHEAD uid=c0be0a54b95382c4 flags=0 tx_dbm=-16 rssi=-51 rssi_valid=1
+[00:00:03.350,006] <inf> main: RESERVE address=1:1 parent=1:254 uid=c0be0a54b95382c4 session=71163627 txn=2
+[00:00:03.353,973] <inf> main: TX type=JOIN_RESP src=1:254 dst=1:1 assigned=1:1 parent=1:254 seq=2 txn=2 state=CLUSTERHEAD uid=c0be0a54b95382c4 flags=0 tx_dbm=0 result=0
+[00:00:03.402,984] <inf> main: RX type=JOIN_ACK src=1:1 dst=1:254 assigned=255:254 parent=255:254 seq=14 txn=2 state=CLUSTERHEAD uid=c0be0a54b95382c4 flags=0 tx_dbm=-16 rssi=-51 rssi_valid=1
+[00:00:03.403,106] <inf> main: ACTIVE address=1:1 parent=1:254 hop=1 uid=c0be0a54b95382c4
+[00:00:05.024,566] <inf> main: TREE address=1:1 parent=1:254 hop=1 state=ACTIVE uid=c0be0a54b95382c4 received=1 missing=0 quiet_ms=648 network=1 role=MEMBER
+[00:00:07.409,790] <inf> main: MISSING address=1:1 first_seq=3 count=1
+[00:00:10.044,525] <inf> main: TREE address=1:1 parent=1:254 hop=1 state=ACTIVE uid=c0be0a54b95382c4 received=5 missing=1 quiet_ms=623 network=1 role=MEMBER
+[00:00:15.064,636] <inf> main: TREE address=1:1 parent=1:254 hop=1 state=ACTIVE uid=c0be0a54b95382c4 received=10 missing=1 quiet_ms=595 network=1 role=MEMBER
+[00:00:20.078,765] <inf> main: TREE address=1:1 parent=1:254 hop=1 state=ACTIVE uid=c0be0a54b95382c4 received=15 missing=1 quiet_ms=592 network=1 role=MEMBER
+[00:00:25.095,550] <inf> main: TREE address=1:1 parent=1:254 hop=1 state=ACTIVE uid=c0be0a54b95382c4 received=20 missing=1 quiet_ms=588 network=1 role=MEMBER
+[00:00:25.707,305] <inf> main: RX type=NETID_REQ src=1:1 dst=1:254 assigned=255:254 parent=255:254 seq=2 txn=2 state=CLUSTERHEAD uid=dd8d83bc526cf529 flags=0 tx_dbm=-16 rssi=-50 rssi_valid=1
+[00:00:25.707,397] <inf> main: NETID_REQ_ROOT router=1:1 joiner_uid=dd8d83bc526cf529 hop=2 txn=2
+[00:00:25.707,550] <inf> main: NETWORK_RESERVE network=2 clusterhead=2:254 router=1:1 uid=dd8d83bc526cf529 session=670369136 txn=2
+[00:00:25.711,181] <inf> main: TX type=NETID_RESP src=1:254 dst=1:1 assigned=2:254 parent=1:254 seq=2 txn=2 state=CLUSTERHEAD uid=dd8d83bc526cf529 flags=0 tx_dbm=0 result=0
+[00:00:25.716,247] <inf> main: RX type=JOIN_RESP src=1:1 dst=2:254 assigned=2:254 parent=255:254 seq=2 txn=2 state=CLUSTERHEAD uid=dd8d83bc526cf529 flags=0 tx_dbm=4 rssi=-35 rssi_valid=1
+[00:00:26.424,133] <inf> main: LOUD_CHILD uid=0000000000000000 tx_dbm=4
+[00:00:26.731,750] <inf> main: TX type=NETID_RESP src=1:254 dst=1:1 assigned=2:254 parent=1:254 seq=2 txn=2 state=CLUSTERHEAD uid=dd8d83bc526cf529 flags=0 tx_dbm=4 result=-16
+[00:00:27.232,482] <inf> main: RX type=NETID_REQ src=1:1 dst=1:254 assigned=255:254 parent=255:254 seq=2 txn=2 state=CLUSTERHEAD uid=fb507548cb9fad0b flags=0 tx_dbm=-16 rssi=-51 rssi_valid=1
+[00:00:27.232,604] <inf> main: NETID_REQ_ROOT router=1:1 joiner_uid=fb507548cb9fad0b hop=2 txn=2
+[00:00:27.232,727] <inf> main: NETWORK_RESERVE network=3 clusterhead=3:254 router=1:1 uid=fb507548cb9fad0b session=4063442445 txn=2
+[00:00:27.236,389] <inf> main: TX type=NETID_RESP src=1:254 dst=1:1 assigned=3:254 parent=1:254 seq=2 txn=2 state=CLUSTERHEAD uid=fb507548cb9fad0b flags=0 tx_dbm=4 result=0
+[00:00:27.245,361] <inf> main: RX type=JOIN_RESP src=1:1 dst=3:254 assigned=3:254 parent=255:254 seq=2 txn=2 state=CLUSTERHEAD uid=fb507548cb9fad0b flags=0 tx_dbm=8 rssi=-32 rssi_valid=1
+[00:00:27.273,895] <inf> main: RX type=JOIN_ACK src=3:254 dst=1:254 assigned=255:254 parent=255:254 seq=3 txn=2 state=CLUSTERHEAD uid=fb507548cb9fad0b flags=0 tx_dbm=-16 rssi=-51 rssi_valid=1
+[00:00:27.274,017] <inf> main: NETWORK_ACTIVE network=3 clusterhead=3:254 router=1:1 hop=2 uid=fb507548cb9fad0b
+[00:00:27.483,551] <inf> main: LOUD_CHILD uid=0000000000000000 tx_dbm=8
+[00:00:27.734,527] <inf> main: TX type=NETID_RESP src=1:254 dst=1:1 assigned=2:254 parent=1:254 seq=2 txn=2 state=CLUSTERHEAD uid=dd8d83bc526cf529 flags=0 tx_dbm=8 result=0
+[00:00:27.748,931] <inf> main: RX type=JOIN_RESP src=1:1 dst=2:254 assigned=2:254 parent=255:254 seq=2 txn=2 state=CLUSTERHEAD uid=dd8d83bc526cf529 flags=0 tx_dbm=8 rssi=-32 rssi_valid=1
+[00:00:27.771,362] <inf> main: NETWORK_ACTIVE network=2 clusterhead=2:254 router=1:1 hop=2 uid=dd8d83bc526cf529 (by DATA)
+[00:00:27.771,453] <inf> main: REMOTE_NODE address=2:254 network=2 uid=dd8d83bc526cf529
+[00:00:27.771,545] <inf> main: MISSING address=2:254 first_seq=1 count=1
+[00:00:29.269,897] <inf> main: REMOTE_NODE address=3:254 network=3 uid=fb507548cb9fad0b
+[00:00:29.269,989] <inf> main: MISSING address=3:254 first_seq=1 count=1
+[00:00:30.110,046] <inf> main: NETWORK id=2 clusterhead=2:254 router=1:1 hop=2 state=ACTIVE uid=dd8d83bc526cf529
+[00:00:30.110,137] <inf> main: NETWORK id=3 clusterhead=3:254 router=1:1 hop=2 state=ACTIVE uid=fb507548cb9fad0b
+[00:00:30.110,321] <inf> main: TREE address=1:1 parent=1:254 hop=1 state=ACTIVE uid=c0be0a54b95382c4 received=25 missing=1 quiet_ms=531 network=1 role=ROUTER
+[00:00:30.110,504] <inf> main: TREE address=2:254 parent=1:1 hop=2 state=ACTIVE uid=dd8d83bc526cf529 received=1 missing=1 quiet_ms=2338 network=2 role=CLUSTERHEAD
+[00:00:30.110,687] <inf> main: TREE address=3:254 parent=1:1 hop=2 state=ACTIVE uid=fb507548cb9fad0b received=1 missing=1 quiet_ms=840 network=3 role=CLUSTERHEAD
+[00:00:31.788,391] <inf> main: MISSING address=2:254 first_seq=3 count=3
+[00:00:32.303,436] <inf> main: MISSING address=3:254 first_seq=4 count=1
+[00:00:34.820,037] <inf> main: MISSING address=2:254 first_seq=8 count=1
+[00:00:35.112,213] <inf> main: NETWORK id=2 clusterhead=2:254 router=1:1 hop=2 state=ACTIVE uid=dd8d83bc526cf529
+[00:00:35.112,335] <inf> main: NETWORK id=3 clusterhead=3:254 router=1:1 hop=2 state=ACTIVE uid=fb507548cb9fad0b
+[00:00:35.112,487] <inf> main: TREE address=1:1 parent=1:254 hop=1 state=ACTIVE uid=c0be0a54b95382c4 received=30 missing=1 quiet_ms=466 network=1 role=ROUTER
+[00:00:35.112,701] <inf> main: TREE address=2:254 parent=1:1 hop=2 state=ACTIVE uid=dd8d83bc526cf529 received=4 missing=5 quiet_ms=292 network=2 role=CLUSTERHEAD
+[00:00:35.112,854] <inf> main: TREE address=3:254 parent=1:1 hop=2 state=ACTIVE uid=fb507548cb9fad0b received=4 missing=2 quiet_ms=1793 network=3 role=CLUSTERHEAD
+[00:00:35.342,742] <inf> main: MISSING address=3:254 first_seq=7 count=1
+[00:00:40.112,426] <inf> main: NETWORK id=2 clusterhead=2:254 router=1:1 hop=2 state=ACTIVE uid=dd8d83bc526cf529
+[00:00:40.112,548] <inf> main: NETWORK id=3 clusterhead=3:254 router=1:1 hop=2 state=ACTIVE uid=fb507548cb9fad0b
+[00:00:40.112,701] <inf> main: TREE address=1:1 parent=1:254 hop=1 state=ACTIVE uid=c0be0a54b95382c4 received=35 missing=1 quiet_ms=421 network=1 role=ROUTER
+[00:00:40.112,945] <inf> main: TREE address=2:254 parent=1:1 hop=2 state=ACTIVE uid=dd8d83bc526cf529 received=9 missing=5 quiet_ms=223 network=2 role=CLUSTERHEAD
+[00:00:40.113,098] <inf> main: TREE address=3:254 parent=1:1 hop=2 state=ACTIVE uid=fb507548cb9fad0b received=9 missing=3 quiet_ms=707 network=3 role=CLUSTERHEAD
+[00:00:43.424,865] <inf> main: MISSING address=3:254 first_seq=15 count=1
+[00:00:45.124,450] <inf> main: NETWORK id=2 clusterhead=2:254 router=1:1 hop=2 state=ACTIVE uid=dd8d83bc526cf529
+[00:00:45.124,572] <inf> main: NETWORK id=3 clusterhead=3:254 router=1:1 hop=2 state=ACTIVE uid=fb507548cb9fad0b
+[00:00:45.124,755] <inf> main: TREE address=1:1 parent=1:254 hop=1 state=ACTIVE uid=c0be0a54b95382c4 received=40 missing=1 quiet_ms=414 network=1 role=ROUTER
+[00:00:45.124,969] <inf> main: TREE address=2:254 parent=1:1 hop=2 state=ACTIVE uid=dd8d83bc526cf529 received=14 missing=5 quiet_ms=202 network=2 role=CLUSTERHEAD
+[00:00:45.125,122] <inf> main: TREE address=3:254 parent=1:1 hop=2 state=ACTIVE uid=fb507548cb9fad0b received=12 missing=4 quiet_ms=1699 network=3 role=CLUSTERHEAD
+[00:00:46.445,556] <inf> main: MISSING address=3:254 first_seq=17 count=2
+[00:00:46.739,166] <inf> main: MISSING address=1:1 first_seq=42 count=1
+[00:00:46.949,249] <inf> main: MISSING address=2:254 first_seq=20 count=1

@@ -1,0 +1,922 @@
+[00:00:00.000,671] [0m<inf> ieee802154_nrf5: nRF5 802154 radio initialized[0m
+*** Booting nRF Connect SDK v3.4.0-99553055607b ***
+*** Using Zephyr OS v4.4.0-bf801e4e3d19 ***
+[00:00:00.002,319] [0m<inf> main: START role=NODE state=UNREGISTERED address=255:254 uid=b6e9a3dcf7ea7756 session=1720502247[0m
+[00:00:00.015,899] [0m<inf> radio: Interface UP: channel=15 PAN=0x1234 address=0xFFFE TX=0 dBm[0m
+[00:00:00.120,025] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=2718 txn=2 state=UNREGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-67 rssi_valid=1[0m
+[00:00:00.160,400] [0m<inf> main: STATE UNREGISTERED -> PROBING uid=b6e9a3dcf7ea7756[0m
+[00:00:00.160,491] [0m<inf> main: DISCOVERY_START levels=8 probes_per_power=3[0m
+[00:00:00.160,675] [0m<inf> main: DISCOVERY_PROBE power_dbm=-20 attempt=1/3 seq=1[0m
+[00:00:00.163,482] [0m<inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 [00:11:26.946,014] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2190 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-81 rssi_valid=1[0m
+[00:11:27.010,284] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=648 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:11:27.051,269] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=3960 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-72 rssi_valid=1[0m
+[00:11:27.582,519] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4094 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-76 rssi_valid=1[0m
+[00:11:27.607,574] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1294 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:11:27.893,157] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1291 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-75 rssi_valid=1[0m
+[00:11:27.997,741] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2191 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-78 rssi_valid=1[0m
+[00:11:28.021,728] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=649 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:11:28.143,615] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=3962 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-74 rssi_valid=1[0m
+[00:11:28.633,605] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4096 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-76 rssi_valid=1[0m
+[00:11:28.696,777] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1296 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:11:28.921,600] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1293 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-74 rssi_valid=1[0m
+[00:11:29.024,993] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=650 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:11:29.029,205] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2192 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-79 rssi_valid=1[0m
+[00:11:29.173,492] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=3964 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-75 rssi_valid=1[0m
+[00:11:29.686,096] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4098 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-77 rssi_valid=1[0m
+[00:11:29.790,100] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1298 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:11:30.015,228] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1295 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-76 rssi_valid=1[0m
+[00:11:30.039,581] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=651 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:11:30.104,431] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2193 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-78 rssi_valid=1[0m
+[00:11:30.249,664] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=3966 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-74 rssi_valid=1[0m
+[00:11:30.762,573] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4100 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-76 rssi_valid=1[0m
+[00:11:30.826,293] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1300 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:11:31.031,585] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1297 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-75 rssi_valid=1[0m
+[00:11:31.054,626] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=652 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:11:31.140,228] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2194 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-79 rssi_valid=1[0m
+[00:11:31.305,603] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=3968 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-75 rssi_valid=1[0m
+[00:11:31.797,760] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4102 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-76 rssi_valid=1[0m
+[00:11:31.922,271] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1302 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:11:32.067,718] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=653 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:11:32.070,709] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1300 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-76 rssi_valid=1[0m
+[00:11:32.197,052] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2195 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-81 rssi_valid=1[0m
+[00:11:32.322,479] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=3970 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-76 rssi_valid=1[0m
+[00:11:32.833,526] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4104 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-76 rssi_valid=1[0m
+[00:11:32.937,194] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1304 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:11:33.081,085] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=654 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:11:33.126,251] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1302 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-75 rssi_valid=1[0m
+[00:11:33.313,018] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2196 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-80 rssi_valid=1[0m
+[00:11:33.356,597] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=3972 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-76 rssi_valid=1[0m
+[00:11:33.887,115] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4106 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-76 rssi_valid=1[0m
+[00:11:33.971,618] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1306 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:11:34.095,153] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=655 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:11:34.181,182] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1304 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-75 rssi_valid=1[0m
+[00:11:34.327,453] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2197 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-81 rssi_valid=1[0m
+[00:11:34.393,096] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=3974 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-76 rssi_valid=1[0m
+[00:11:34.986,236] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4108 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-78 rssi_valid=1[0m
+[00:11:35.049,377] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1308 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:11:35.112,670] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=656 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:11:35.238,098] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1306 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-75 rssi_valid=1[0m
+[00:11:35.402,862] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=3976 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-74 rssi_valid=1[0m
+[00:11:35.428,497] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2198 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-81 rssi_valid=1[0m
+[00:11:36.018,798] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4110 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-78 rssi_valid=1[0m
+[00:11:36.124,420] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1310 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:11:36.129,241] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=657 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:11:36.310,241] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1308 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-75 rssi_valid=1[0m
+[00:11:36.435,028] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=3978 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-74 rssi_valid=1[0m
+[00:11:36.520,477] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2199 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-77 rssi_valid=1[0m
+[00:11:37.130,584] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=658 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:11:37.130,859] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4112 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-76 rssi_valid=1[0m
+[00:11:37.153,686] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1313 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:11:37.319,671] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1310 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-74 rssi_valid=1[0m
+[00:11:37.506,164] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=3980 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-77 rssi_valid=1[0m
+[00:11:37.550,140] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2200 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-77 rssi_valid=1[0m
+[00:11:38.138,763] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=659 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:11:38.162,719] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4114 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-79 rssi_valid=1[0m
+[00:11:38.206,939] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1315 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:11:38.353,088] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1312 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-73 rssi_valid=1[0m
+[00:11:38.559,722] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=3982 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-75 rssi_valid=1[0m
+[00:11:38.562,866] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2201 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-80 rssi_valid=1[0m
+[00:11:39.150,207] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=660 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:11:39.174,072] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4116 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-76 rssi_valid=1[0m
+[00:11:39.297,637] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1317 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:11:39.403,259] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1314 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-74 rssi_valid=1[0m
+[00:11:39.588,470] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=3984 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-74 rssi_valid=1[0m
+[00:11:39.634,429] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2202 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-86 rssi_valid=1[0m
+[00:11:40.161,651] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=661 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:11:40.187,316] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4118 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-75 rssi_valid=1[0m
+[00:11:40.391,723] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1319 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:11:40.456,085] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1316 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-78 rssi_valid=1[0m
+[00:11:40.662,078] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=3986 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-74 rssi_valid=1[0m
+[00:11:40.709,075] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2203 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-81 rssi_valid=1[0m
+[00:11:41.175,872] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=662 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:11:41.215,728] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4120 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-76 rssi_valid=1[0m
+[00:11:41.440,246] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1321 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:11:41.504,302] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1318 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-81 rssi_valid=1[0m
+[00:11:41.735,137] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2204 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-82 rssi_valid=1[0m
+[00:11:41.759,216] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=3988 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-74 rssi_valid=1[0m
+[00:11:42.187,042] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=663 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:11:42.307,006] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4122 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-76 rssi_valid=1[0m
+[00:11:42.491,577] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1323 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:11:42.577,331] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1320 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-77 rssi_valid=1[0m
+[00:11:42.843,414] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=3990 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-73 rssi_valid=1[0m
+[00:11:42.848,449] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2205 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-85 rssi_valid=1[0m
+[00:11:43.193,511] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=664 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:11:43.356,872] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4124 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-77 rssi_valid=1[0m
+[00:11:43.541,137] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1325 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:11:43.647,399] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1322 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-79 rssi_valid=1[0m
+[00:11:43.932,952] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=3992 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-73 rssi_valid=1[0m
+[00:11:44.197,967] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=665 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:11:44.400,787] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4126 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-77 rssi_valid=1[0m
+[00:11:44.605,499] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1327 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:11:44.689,392] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1324 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-81 rssi_valid=1[0m
+[00:11:45.040,557] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=3995 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-73 rssi_valid=1[0m
+[00:11:45.065,551] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2207 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-81 rssi_valid=1[0m
+[00:11:45.211,364] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=666 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:11:45.472,656] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4128 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-77 rssi_valid=1[0m
+[00:11:45.717,651] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1329 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:11:45.782,958] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1326 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-80 rssi_valid=1[0m
+[00:11:46.095,336] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2208 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-80 rssi_valid=1[0m
+[00:11:46.139,862] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=3997 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-73 rssi_valid=1[0m
+[00:11:46.223,083] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=667 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:11:46.507,324] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4130 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-77 rssi_valid=1[0m
+[00:11:46.732,208] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1331 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:11:46.813,079] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1328 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-80 rssi_valid=1[0m
+[00:11:47.143,707] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2209 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-81 rssi_valid=1[0m
+[00:11:47.228,210] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=668 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:11:47.549,896] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4132 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-76 rssi_valid=1[0m
+[00:11:47.775,726] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1333 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:11:47.839,477] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1330 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-79 rssi_valid=1[0m
+[00:11:48.229,614] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2210 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-77 rssi_valid=1[0m
+[00:11:48.232,513] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=669 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:11:48.273,834] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4001 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-72 rssi_valid=1[0m
+[00:11:48.659,606] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4134 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-80 rssi_valid=1[0m
+[00:11:48.783,721] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1335 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:11:48.868,194] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1332 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-76 rssi_valid=1[0m
+[00:11:49.233,703] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=670 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:11:49.240,203] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2211 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-78 rssi_valid=1[0m
+[00:11:49.324,707] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4003 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-72 rssi_valid=1[0m
+[00:11:49.812,011] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1337 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:11:49.977,050] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1334 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-79 rssi_valid=1[0m
+[00:11:50.243,072] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=671 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:11:50.327,575] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2212 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-80 rssi_valid=1[0m
+[00:11:50.432,861] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4005 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-72 rssi_valid=1[0m
+[00:11:50.784,332] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4139 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-79 rssi_valid=1[0m
+[00:11:50.827,941] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1339 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:11:51.255,371] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=672 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:11:51.383,575] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2213 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-80 rssi_valid=1[0m
+[00:11:51.468,688] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4007 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-71 rssi_valid=1[0m
+[00:11:51.798,828] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4141 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-85 rssi_valid=1[0m
+[00:11:51.924,591] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1341 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:11:52.130,554] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1338 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-75 rssi_valid=1[0m
+[00:11:52.254,089] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=673 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:11:52.399,658] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2214 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-82 rssi_valid=1[0m
+[00:11:52.456,085] [0m<inf> main: DROP invalid_packet error=-122[0m
+[00:11:52.460,174] [0m<inf> main: DROP invalid_packet error=-122[0m
+[00:11:52.463,958] [0m<inf> main: DROP invalid_packet error=-122[0m
+[00:11:52.465,759] [0m<inf> main: DROP invalid_packet error=-122[0m
+[00:11:52.490,661] [0m<inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=0 rssi=-92 rssi_valid=1[0m
+[00:11:52.509,613] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4009 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-70 rssi_valid=1[0m
+[00:11:52.552,825] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:254 assigned=1:3 parent=1:254 seq=1 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 tx_dbm=0 result=0[0m
+[00:11:52.573,272] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:254 assigned=1:1 parent=1:254 seq=1 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-85 rssi_valid=1[0m
+[00:11:52.573,333] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:11:52.883,789] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4144 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-84 rssi_valid=1[0m
+[00:11:52.947,845] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1344 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:11:53.154,174] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1340 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-75 rssi_valid=1[0m
+[00:11:53.257,781] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=674 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:11:53.445,587] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2216 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-81 rssi_valid=1[0m
+[00:11:53.470,550] [0m<inf> main: DROP invalid_packet error=-122[0m
+[00:11:53.515,380] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4011 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-71 rssi_valid=1[0m
+[00:11:53.966,644] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4146 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-81 rssi_valid=1[0m
+[00:11:53.990,386] [0m<inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=2 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=0 rssi=-82 rssi_valid=1[0m
+[00:11:54.013,916] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1346 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:11:54.058,044] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:254 assigned=1:3 parent=1:254 seq=2 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 tx_dbm=0 result=0[0m
+[00:11:54.083,038] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:254 assigned=1:1 parent=1:254 seq=2 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-79 rssi_valid=1[0m
+[00:11:54.083,099] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:11:54.229,003] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1342 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-76 rssi_valid=1[0m
+[00:11:54.273,468] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=675 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:11:54.458,099] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2217 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-87 rssi_valid=1[0m
+[00:11:54.474,609] [0m<inf> main: DROP invalid_packet error=-122[0m
+[00:11:54.538,635] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4013 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-71 rssi_valid=1[0m
+[00:11:55.051,971] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4149 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-86 rssi_valid=1[0m
+[00:11:55.096,557] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1349 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:11:55.201,782] [0m<inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=3 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=0 rssi=-83 rssi_valid=1[0m
+[00:11:55.226,501] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:254 assigned=1:4 parent=1:254 seq=3 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-76 rssi_valid=1[0m
+[00:11:55.226,562] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:11:55.249,420] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:254 assigned=1:3 parent=1:254 seq=3 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 tx_dbm=0 result=0[0m
+[00:11:55.251,922] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1345 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-75 rssi_valid=1[0m
+[00:11:55.260,620] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:254 assigned=1:254 parent=1:254 seq=3 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-87 rssi_valid=1[0m
+[00:11:55.260,681] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:11:55.285,705] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=676 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:11:55.553,466] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2219 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-81 rssi_valid=1[0m
+[00:11:55.596,771] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4015 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-71 rssi_valid=1[0m
+[00:11:56.108,184] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4152 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-79 rssi_valid=1[0m
+[00:11:56.151,763] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1352 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:11:56.298,919] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=677 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:11:56.299,194] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1347 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-78 rssi_valid=1[0m
+[00:11:56.581,970] [0m<inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=4 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=0 rssi=-79 rssi_valid=1[0m
+[00:11:56.602,111] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4017 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-72 rssi_valid=1[0m
+[00:11:56.605,621] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:254 assigned=1:1 parent=1:254 seq=4 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-83 rssi_valid=1[0m
+[00:11:56.605,712] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:11:56.631,256] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:254 assigned=1:254 parent=1:254 seq=4 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-76 rssi_valid=1[0m
+[00:11:56.631,347] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:11:56.634,582] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2221 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-77 rssi_valid=1[0m
+[00:11:56.659,210] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:254 assigned=1:3 parent=1:254 seq=4 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 tx_dbm=0 result=0[0m
+[00:11:56.679,046] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:254 assigned=1:4 parent=1:254 seq=4 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-94 rssi_valid=1[0m
+[00:11:56.679,138] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:11:57.150,512] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4155 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-79 rssi_valid=1[0m
+[00:11:57.175,231] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1355 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:11:57.300,903] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=678 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:11:57.320,800] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1350 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-78 rssi_valid=1[0m
+[00:11:57.667,755] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4019 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-72 rssi_valid=1[0m
+[00:11:57.672,760] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2222 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-74 rssi_valid=1[0m
+[00:11:57.838,439] [0m<inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=5 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=0 rssi=-80 rssi_valid=1[0m
+[00:11:57.861,450] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:254 assigned=1:3 parent=1:254 seq=5 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 tx_dbm=0 result=0[0m
+[00:11:57.863,861] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:254 assigned=1:2 parent=1:254 seq=5 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-72 rssi_valid=1[0m
+[00:11:57.863,922] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:11:57.907,806] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:254 assigned=1:254 parent=1:254 seq=5 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-74 rssi_valid=1[0m
+[00:11:57.907,867] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:11:57.911,682] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:254 assigned=1:1 parent=1:254 seq=5 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-80 rssi_valid=1[0m
+[00:11:57.911,743] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:11:57.935,119] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:254 assigned=1:4 parent=1:254 seq=5 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-79 rssi_valid=1[0m
+[00:11:57.935,180] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:11:58.199,768] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1358 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:11:58.205,810] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4158 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-77 rssi_valid=1[0m
+[00:11:58.310,363] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=679 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:11:58.355,560] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1354 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-76 rssi_valid=1[0m
+[00:11:58.702,575] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4022 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-71 rssi_valid=1[0m
+[00:11:58.727,600] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2224 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-76 rssi_valid=1[0m
+[00:11:59.175,262] [0m<inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=6 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=0 rssi=-78 rssi_valid=1[0m
+[00:11:59.200,103] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:254 assigned=1:2 parent=1:254 seq=6 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-72 rssi_valid=1[0m
+[00:11:59.200,164] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:11:59.203,918] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:254 assigned=1:4 parent=1:254 seq=6 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-76 rssi_valid=1[0m
+[00:11:59.203,979] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:11:59.229,522] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:254 assigned=1:254 parent=1:254 seq=6 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-77 rssi_valid=1[0m
+[00:11:59.229,583] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:11:59.252,624] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:254 assigned=1:3 parent=1:254 seq=6 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 tx_dbm=0 result=0[0m
+[00:11:59.296,203] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1361 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:11:59.301,452] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4161 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-79 rssi_valid=1[0m
+[00:11:59.326,080] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=680 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:11:59.449,859] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1357 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-76 rssi_valid=1[0m
+[00:11:59.715,942] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4025 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-72 rssi_valid=1[0m
+[00:11:59.781,524] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2226 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-76 rssi_valid=1[0m
+[00:12:00.309,753] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1363 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:00.332,641] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=681 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:00.334,838] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4163 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-77 rssi_valid=1[0m
+[00:12:00.463,226] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1359 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-74 rssi_valid=1[0m
+[00:12:00.508,056] [0m<inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=7 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=0 rssi=-75 rssi_valid=1[0m
+[00:12:00.536,041] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:254 assigned=1:3 parent=1:254 seq=7 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 tx_dbm=0 result=0[0m
+[00:12:00.536,285] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:254 assigned=1:254 parent=1:254 seq=7 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-76 rssi_valid=1[0m
+[00:12:00.536,346] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:00.560,394] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:254 assigned=1:1 parent=1:254 seq=7 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-77 rssi_valid=1[0m
+[00:12:00.560,455] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:00.603,881] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:254 assigned=1:2 parent=1:254 seq=7 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-73 rssi_valid=1[0m
+[00:12:00.603,973] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:00.605,926] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:254 assigned=1:4 parent=1:254 seq=7 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-75 rssi_valid=1[0m
+[00:12:00.605,987] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:00.791,870] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4028 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-72 rssi_valid=1[0m
+[00:12:00.856,140] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2228 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-75 rssi_valid=1[0m
+[00:12:01.343,109] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=682 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:01.365,936] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1367 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:01.429,992] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4166 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-77 rssi_valid=1[0m
+[00:12:01.535,614] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1362 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-75 rssi_valid=1[0m
+[00:12:01.762,329] [0m<inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=8 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=0 rssi=-74 rssi_valid=1[0m
+[00:12:01.785,858] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:254 assigned=1:1 parent=1:254 seq=8 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-78 rssi_valid=1[0m
+[00:12:01.785,949] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:01.787,994] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:254 assigned=1:254 parent=1:254 seq=8 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-75 rssi_valid=1[0m
+[00:12:01.788,055] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:01.811,096] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:254 assigned=1:3 parent=1:254 seq=8 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 tx_dbm=0 result=0[0m
+[00:12:01.821,960] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4030 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-72 rssi_valid=1[0m
+[00:12:01.866,119] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:254 assigned=1:4 parent=1:254 seq=8 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-73 rssi_valid=1[0m
+[00:12:01.866,180] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:01.871,612] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:254 assigned=1:2 parent=1:254 seq=8 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-72 rssi_valid=1[0m
+[00:12:01.871,704] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:01.897,338] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2230 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-75 rssi_valid=1[0m
+[00:12:02.343,139] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=683 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:02.426,422] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1370 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:02.492,065] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4169 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-80 rssi_valid=1[0m
+[00:12:02.577,850] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1365 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-74 rssi_valid=1[0m
+[00:12:02.904,327] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4033 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-72 rssi_valid=1[0m
+[00:12:02.970,153] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2231 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-74 rssi_valid=1[0m
+[00:12:03.013,763] [0m<inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=9 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=0 rssi=-76 rssi_valid=1[0m
+[00:12:03.037,170] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:254 assigned=1:2 parent=1:254 seq=9 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-72 rssi_valid=1[0m
+[00:12:03.037,231] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:03.042,694] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:254 assigned=1:4 parent=1:254 seq=9 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-74 rssi_valid=1[0m
+[00:12:03.042,755] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:03.070,007] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:254 assigned=1:3 parent=1:254 seq=9 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 tx_dbm=0 result=0[0m
+[00:12:03.070,251] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:254 assigned=1:1 parent=1:254 seq=9 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-82 rssi_valid=1[0m
+[00:12:03.070,312] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:03.114,868] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:254 assigned=1:254 parent=1:254 seq=9 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-74 rssi_valid=1[0m
+[00:12:03.114,959] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:03.361,145] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=684 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:03.486,541] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1373 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:03.511,260] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4172 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-83 rssi_valid=1[0m
+[00:12:03.635,101] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1368 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-75 rssi_valid=1[0m
+[00:12:03.921,966] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4036 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-72 rssi_valid=1[0m
+[00:12:04.047,943] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2233 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-75 rssi_valid=1[0m
+[00:12:04.373,748] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=685 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:04.393,646] [0m<inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=10 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=0 rssi=-72 rssi_valid=1[0m
+[00:12:04.418,365] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:254 assigned=1:1 parent=1:254 seq=10 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-81 rssi_valid=1[0m
+[00:12:04.418,457] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:04.423,553] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:254 assigned=1:4 parent=1:254 seq=10 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-75 rssi_valid=1[0m
+[00:12:04.423,614] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:04.448,577] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:254 assigned=1:3 parent=1:254 seq=10 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 tx_dbm=0 result=0[0m
+[00:12:04.508,972] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:254 assigned=1:2 parent=1:254 seq=10 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-72 rssi_valid=1[0m
+[00:12:04.509,033] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:04.533,752] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1376 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:04.597,534] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4175 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-80 rssi_valid=1[0m
+[00:12:04.643,005] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1371 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-75 rssi_valid=1[0m
+[00:12:04.989,044] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4039 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-71 rssi_valid=1[0m
+[00:12:05.075,500] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2235 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-75 rssi_valid=1[0m
+[00:12:05.381,469] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=686 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:05.546,844] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1378 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:05.612,823] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4177 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-79 rssi_valid=1[0m
+[00:12:05.657,379] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1373 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-79 rssi_valid=1[0m
+[00:12:05.823,028] [0m<inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=11 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=0 rssi=-73 rssi_valid=1[0m
+[00:12:05.845,977] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:254 assigned=1:3 parent=1:254 seq=11 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 tx_dbm=0 result=0[0m
+[00:12:05.850,830] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:254 assigned=1:4 parent=1:254 seq=11 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-75 rssi_valid=1[0m
+[00:12:05.850,891] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:05.857,574] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:254 assigned=1:2 parent=1:254 seq=11 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-70 rssi_valid=1[0m
+[00:12:05.857,635] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:05.903,137] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:254 assigned=1:254 parent=1:254 seq=11 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-73 rssi_valid=1[0m
+[00:12:05.903,198] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:05.928,466] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:254 assigned=1:1 parent=1:254 seq=11 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-84 rssi_valid=1[0m
+[00:12:05.928,558] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:06.033,477] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4042 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-71 rssi_valid=1[0m
+[00:12:06.179,138] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2237 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-73 rssi_valid=1[0m
+[00:12:06.383,209] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=687 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:06.587,951] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1381 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:06.671,875] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1376 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-72 rssi_valid=1[0m
+[00:12:06.695,617] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4180 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-81 rssi_valid=1[0m
+[00:12:07.083,526] [0m<inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=12 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=0 rssi=-72 rssi_valid=1[0m
+[00:12:07.106,964] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:254 assigned=1:2 parent=1:254 seq=12 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-73 rssi_valid=1[0m
+[00:12:07.107,025] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:07.112,304] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:254 assigned=1:254 parent=1:254 seq=12 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-73 rssi_valid=1[0m
+[00:12:07.112,365] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:07.116,485] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:254 assigned=1:1 parent=1:254 seq=12 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-85 rssi_valid=1[0m
+[00:12:07.116,546] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:07.124,023] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4045 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-73 rssi_valid=1[0m
+[00:12:07.147,369] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:254 assigned=1:3 parent=1:254 seq=12 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 tx_dbm=0 result=0[0m
+[00:12:07.191,131] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:254 assigned=1:4 parent=1:254 seq=12 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-73 rssi_valid=1[0m
+[00:12:07.191,223] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:07.259,521] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2239 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-74 rssi_valid=1[0m
+[00:12:07.384,216] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=688 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:07.690,917] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1384 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:07.714,965] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1379 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-73 rssi_valid=1[0m
+[00:12:07.718,292] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4183 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-85 rssi_valid=1[0m
+[00:12:08.184,875] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4047 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-72 rssi_valid=1[0m
+[00:12:08.293,823] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2240 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-73 rssi_valid=1[0m
+[00:12:08.397,216] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=689 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:08.581,298] [0m<inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=13 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=0 rssi=-70 rssi_valid=1[0m
+[00:12:08.625,518] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:254 assigned=1:1 parent=1:254 seq=13 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-85 rssi_valid=1[0m
+[00:12:08.625,579] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:08.648,712] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:254 assigned=1:4 parent=1:254 seq=13 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-76 rssi_valid=1[0m
+[00:12:08.648,773] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:08.671,813] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:254 assigned=1:3 parent=1:254 seq=13 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 tx_dbm=0 result=0[0m
+[00:12:08.699,523] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1387 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:08.699,768] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:254 assigned=1:254 parent=1:254 seq=13 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-73 rssi_valid=1[0m
+[00:12:08.699,859] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:08.784,973] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1382 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-75 rssi_valid=1[0m
+[00:12:09.207,000] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4050 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-74 rssi_valid=1[0m
+[00:12:09.356,536] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2242 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-72 rssi_valid=1[0m
+[00:12:09.401,000] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=690 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:09.807,128] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1389 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:09.809,753] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1384 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-74 rssi_valid=1[0m
+[00:12:09.833,862] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4188 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-82 rssi_valid=1[0m
+[00:12:09.897,552] [0m<inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=14 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=0 rssi=-69 rssi_valid=1[0m
+[00:12:09.921,356] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:254 assigned=1:3 parent=1:254 seq=14 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 tx_dbm=0 result=0[0m
+[00:12:09.945,098] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:254 assigned=1:254 parent=1:254 seq=14 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-74 rssi_valid=1[0m
+[00:12:09.945,159] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:09.968,505] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:254 assigned=1:1 parent=1:254 seq=14 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-85 rssi_valid=1[0m
+[00:12:09.968,566] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:09.977,233] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:254 assigned=1:2 parent=1:254 seq=14 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-73 rssi_valid=1[0m
+[00:12:09.977,325] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:10.306,335] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4054 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-73 rssi_valid=1[0m
+[00:12:10.409,942] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=691 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:10.413,116] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2244 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-72 rssi_valid=1[0m
+[00:12:10.822,509] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1387 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-74 rssi_valid=1[0m
+[00:12:10.829,040] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1392 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:10.872,924] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4191 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-85 rssi_valid=1[0m
+[00:12:11.219,238] [0m<inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=15 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=0 rssi=-69 rssi_valid=1[0m
+[00:12:11.243,011] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:254 assigned=1:3 parent=1:254 seq=15 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 tx_dbm=0 result=0[0m
+[00:12:11.262,878] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:254 assigned=1:1 parent=1:254 seq=15 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-82 rssi_valid=1[0m
+[00:12:11.262,939] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:11.267,028] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:254 assigned=1:2 parent=1:254 seq=15 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-72 rssi_valid=1[0m
+[00:12:11.267,089] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:11.291,778] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:254 assigned=1:4 parent=1:254 seq=15 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-74 rssi_valid=1[0m
+[00:12:11.291,870] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:11.336,639] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:254 assigned=1:254 parent=1:254 seq=15 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-74 rssi_valid=1[0m
+[00:12:11.336,730] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:11.400,146] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4057 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-74 rssi_valid=1[0m
+[00:12:11.425,079] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=692 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:11.528,930] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2246 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-73 rssi_valid=1[0m
+[00:12:11.875,640] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4194 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-80 rssi_valid=1[0m
+[00:12:11.899,078] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1390 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-73 rssi_valid=1[0m
+[00:12:11.922,851] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1395 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:12.429,656] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=693 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:12.434,783] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4059 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-73 rssi_valid=1[0m
+[00:12:12.626,464] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2247 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-74 rssi_valid=1[0m
+[00:12:12.971,893] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1397 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:12.974,761] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4196 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-83 rssi_valid=1[0m
+[00:12:13.000,122] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1392 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-74 rssi_valid=1[0m
+[00:12:13.446,441] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=694 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:13.512,390] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4061 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-73 rssi_valid=1[0m
+[00:12:13.657,470] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2248 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-75 rssi_valid=1[0m
+[00:12:13.763,336] [0m<inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=17 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=0 rssi=-66 rssi_valid=1[0m
+[00:12:13.786,804] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:254 assigned=1:254 parent=1:254 seq=17 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-75 rssi_valid=1[0m
+[00:12:13.786,865] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:13.830,322] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:254 assigned=1:1 parent=1:254 seq=17 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-80 rssi_valid=1[0m
+[00:12:13.830,383] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:13.834,259] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:254 assigned=1:2 parent=1:254 seq=17 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-73 rssi_valid=1[0m
+[00:12:13.834,320] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:13.857,421] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:254 assigned=1:3 parent=1:254 seq=17 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 tx_dbm=0 result=0[0m
+[00:12:14.023,468] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1400 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:14.047,851] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4200 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-82 rssi_valid=1[0m
+[00:12:14.051,818] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1395 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-75 rssi_valid=1[0m
+[00:12:14.459,442] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=695 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:14.523,498] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4064 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-72 rssi_valid=1[0m
+[00:12:14.749,877] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2250 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-74 rssi_valid=1[0m
+[00:12:15.074,859] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1402 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:15.098,327] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4202 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-83 rssi_valid=1[0m
+[00:12:15.123,046] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1397 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-76 rssi_valid=1[0m
+[00:12:15.167,541] [0m<inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=18 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=0 rssi=-66 rssi_valid=1[0m
+[00:12:15.191,070] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:254 assigned=1:1 parent=1:254 seq=18 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-83 rssi_valid=1[0m
+[00:12:15.191,162] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:15.193,206] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:254 assigned=1:254 parent=1:254 seq=18 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-74 rssi_valid=1[0m
+[00:12:15.193,267] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:15.216,125] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:254 assigned=1:3 parent=1:254 seq=18 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 tx_dbm=0 result=0[0m
+[00:12:15.260,009] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:254 assigned=1:4 parent=1:254 seq=18 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-76 rssi_valid=1[0m
+[00:12:15.260,101] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:15.263,549] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:254 assigned=1:2 parent=1:254 seq=18 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-72 rssi_valid=1[0m
+[00:12:15.263,610] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:15.469,207] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=696 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:15.572,540] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4067 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-73 rssi_valid=1[0m
+[00:12:15.840,698] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2252 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-74 rssi_valid=1[0m
+[00:12:16.125,976] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1405 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:16.129,302] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1400 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-76 rssi_valid=1[0m
+[00:12:16.153,686] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4205 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-82 rssi_valid=1[0m
+[00:12:16.478,851] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=697 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:16.521,453] [0m<inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=19 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=0 rssi=-62 rssi_valid=1[0m
+[00:12:16.544,891] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:254 assigned=1:4 parent=1:254 seq=19 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-72 rssi_valid=1[0m
+[00:12:16.544,952] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:16.568,298] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:254 assigned=1:3 parent=1:254 seq=19 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 tx_dbm=4 result=0[0m
+[00:12:16.571,868] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:254 assigned=1:2 parent=1:254 seq=19 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-69 rssi_valid=1[0m
+[00:12:16.571,929] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:16.575,561] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:254 assigned=1:254 parent=1:254 seq=19 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-70 rssi_valid=1[0m
+[00:12:16.575,622] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:16.620,727] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:254 assigned=1:1 parent=1:254 seq=19 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-77 rssi_valid=1[0m
+[00:12:16.620,819] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:16.685,852] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4070 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-73 rssi_valid=1[0m
+[00:12:16.933,776] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2254 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-70 rssi_valid=1[0m
+[00:12:17.158,966] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1408 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:17.204,803] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1403 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-75 rssi_valid=1[0m
+[00:12:17.268,249] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4208 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-83 rssi_valid=1[0m
+[00:12:17.493,316] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=698 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:17.759,429] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4072 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-72 rssi_valid=1[0m
+[00:12:17.905,578] [0m<inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=20 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=0 rssi=-63 rssi_valid=1[0m
+[00:12:17.929,656] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:254 assigned=1:4 parent=1:254 seq=20 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-71 rssi_valid=1[0m
+[00:12:17.929,718] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:17.953,186] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2255 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-70 rssi_valid=1[0m
+[00:12:17.957,244] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:254 assigned=1:1 parent=1:254 seq=20 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-77 rssi_valid=1[0m
+[00:12:17.957,305] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:17.982,452] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:254 assigned=1:254 parent=1:254 seq=20 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-70 rssi_valid=1[0m
+[00:12:17.982,513] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:18.005,371] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:254 assigned=1:3 parent=1:254 seq=20 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 tx_dbm=4 result=0[0m
+[00:12:18.008,209] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:254 assigned=1:2 parent=1:254 seq=20 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-68 rssi_valid=1[0m
+[00:12:18.008,300] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:18.212,738] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1411 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:18.278,717] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1406 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-74 rssi_valid=1[0m
+[00:12:18.326,477] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4211 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-80 rssi_valid=1[0m
+[00:12:18.510,925] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=699 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:18.774,200] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4075 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-72 rssi_valid=1[0m
+[00:12:19.021,118] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2257 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-70 rssi_valid=1[0m
+[00:12:19.306,396] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1413 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:19.334,960] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1408 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-73 rssi_valid=1[0m
+[00:12:19.360,290] [0m<inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=21 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=0 rssi=-63 rssi_valid=1[0m
+[00:12:19.365,051] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:254 assigned=1:254 parent=1:254 seq=21 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-70 rssi_valid=1[0m
+[00:12:19.365,142] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:19.410,217] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:254 assigned=1:1 parent=1:254 seq=21 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-75 rssi_valid=1[0m
+[00:12:19.410,278] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:19.435,272] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4214 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-79 rssi_valid=1[0m
+[00:12:19.437,774] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:254 assigned=1:4 parent=1:254 seq=21 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-70 rssi_valid=1[0m
+[00:12:19.437,835] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:19.442,352] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:254 assigned=1:2 parent=1:254 seq=21 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-69 rssi_valid=1[0m
+[00:12:19.442,413] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:19.465,454] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:254 assigned=1:3 parent=1:254 seq=21 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 tx_dbm=4 result=0[0m
+[00:12:19.528,778] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=700 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:19.872,009] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4078 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-72 rssi_valid=1[0m
+[00:12:20.103,393] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2259 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-70 rssi_valid=1[0m
+[00:12:20.367,919] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1416 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:20.413,055] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1411 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-74 rssi_valid=1[0m
+[00:12:20.478,698] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4216 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-80 rssi_valid=1[0m
+[00:12:20.542,358] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=701 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:20.805,206] [0m<inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=22 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=0 rssi=-60 rssi_valid=1[0m
+[00:12:20.829,956] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:254 assigned=1:3 parent=1:254 seq=22 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 tx_dbm=8 result=0[0m
+[00:12:20.913,970] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:254 assigned=1:1 parent=1:254 seq=22 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-74 rssi_valid=1[0m
+[00:12:20.914,062] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:20.916,015] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:254 assigned=1:2 parent=1:254 seq=22 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-67 rssi_valid=1[0m
+[00:12:20.916,076] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:20.920,684] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:254 assigned=1:4 parent=1:254 seq=22 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-68 rssi_valid=1[0m
+[00:12:20.920,745] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:20.926,269] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:254 assigned=1:254 parent=1:254 seq=22 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-68 rssi_valid=1[0m
+[00:12:20.926,330] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:20.929,382] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4081 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-74 rssi_valid=1[0m
+[00:12:21.200,622] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2261 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-71 rssi_valid=1[0m
+[00:12:21.446,258] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1419 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:21.490,447] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1414 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-76 rssi_valid=1[0m
+[00:12:21.534,973] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4219 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-88 rssi_valid=1[0m
+[00:12:21.559,295] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=702 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:22.002,838] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4083 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-72 rssi_valid=1[0m
+[00:12:22.127,288] [0m<inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=23 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=0 rssi=-61 rssi_valid=1[0m
+[00:12:22.152,618] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:254 assigned=1:254 parent=1:254 seq=23 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-68 rssi_valid=1[0m
+[00:12:22.152,679] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:22.196,411] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:254 assigned=1:1 parent=1:254 seq=23 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-79 rssi_valid=1[0m
+[00:12:22.196,502] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:22.221,801] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2263 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-68 rssi_valid=1[0m
+[00:12:22.225,646] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:254 assigned=1:3 parent=1:254 seq=23 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 tx_dbm=8 result=0[0m
+[00:12:22.512,237] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1422 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:22.575,561] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=703 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:22.597,717] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1416 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-77 rssi_valid=1[0m
+[00:12:22.621,490] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4222 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-84 rssi_valid=1[0m
+[00:12:23.068,878] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4085 txn=2 state=REGISTERED uid=4af990155c3fd72e flags=2 rssi=-74 rssi_valid=1[0m
+[00:12:23.259,765] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2264 txn=1 state=REGISTERED uid=aad29b2712797f66 flags=2 rssi=-70 rssi_valid=1[0m
+[00:12:23.444,610] [0m<inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=24 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=0 rssi=-61 rssi_valid=1[0m
+[00:12:23.468,994] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:254 assigned=1:4 parent=1:254 seq=24 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-71 rssi_valid=1[0m
+[00:12:23.469,055] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:23.472,686] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:254 assigned=1:254 parent=1:254 seq=24 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-70 rssi_valid=1[0m
+[00:12:23.472,747] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:23.535,919] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1424 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:23.540,283] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:254 assigned=1:2 parent=1:254 seq=24 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-68 rssi_valid=1[0m
+[00:12:23.540,344] [0m<inf> main: DROP type=HEARTBEAT error=-22[0m
+[00:12:23.543,853] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:254 assigned=1:3 parent=1:254 seq=24 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 tx_dbm=8 result=0[0m
+[00:12:23.587,097] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=704 txn=2 state=REGISTERED uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:23.693,054] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1420 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=2 rssi=-78 rssi_valid=1[0m
+[00:12:23.697,967] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4225 txn=2 state=REGISTERED uid=b311f9a4769b66a0 flags=2 rssi=-90 rssi_valid=1[0m
+[00:12:23.804,229] [0m<inf> main: RX type=JOIN_REQ src=255:254 dst=1:3 assigned=255:254 parent=1:3 seq=2 txn=2 state=REGISTERED uid=1cbd7e1b9accdb76 flags=0 rssi=-74 rssi_valid=1[0m
+[00:12:23.804,321] [0m<inf> main: NETID_REQUEST joiner_uid=1cbd7e1b9accdb76 router=1:3 hop=2 txn=2[0m
+[00:12:23.807,556] [0m<inf> main: TX type=NETID_REQ src=1:3 dst=1:254 assigned=255:254 parent=1:3 seq=2 txn=2 state=REGISTERED uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:12:23.811,889] [0m<inf> main: RX type=NETID_RESP src=1:254 dst=1:3 assigned=2:254 parent=1:3 seq=2 txn=2 state=REGISTERED uid=1cbd7e1b9accdb76 flags=0 rssi=-70 rssi_valid=1[0m
+[00:12:23.811,950] [0m<inf> main: LOUD_CHILD uid=1cbd7e1b9accdb76 tx_dbm=8[0m
+[00:12:23.812,072] [0m<inf> main: NETID_RECEIVED network=2 clusterhead=2:254 joiner_uid=1cbd7e1b9accdb76[0m
+[00:12:23.812,133] [0m<inf> main: NETWORK_ROUTE network=2 via=2:254[0m
+[00:12:23.815,063] [0m<inf> main: TX type=JOIN_RESP src=1:3 dst=2:254 assigned=2:254 parent=1:3 seq=2 txn=2 state=REGISTERED uid=1cbd7e1b9accdb76 flags=0 tx_dbm=8 result=0[0m
+[00:12:23.820,800] [0m<inf> main: DROP invalid_packet error=-122[0m
+[00:12:23.825,836] [0m<inf> main: DROP invalid_packet error=-122[0m
+[00:12:23.831,268] [0m<inf> main: DROP invalid_packet error=-122[0m
+[00:12:23.834,899] [0m<inf> main: DROP invalid_packet error=-122[0m
+[00:12:23.837,280] [0m<inf> main: DROP invalid_packet error=-122[0m
+[00:12:23.839,019] [0m<inf> main: DROP invalid_packet error=-122[0m
+[00:12:23.842,651] [0m<inf> main: RX type=JOIN_ACK src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=26 txn=2 state=REGISTERED uid=1cbd7e1b9accdb76 flags=0 rssi=-74 rssi_valid=1[0m
+[00:12:23.842,742] [0m<inf> main: ROUTER between network=1 and network=2 uid=b6e9a3dcf7ea7756[0m
+[00:12:23.842,834] [0m<inf> main: STATE REGISTERED -> ROUTER uid=b6e9a3dcf7ea7756[0m
+[00:12:23.847,656] [0m<inf> main: TX type=JOIN_ACK src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=26 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:12:24.105,102] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4088 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-73 rssi_valid=1[0m
+[00:12:24.356,140] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2267 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-73 rssi_valid=1[0m
+[00:12:24.601,684] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=705 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:24.626,434] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1429 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=8 result=0[0m
+[00:12:24.796,051] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1422 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-80 rssi_valid=1[0m
+[00:12:24.820,678] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=27 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-66 rssi_valid=1[0m
+[00:12:24.823,242] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=1 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-74 rssi_valid=1[0m
+[00:12:24.827,056] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=1 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:12:25.188,140] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4090 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-74 rssi_valid=1[0m
+[00:12:25.376,129] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2268 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-71 rssi_valid=1[0m
+[00:12:25.600,585] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=706 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:25.704,620] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1431 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=8 result=0[0m
+[00:12:25.833,282] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=2 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-75 rssi_valid=1[0m
+[00:12:25.841,033] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=2 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:12:25.841,278] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1424 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-78 rssi_valid=1[0m
+[00:12:25.881,011] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=30 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-67 rssi_valid=1[0m
+[00:12:26.206,909] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4092 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-74 rssi_valid=1[0m
+[00:12:26.393,371] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2269 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-71 rssi_valid=1[0m
+[00:12:26.619,415] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=707 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:26.803,985] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1433 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=8 result=0[0m
+[00:12:26.848,846] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1426 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-77 rssi_valid=1[0m
+[00:12:26.853,271] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=3 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-74 rssi_valid=1[0m
+[00:12:26.856,811] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=3 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:12:26.932,678] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4231 txn=2 state=ROUTER uid=b311f9a4769b66a0 flags=2 rssi=-89 rssi_valid=1[0m
+[00:12:26.996,826] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=32 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-67 rssi_valid=1[0m
+[00:12:27.261,993] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4094 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-74 rssi_valid=1[0m
+[00:12:27.472,351] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2270 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-70 rssi_valid=1[0m
+[00:12:27.636,444] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=708 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:27.841,766] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1435 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=8 result=0[0m
+[00:12:27.866,912] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=4 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-74 rssi_valid=1[0m
+[00:12:27.869,781] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=4 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:12:27.948,059] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1428 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-78 rssi_valid=1[0m
+[00:12:28.017,089] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=34 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-67 rssi_valid=1[0m
+[00:12:28.362,579] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4096 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-73 rssi_valid=1[0m
+[00:12:28.512,481] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2271 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-66 rssi_valid=1[0m
+[00:12:28.637,176] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=709 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:28.818,511] [0m<inf> main: LOUD_CHILD_GONE listening_dbm=0[0m
+[00:12:28.882,568] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1437 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:28.882,812] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=5 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-75 rssi_valid=1[0m
+[00:12:28.887,268] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=5 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:12:28.947,845] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1430 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-75 rssi_valid=1[0m
+[00:12:29.053,771] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4235 txn=2 state=ROUTER uid=b311f9a4769b66a0 flags=2 rssi=-88 rssi_valid=1[0m
+[00:12:29.058,227] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=36 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-67 rssi_valid=1[0m
+[00:12:29.425,048] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4098 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-71 rssi_valid=1[0m
+[00:12:29.595,123] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2272 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-67 rssi_valid=1[0m
+[00:12:29.638,305] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=710 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:29.883,331] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=6 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-77 rssi_valid=1[0m
+[00:12:29.888,122] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=6 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:12:29.932,342] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1439 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:29.977,508] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1432 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-76 rssi_valid=1[0m
+[00:12:30.143,127] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=38 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-69 rssi_valid=1[0m
+[00:12:30.147,674] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4237 txn=2 state=ROUTER uid=b311f9a4769b66a0 flags=2 rssi=-92 rssi_valid=1[0m
+[00:12:30.518,981] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4101 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-71 rssi_valid=1[0m
+[00:12:30.642,486] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=711 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:30.644,927] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2273 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-67 rssi_valid=1[0m
+[00:12:30.891,998] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=7 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-76 rssi_valid=1[0m
+[00:12:30.894,683] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=7 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:12:31.020,111] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1441 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:31.085,723] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1434 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-76 rssi_valid=1[0m
+[00:12:31.238,647] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=40 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-68 rssi_valid=1[0m
+[00:12:31.589,233] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4103 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-72 rssi_valid=1[0m
+[00:12:31.652,404] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=712 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:31.698,760] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2274 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-66 rssi_valid=1[0m
+[00:12:31.906,311] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=8 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-76 rssi_valid=1[0m
+[00:12:31.909,179] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=8 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:12:32.093,444] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1443 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:32.179,534] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1436 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-76 rssi_valid=1[0m
+[00:12:32.264,862] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=42 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-68 rssi_valid=1[0m
+[00:12:32.289,886] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4242 txn=2 state=ROUTER uid=b311f9a4769b66a0 flags=2 rssi=-90 rssi_valid=1[0m
+[00:12:32.619,415] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4105 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-72 rssi_valid=1[0m
+[00:12:32.663,879] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=713 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:32.708,953] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2275 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-66 rssi_valid=1[0m
+[00:12:32.915,222] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=9 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-76 rssi_valid=1[0m
+[00:12:32.917,816] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=9 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:12:33.143,310] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1445 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:33.228,759] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1438 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-75 rssi_valid=1[0m
+[00:12:33.314,056] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=44 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-68 rssi_valid=1[0m
+[00:12:33.680,480] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=714 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:33.688,079] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4107 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-72 rssi_valid=1[0m
+[00:12:33.758,392] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2276 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-73 rssi_valid=1[0m
+[00:12:33.924,530] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=10 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-76 rssi_valid=1[0m
+[00:12:33.928,375] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=10 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:12:34.234,436] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1447 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:34.259,490] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1440 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-75 rssi_valid=1[0m
+[00:12:34.364,379] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=46 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-69 rssi_valid=1[0m
+[00:12:34.498,199] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4246 txn=2 state=ROUTER uid=b311f9a4769b66a0 flags=2 rssi=-91 rssi_valid=1[0m
+[00:12:34.683,044] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=715 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:34.764,373] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4109 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-69 rssi_valid=1[0m
+[00:12:34.828,887] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2277 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-75 rssi_valid=1[0m
+[00:12:34.933,990] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=11 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-77 rssi_valid=1[0m
+[00:12:34.937,225] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=11 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:12:35.275,970] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1442 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-77 rssi_valid=1[0m
+[00:12:35.320,159] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1449 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:35.405,792] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=48 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-68 rssi_valid=1[0m
+[00:12:35.510,742] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4248 txn=2 state=ROUTER uid=b311f9a4769b66a0 flags=2 rssi=-92 rssi_valid=1[0m
+[00:12:35.695,556] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=716 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:35.798,004] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4111 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-69 rssi_valid=1[0m
+[00:12:35.923,370] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2278 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-74 rssi_valid=1[0m
+[00:12:35.948,486] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=12 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-77 rssi_valid=1[0m
+[00:12:35.952,972] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=12 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:12:36.309,326] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1444 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-78 rssi_valid=1[0m
+[00:12:36.392,608] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1451 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:36.457,672] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=50 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-68 rssi_valid=1[0m
+[00:12:36.562,316] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4250 txn=2 state=ROUTER uid=b311f9a4769b66a0 flags=2 rssi=-88 rssi_valid=1[0m
+[00:12:36.706,176] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=717 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:36.828,430] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4113 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-69 rssi_valid=1[0m
+[00:12:36.952,911] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=13 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-74 rssi_valid=1[0m
+[00:12:36.957,092] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=13 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:12:37.320,159] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1446 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-79 rssi_valid=1[0m
+[00:12:37.464,141] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1453 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:37.548,614] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=52 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-66 rssi_valid=1[0m
+[00:12:37.653,900] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4252 txn=2 state=ROUTER uid=b311f9a4769b66a0 flags=2 rssi=-83 rssi_valid=1[0m
+[00:12:37.718,811] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=718 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:37.918,792] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4115 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-69 rssi_valid=1[0m
+[00:12:37.962,280] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=14 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-73 rssi_valid=1[0m
+[00:12:37.965,148] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=14 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:12:37.968,811] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2280 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-87 rssi_valid=1[0m
+[00:12:38.356,384] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1448 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-77 rssi_valid=1[0m
+[00:12:38.526,306] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1455 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:38.651,245] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=54 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-66 rssi_valid=1[0m
+[00:12:38.675,628] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4254 txn=2 state=ROUTER uid=b311f9a4769b66a0 flags=2 rssi=-80 rssi_valid=1[0m
+[00:12:38.719,146] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=719 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:38.961,578] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4117 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-69 rssi_valid=1[0m
+[00:12:38.965,179] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=15 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-73 rssi_valid=1[0m
+[00:12:38.969,635] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=15 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:12:39.046,783] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2281 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-83 rssi_valid=1[0m
+[00:12:39.373,931] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1450 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-76 rssi_valid=1[0m
+[00:12:39.598,815] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1457 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:39.722,869] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=720 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:39.725,616] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=56 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-65 rssi_valid=1[0m
+[00:12:39.749,359] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4256 txn=2 state=ROUTER uid=b311f9a4769b66a0 flags=2 rssi=-80 rssi_valid=1[0m
+[00:12:39.975,219] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=16 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-75 rssi_valid=1[0m
+[00:12:39.978,759] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=16 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:12:40.034,393] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4119 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-69 rssi_valid=1[0m
+[00:12:40.057,861] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2282 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-81 rssi_valid=1[0m
+[00:12:40.485,076] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1452 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-75 rssi_valid=1[0m
+[00:12:40.691,070] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1459 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:40.735,260] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=721 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:40.781,433] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4258 txn=2 state=ROUTER uid=b311f9a4769b66a0 flags=2 rssi=-84 rssi_valid=1[0m
+[00:12:40.988,983] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=17 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-74 rssi_valid=1[0m
+[00:12:40.993,194] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=17 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:12:41.107,666] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4121 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-73 rssi_valid=1[0m
+[00:12:41.151,977] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2283 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-74 rssi_valid=1[0m
+[00:12:41.558,135] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1454 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-74 rssi_valid=1[0m
+[00:12:41.742,919] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=722 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:41.787,139] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1462 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:41.811,798] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4260 txn=2 state=ROUTER uid=b311f9a4769b66a0 flags=2 rssi=-78 rssi_valid=1[0m
+[00:12:41.814,941] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=60 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-66 rssi_valid=1[0m
+[00:12:42.000,885] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=18 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-73 rssi_valid=1[0m
+[00:12:42.004,730] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=18 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:12:42.227,203] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4123 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-73 rssi_valid=1[0m
+[00:12:42.251,892] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2284 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-76 rssi_valid=1[0m
+[00:12:42.657,714] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1456 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-75 rssi_valid=1[0m
+[00:12:42.761,596] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=723 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:42.862,396] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4262 txn=2 state=ROUTER uid=b311f9a4769b66a0 flags=2 rssi=-81 rssi_valid=1[0m
+[00:12:42.886,474] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1464 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:42.889,312] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=62 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-65 rssi_valid=1[0m
+[00:12:43.013,916] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=19 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-73 rssi_valid=1[0m
+[00:12:43.016,632] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=19 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:12:43.264,709] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2285 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-76 rssi_valid=1[0m
+[00:12:43.332,641] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4125 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-73 rssi_valid=1[0m
+[00:12:43.679,931] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1458 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-74 rssi_valid=1[0m
+[00:12:43.764,373] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=724 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:43.908,325] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1466 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:43.931,793] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4264 txn=2 state=ROUTER uid=b311f9a4769b66a0 flags=2 rssi=-78 rssi_valid=1[0m
+[00:12:43.956,115] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=64 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-65 rssi_valid=1[0m
+[00:12:44.019,989] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=20 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-73 rssi_valid=1[0m
+[00:12:44.022,918] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=20 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:12:44.367,828] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2286 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-75 rssi_valid=1[0m
+[00:12:44.432,525] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4127 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-73 rssi_valid=1[0m
+[00:12:44.782,348] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=725 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:44.948,425] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1468 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:44.993,225] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4266 txn=2 state=ROUTER uid=b311f9a4769b66a0 flags=2 rssi=-79 rssi_valid=1[0m
+[00:12:45.038,391] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=66 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-66 rssi_valid=1[0m
+[00:12:45.043,212] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=21 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-73 rssi_valid=1[0m
+[00:12:45.047,698] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=21 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:12:45.445,190] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4129 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-73 rssi_valid=1[0m
+[00:12:45.469,573] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2287 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-74 rssi_valid=1[0m
+[00:12:45.794,738] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=726 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:45.816,894] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1462 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-73 rssi_valid=1[0m
+[00:12:46.043,365] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1470 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:46.047,637] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=22 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-74 rssi_valid=1[0m
+[00:12:46.050,842] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=22 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:12:46.067,749] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4268 txn=2 state=ROUTER uid=b311f9a4769b66a0 flags=2 rssi=-78 rssi_valid=1[0m
+[00:12:46.071,289] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=69 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-66 rssi_valid=1[0m
+[00:12:46.537,872] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4131 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-73 rssi_valid=1[0m
+[00:12:46.561,889] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2288 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-75 rssi_valid=1[0m
+[00:12:46.808,074] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=727 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:46.892,578] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1465 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-74 rssi_valid=1[0m
+[00:12:47.057,739] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=23 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-75 rssi_valid=1[0m
+[00:12:47.060,455] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=23 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:12:47.097,625] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4270 txn=2 state=ROUTER uid=b311f9a4769b66a0 flags=2 rssi=-77 rssi_valid=1[0m
+[00:12:47.120,727] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1472 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:47.166,229] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=71 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-68 rssi_valid=1[0m
+[00:12:47.613,922] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4133 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-70 rssi_valid=1[0m
+[00:12:47.619,293] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2289 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-74 rssi_valid=1[0m
+[00:12:47.824,554] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=728 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:47.989,959] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1467 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-73 rssi_valid=1[0m
+[00:12:48.076,141] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=24 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-76 rssi_valid=1[0m
+[00:12:48.080,932] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=24 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:12:48.145,629] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1474 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:48.190,460] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4272 txn=2 state=ROUTER uid=b311f9a4769b66a0 flags=2 rssi=-84 rssi_valid=1[0m
+[00:12:48.195,678] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=73 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-67 rssi_valid=1[0m
+[00:12:48.627,655] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2290 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-84 rssi_valid=1[0m
+[00:12:48.676,086] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4136 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-69 rssi_valid=1[0m
+[00:12:48.840,423] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=729 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:49.044,860] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1469 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-78 rssi_valid=1[0m
+[00:12:49.089,569] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=25 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-75 rssi_valid=1[0m
+[00:12:49.092,742] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=25 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:12:49.215,576] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=75 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-67 rssi_valid=1[0m
+[00:12:49.240,631] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1476 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:49.687,957] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2291 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-80 rssi_valid=1[0m
+[00:12:49.711,730] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4138 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-70 rssi_valid=1[0m
+[00:12:49.857,543] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=730 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:50.106,262] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=26 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-75 rssi_valid=1[0m
+[00:12:50.108,856] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=26 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:12:50.143,768] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1471 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-76 rssi_valid=1[0m
+[00:12:50.269,836] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4276 txn=2 state=ROUTER uid=b311f9a4769b66a0 flags=2 rssi=-79 rssi_valid=1[0m
+[00:12:50.314,392] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=77 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-67 rssi_valid=1[0m
+[00:12:50.339,111] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1478 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:50.770,263] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2292 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-76 rssi_valid=1[0m
+[00:12:50.775,482] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4140 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-70 rssi_valid=1[0m
+[00:12:50.860,229] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=731 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:51.103,210] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=27 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-78 rssi_valid=1[0m
+[00:12:51.106,750] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=27 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:12:51.184,326] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1473 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-75 rssi_valid=1[0m
+[00:12:51.309,387] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4278 txn=2 state=ROUTER uid=b311f9a4769b66a0 flags=2 rssi=-84 rssi_valid=1[0m
+[00:12:51.435,150] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1480 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:51.824,676] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4142 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-74 rssi_valid=1[0m
+[00:12:51.872,772] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=732 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:51.873,016] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2293 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-73 rssi_valid=1[0m
+[00:12:52.115,417] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=28 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-76 rssi_valid=1[0m
+[00:12:52.118,927] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=28 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:12:52.259,796] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1475 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-73 rssi_valid=1[0m
+[00:12:52.383,666] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4280 txn=2 state=ROUTER uid=b311f9a4769b66a0 flags=2 rssi=-77 rssi_valid=1[0m
+[00:12:52.447,387] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1482 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:52.450,408] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=81 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-66 rssi_valid=1[0m
+[00:12:52.842,163] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4144 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-73 rssi_valid=1[0m
+[00:12:52.887,268] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=733 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:52.931,762] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2294 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-74 rssi_valid=1[0m
+[00:12:53.116,973] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=29 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-73 rssi_valid=1[0m
+[00:12:53.120,147] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=29 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:12:53.359,619] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1477 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-73 rssi_valid=1[0m
+[00:12:53.463,928] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1484 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:53.548,583] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=83 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-65 rssi_valid=1[0m
+[00:12:53.879,608] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4146 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-74 rssi_valid=1[0m
+[00:12:53.904,235] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=734 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:54.030,181] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2295 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-75 rssi_valid=1[0m
+[00:12:54.135,314] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=30 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-73 rssi_valid=1[0m
+[00:12:54.138,519] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=30 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:12:54.457,427] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1479 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-73 rssi_valid=1[0m
+[00:12:54.480,590] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4285 txn=2 state=ROUTER uid=b311f9a4769b66a0 flags=2 rssi=-79 rssi_valid=1[0m
+[00:12:54.523,864] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1486 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:54.649,047] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=85 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-67 rssi_valid=1[0m
+[00:12:54.915,374] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=735 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:54.959,899] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4148 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-73 rssi_valid=1[0m
+[00:12:55.065,612] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2296 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-80 rssi_valid=1[0m
+[00:12:55.149,566] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=31 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-74 rssi_valid=1[0m
+[00:12:55.153,381] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=31 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:12:55.532,196] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1481 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-73 rssi_valid=1[0m
+[00:12:55.536,163] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4287 txn=2 state=ROUTER uid=b311f9a4769b66a0 flags=2 rssi=-79 rssi_valid=1[0m
+[00:12:55.599,853] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1488 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:55.664,611] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=87 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-66 rssi_valid=1[0m
+[00:12:55.931,274] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=736 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:55.975,158] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4150 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-74 rssi_valid=1[0m
+[00:12:56.101,837] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2297 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-76 rssi_valid=1[0m
+[00:12:56.167,724] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=32 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-74 rssi_valid=1[0m
+[00:12:56.172,210] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=32 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:12:56.573,150] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4289 txn=2 state=ROUTER uid=b311f9a4769b66a0 flags=2 rssi=-77 rssi_valid=1[0m
+[00:12:56.637,847] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1483 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-73 rssi_valid=1[0m
+[00:12:56.682,678] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1490 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:56.748,748] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=89 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-66 rssi_valid=1[0m
+[00:12:56.933,258] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=737 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:57.075,897] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4152 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-73 rssi_valid=1[0m
+[00:12:57.161,071] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2298 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-75 rssi_valid=1[0m
+[00:12:57.184,326] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=33 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-74 rssi_valid=1[0m
+[00:12:57.188,476] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=33 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:12:57.612,304] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4291 txn=2 state=ROUTER uid=b311f9a4769b66a0 flags=2 rssi=-77 rssi_valid=1[0m
+[00:12:57.696,807] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1492 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:57.701,354] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1485 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-73 rssi_valid=1[0m
+[00:12:57.946,594] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=738 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:58.130,859] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4154 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-74 rssi_valid=1[0m
+[00:12:58.196,441] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=34 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-73 rssi_valid=1[0m
+[00:12:58.199,981] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=34 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:12:58.266,326] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2299 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-75 rssi_valid=1[0m
+[00:12:58.678,497] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4293 txn=2 state=ROUTER uid=b311f9a4769b66a0 flags=2 rssi=-78 rssi_valid=1[0m
+[00:12:58.722,381] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1487 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-73 rssi_valid=1[0m
+[00:12:58.785,827] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1494 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:58.810,119] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=93 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-65 rssi_valid=1[0m
+[00:12:58.955,566] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=739 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:12:59.199,371] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=35 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-75 rssi_valid=1[0m
+[00:12:59.202,911] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=35 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:12:59.217,224] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4156 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-74 rssi_valid=1[0m
+[00:12:59.362,518] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2300 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-74 rssi_valid=1[0m
+[00:12:59.692,871] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4295 txn=2 state=ROUTER uid=b311f9a4769b66a0 flags=2 rssi=-83 rssi_valid=1[0m
+[00:12:59.796,295] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1496 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:12:59.821,319] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1489 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-74 rssi_valid=1[0m
+[00:12:59.907,012] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=95 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-68 rssi_valid=1[0m
+[00:12:59.971,923] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=740 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:13:00.213,409] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=36 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-75 rssi_valid=1[0m
+[00:13:00.216,308] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=36 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:13:00.294,586] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4158 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-74 rssi_valid=1[0m
+[00:13:00.462,982] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2301 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-75 rssi_valid=1[0m
+[00:13:00.752,471] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4297 txn=2 state=ROUTER uid=b311f9a4769b66a0 flags=2 rssi=-86 rssi_valid=1[0m
+[00:13:00.877,563] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1498 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:13:00.921,478] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1491 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-76 rssi_valid=1[0m
+[00:13:00.925,201] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=97 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-67 rssi_valid=1[0m
+[00:13:00.989,807] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=741 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:13:01.232,269] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=37 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-74 rssi_valid=1[0m
+[00:13:01.235,137] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=37 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:13:01.312,774] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4160 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-74 rssi_valid=1[0m
+[00:13:01.499,938] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2302 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-75 rssi_valid=1[0m
+[00:13:01.767,700] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4299 txn=2 state=ROUTER uid=b311f9a4769b66a0 flags=2 rssi=-85 rssi_valid=1[0m
+[00:13:01.931,823] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1500 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:13:01.934,417] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=99 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-68 rssi_valid=1[0m
+[00:13:01.978,302] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1493 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-73 rssi_valid=1[0m
+[00:13:02.002,624] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=742 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:13:02.246,612] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=38 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-75 rssi_valid=1[0m
+[00:13:02.250,427] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=38 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:13:02.325,927] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4162 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-74 rssi_valid=1[0m
+[00:13:02.864,105] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4301 txn=2 state=ROUTER uid=b311f9a4769b66a0 flags=2 rssi=-79 rssi_valid=1[0m
+[00:13:02.948,913] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1502 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:13:02.993,743] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=101 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-66 rssi_valid=1[0m
+[00:13:03.018,371] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=743 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:13:03.081,451] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1496 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-73 rssi_valid=1[0m
+[00:13:03.246,307] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=39 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-75 rssi_valid=1[0m
+[00:13:03.251,098] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=39 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:13:03.427,490] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4164 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-73 rssi_valid=1[0m
+[00:13:03.658,874] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2304 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-73 rssi_valid=1[0m
+[00:13:03.964,599] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4303 txn=2 state=ROUTER uid=b311f9a4769b66a0 flags=2 rssi=-79 rssi_valid=1[0m
+[00:13:03.968,261] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1504 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:13:04.031,890] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=744 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:13:04.095,031] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=103 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-66 rssi_valid=1[0m
+[00:13:04.098,327] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1498 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-72 rssi_valid=1[0m
+[00:13:04.263,214] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=40 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-74 rssi_valid=1[0m
+[00:13:04.267,059] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=40 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:13:04.505,401] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4166 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-73 rssi_valid=1[0m
+[00:13:04.676,300] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2305 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-73 rssi_valid=1[0m
+[00:13:04.982,055] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4305 txn=2 state=ROUTER uid=b311f9a4769b66a0 flags=2 rssi=-78 rssi_valid=1[0m
+[00:13:05.005,828] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1506 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:13:05.049,987] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=745 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:13:05.111,999] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=105 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-67 rssi_valid=1[0m
+[00:13:05.176,666] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1500 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-73 rssi_valid=1[0m
+[00:13:05.281,127] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=41 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-74 rssi_valid=1[0m
+[00:13:05.284,942] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=41 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:13:05.604,522] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4168 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-73 rssi_valid=1[0m
+[00:13:06.030,517] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1508 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:13:06.058,441] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=746 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:13:06.058,685] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4307 txn=2 state=ROUTER uid=b311f9a4769b66a0 flags=2 rssi=-76 rssi_valid=1[0m
+[00:13:06.180,084] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=107 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-65 rssi_valid=1[0m
+[00:13:06.265,869] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1502 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-73 rssi_valid=1[0m
+[00:13:06.289,428] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=42 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-73 rssi_valid=1[0m
+[00:13:06.294,219] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=42 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:13:06.672,058] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4170 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-73 rssi_valid=1[0m
+[00:13:06.817,352] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2307 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-78 rssi_valid=1[0m
+[00:13:07.042,846] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1510 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:13:07.066,528] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=747 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:13:07.088,317] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4309 txn=2 state=ROUTER uid=b311f9a4769b66a0 flags=2 rssi=-79 rssi_valid=1[0m
+[00:13:07.213,165] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=109 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-66 rssi_valid=1[0m
+[00:13:07.297,302] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=43 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-74 rssi_valid=1[0m
+[00:13:07.300,506] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=43 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:13:07.318,786] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1504 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-73 rssi_valid=1[0m
+[00:13:07.724,914] [0m<inf> main: RX type=HEARTBEAT src=1:2 dst=255:255 assigned=1:2 parent=1:254 seq=4172 txn=2 state=ROUTER uid=4af990155c3fd72e flags=2 rssi=-74 rssi_valid=1[0m
+[00:13:07.850,250] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=1:254 parent=1:254 seq=2308 txn=1 state=ROUTER uid=aad29b2712797f66 flags=2 rssi=-76 rssi_valid=1[0m
+[00:13:08.074,707] [0m<inf> main: TX type=DATA src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=748 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=-16 result=0[0m
+[00:13:08.140,075] [0m<inf> main: TX type=HEARTBEAT src=1:3 dst=255:255 assigned=1:3 parent=1:254 seq=1513 txn=2 state=ROUTER uid=b6e9a3dcf7ea7756 flags=2 tx_dbm=0 result=0[0m
+[00:13:08.145,629] [0m<inf> main: RX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4311 txn=2 state=ROUTER uid=b311f9a4769b66a0 flags=2 rssi=-82 rssi_valid=1[0m
+[00:13:08.252,136] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=2:254 parent=1:3 seq=111 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=2 rssi=-66 rssi_valid=1[0m
+[00:13:08.317,321] [0m<inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=44 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-74 rssi_valid=1[0m
+[00:13:08.321,197] [0m<inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=44 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0[0m
+[00:13:08.358,093] [0m<inf> main: RX type=HEARTBEAT src=1:4 dst=255:255 assigned=1:4 parent=1:254 seq=1506 txn=2 state=ROUTER uid=c0be0a54b95382c4 flags=2 rssi=-74 rssi_valid=1[0m

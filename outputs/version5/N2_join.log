@@ -1,0 +1,82 @@
+[00:00:00.000,732] [0m<inf> ieee802154_nrf5: nRF5 802154 radio initialized[0m
+*** Booting nRF Connect SDK v3.4.0-99553055607b ***
+*** Using Zephyr OS v4.4.0-bf801e4e3d19 ***
+[00:00:00.002,349] [0m<inf> main: START role=NODE state=UNREGISTERED address=255:254 uid=c0be0a54b95382c4 session=3711161279[0m
+[00:00:00.027,984] [0m<inf> radio: Interface UP: channel=15 PAN=0x1234 address=0xFFFE TX=0 dBm[0m
+[00:00:00.169,189] [0m<inf> main: STATE UNREGISTERED -> PROBING uid=c0be0a54b95382c4[0m
+[00:00:00.169,281] [0m<inf> main: LISTEN_START window_ms=4000 probe=0[0m
+[00:00:00.984,252] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=255:254 parent=1:1 seq=123 txn=2 state=PROBING uid=0000000000000000 flags=0 tx_dbm=4 rssi=-63 rssi_valid=1[0m
+[00:00:01.007,202] [0m<inf> main: RX type=HEARTBEAT src=3:254 dst=255:255 assigned=255:254 parent=1:1 seq=123 txn=2 state=PROBING uid=0000000000000000 flags=0 tx_dbm=8 rssi=-80 rssi_valid=1[0m
+[00:00:02.007,019] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=255:254 parent=1:1 seq=124 txn=2 state=PROBING uid=0000000000000000 flags=0 tx_dbm=4 rssi=-64 rssi_valid=1[0m
+[00:00:02.059,997] [0m<inf> main: RX type=HEARTBEAT src=3:254 dst=255:255 assigned=255:254 parent=1:1 seq=124 txn=2 state=PROBING uid=0000000000000000 flags=0 tx_dbm=8 rssi=-69 rssi_valid=1[0m
+[00:00:02.888,946] [0m<inf> main: DROP invalid_packet error=-22[0m
+[00:00:02.893,798] [0m<inf> main: DROP invalid_packet error=-22[0m
+[00:00:02.896,148] [0m<inf> main: DROP invalid_packet error=-22[0m
+[00:00:02.898,071] [0m<inf> main: DROP invalid_packet error=-22[0m
+[00:00:02.902,374] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=255:254 parent=1:254 seq=0 txn=1 state=PROBING uid=0000000000000000 flags=3 tx_dbm=0 rssi=-36 rssi_valid=1[0m
+[00:00:03.026,519] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=255:254 parent=1:1 seq=125 txn=2 state=PROBING uid=0000000000000000 flags=0 tx_dbm=4 rssi=-64 rssi_valid=1[0m
+[00:00:03.111,999] [0m<inf> main: RX type=HEARTBEAT src=3:254 dst=255:255 assigned=255:254 parent=1:1 seq=125 txn=2 state=PROBING uid=0000000000000000 flags=0 tx_dbm=8 rssi=-64 rssi_valid=1[0m
+[00:00:03.901,092] [0m<inf> main: DROP invalid_packet error=-22[0m
+[00:00:03.946,014] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=255:254 parent=1:254 seq=1 txn=1 state=PROBING uid=0000000000000000 flags=3 tx_dbm=0 rssi=-38 rssi_valid=1[0m
+[00:00:04.187,957] [0m<inf> main: SKIP_NOT_CONNECTED parent=2:254 heard=3[0m
+[00:00:04.188,049] [0m<inf> main: SKIP_NOT_CONNECTED parent=3:254 heard=3[0m
+[00:00:04.188,110] [0m<inf> main: SKIP_LOSSY parent=1:254 heard=2[0m
+[00:00:04.188,171] [0m<inf> main: DISCOVERY_EMPTY windows=1[0m
+[00:00:04.188,262] [0m<inf> main: LISTEN_START window_ms=4000 probe=1[0m
+[00:00:04.188,323] [0m<inf> main: DISCOVERY_PROBE power_dbm=8 seq=1[0m
+[00:00:04.191,619] [0m<inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1 txn=1 state=PROBING uid=c0be0a54b95382c4 flags=0 tx_dbm=8 result=0[0m
+[00:00:04.196,502] [0m<inf> main: RX type=HEARTBEAT src=3:254 dst=255:255 assigned=255:254 parent=1:1 seq=126 txn=2 state=PROBING uid=0000000000000000 flags=0 tx_dbm=8 rssi=-71 rssi_valid=1[0m
+[00:00:04.241,149] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:254 assigned=255:254 parent=1:254 seq=3 txn=1 state=PROBING uid=c0be0a54b95382c4 flags=7 tx_dbm=8 rssi=-32 rssi_valid=1[0m
+[00:00:04.904,663] [0m<inf> main: DROP invalid_packet error=-22[0m
+[00:00:05.013,610] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=255:254 parent=1:254 seq=2 txn=1 state=PROBING uid=0000000000000000 flags=3 tx_dbm=0 rssi=-38 rssi_valid=1[0m
+[00:00:05.202,239] [0m<inf> main: RX type=HEARTBEAT src=3:254 dst=255:255 assigned=255:254 parent=1:1 seq=127 txn=2 state=PROBING uid=0000000000000000 flags=0 tx_dbm=8 rssi=-69 rssi_valid=1[0m
+[00:00:06.034,912] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=255:254 parent=1:254 seq=3 txn=1 state=PROBING uid=0000000000000000 flags=3 tx_dbm=0 rssi=-38 rssi_valid=1[0m
+[00:00:06.242,187] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=255:254 parent=1:1 seq=128 txn=2 state=PROBING uid=0000000000000000 flags=0 tx_dbm=4 rssi=-65 rssi_valid=1[0m
+[00:00:06.267,272] [0m<inf> main: RX type=HEARTBEAT src=3:254 dst=255:255 assigned=255:254 parent=1:1 seq=128 txn=2 state=PROBING uid=0000000000000000 flags=0 tx_dbm=8 rssi=-68 rssi_valid=1[0m
+[00:00:07.089,721] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=255:254 parent=1:254 seq=4 txn=1 state=PROBING uid=0000000000000000 flags=3 tx_dbm=0 rssi=-39 rssi_valid=1[0m
+[00:00:07.256,164] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=255:254 parent=1:1 seq=129 txn=2 state=PROBING uid=0000000000000000 flags=0 tx_dbm=4 rssi=-65 rssi_valid=1[0m
+[00:00:07.280,029] [0m<inf> main: RX type=HEARTBEAT src=3:254 dst=255:255 assigned=255:254 parent=1:1 seq=129 txn=2 state=PROBING uid=0000000000000000 flags=0 tx_dbm=8 rssi=-68 rssi_valid=1[0m
+[00:00:07.950,622] [0m<inf> main: RX type=HEARTBEAT src=3:254 dst=255:255 assigned=255:254 parent=1:254 seq=130 txn=2 state=PROBING uid=0000000000000000 flags=3 tx_dbm=8 rssi=-68 rssi_valid=1[0m
+[00:00:07.960,357] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=255:254 parent=1:254 seq=130 txn=2 state=PROBING uid=0000000000000000 flags=3 tx_dbm=4 rssi=-65 rssi_valid=1[0m
+[00:00:08.129,547] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=255:254 parent=1:254 seq=5 txn=1 state=PROBING uid=0000000000000000 flags=3 tx_dbm=8 rssi=-32 rssi_valid=1[0m
+[00:00:08.190,124] [0m<inf> main: PARENT_SELECTED parent=1:254 hop=1 loss_db=41 heard=4 probe_reply=1 uplink_dbm=-20[0m
+[00:00:08.190,216] [0m<inf> main: STATE PROBING -> WAITING_FOR_JOIN_RESPONSE uid=c0be0a54b95382c4[0m
+[00:00:08.193,634] [0m<inf> main: TX type=JOIN_REQ src=255:254 dst=1:254 assigned=255:254 parent=1:254 seq=2 txn=2 state=WAITING_FOR_JOIN_RESPONSE uid=c0be0a54b95382c4 flags=0 tx_dbm=-20 result=0[0m
+[00:00:08.196,838] [0m<inf> main: RX type=JOIN_RESP src=1:254 dst=1:1 assigned=1:1 parent=255:254 seq=2 txn=2 state=WAITING_FOR_JOIN_RESPONSE uid=c0be0a54b95382c4 flags=0 tx_dbm=8 rssi=-32 rssi_valid=1[0m
+[00:00:08.231,201] [0m<inf> radio: Interface UP: channel=15 PAN=0x1234 address=0x0101 TX=0 dBm[0m
+[00:00:08.231,414] [0m<inf> main: STATE WAITING_FOR_JOIN_RESPONSE -> REGISTERED uid=c0be0a54b95382c4[0m
+[00:00:08.234,954] [0m<inf> main: TX type=JOIN_ACK src=1:1 dst=1:254 assigned=1:1 parent=1:254 seq=3 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=0 tx_dbm=-20 result=0[0m
+[00:00:08.962,738] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=255:254 parent=1:254 seq=131 txn=2 state=REGISTERED uid=0000000000000000 flags=3 tx_dbm=4 rssi=-65 rssi_valid=1[0m
+[00:00:09.008,148] [0m<inf> main: RX type=HEARTBEAT src=3:254 dst=255:255 assigned=255:254 parent=1:254 seq=131 txn=2 state=REGISTERED uid=0000000000000000 flags=3 tx_dbm=8 rssi=-68 rssi_valid=1[0m
+[00:00:09.154,266] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=255:254 parent=1:254 seq=6 txn=1 state=REGISTERED uid=0000000000000000 flags=3 tx_dbm=8 rssi=-32 rssi_valid=1[0m
+[00:00:09.217,834] [0m<inf> main: TX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=0 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=3 tx_dbm=0 result=0[0m
+[00:00:09.222,442] [0m<inf> main: TX type=DATA src=1:1 dst=1:254 assigned=1:1 parent=1:254 seq=1 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=0 tx_dbm=-20 result=0[0m
+[00:00:10.038,696] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=255:254 parent=1:254 seq=132 txn=2 state=REGISTERED uid=0000000000000000 flags=3 tx_dbm=4 rssi=-59 rssi_valid=1[0m
+[00:00:10.224,609] [0m<inf> main: TX type=DATA src=1:1 dst=1:254 assigned=1:1 parent=1:254 seq=2 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=0 tx_dbm=-20 result=0[0m
+[00:00:10.224,853] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=255:254 parent=1:254 seq=7 txn=1 state=REGISTERED uid=0000000000000000 flags=3 tx_dbm=8 rssi=-32 rssi_valid=1[0m
+[00:00:10.247,222] [0m<inf> main: TX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=1 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=3 tx_dbm=0 result=0[0m
+[00:00:11.103,088] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=255:254 parent=1:254 seq=133 txn=2 state=REGISTERED uid=0000000000000000 flags=3 tx_dbm=4 rssi=-65 rssi_valid=1[0m
+[00:00:11.168,334] [0m<inf> main: RX type=HEARTBEAT src=3:254 dst=255:255 assigned=255:254 parent=1:254 seq=133 txn=2 state=REGISTERED uid=0000000000000000 flags=3 tx_dbm=8 rssi=-69 rssi_valid=1[0m
+[00:00:11.233,428] [0m<inf> main: TX type=DATA src=1:1 dst=1:254 assigned=1:1 parent=1:254 seq=3 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=0 tx_dbm=-20 result=0[0m
+[00:00:11.290,832] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=255:254 parent=1:254 seq=8 txn=1 state=REGISTERED uid=0000000000000000 flags=3 tx_dbm=8 rssi=-32 rssi_valid=1[0m
+[00:00:11.335,205] [0m<inf> main: TX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=2 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=3 tx_dbm=0 result=0[0m
+[00:00:12.193,664] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=255:254 parent=1:254 seq=134 txn=2 state=REGISTERED uid=0000000000000000 flags=3 tx_dbm=4 rssi=-66 rssi_valid=1[0m
+[00:00:12.238,586] [0m<inf> main: TX type=DATA src=1:1 dst=1:254 assigned=1:1 parent=1:254 seq=4 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=0 tx_dbm=-20 result=0[0m
+[00:00:12.257,019] [0m<inf> main: RX type=HEARTBEAT src=3:254 dst=255:255 assigned=255:254 parent=1:254 seq=134 txn=2 state=REGISTERED uid=0000000000000000 flags=3 tx_dbm=8 rssi=-69 rssi_valid=1[0m
+[00:00:12.320,526] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=255:254 parent=1:254 seq=9 txn=1 state=REGISTERED uid=0000000000000000 flags=3 tx_dbm=8 rssi=-32 rssi_valid=1[0m
+[00:00:12.424,987] [0m<inf> main: TX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=3 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=3 tx_dbm=0 result=0[0m
+[00:00:13.253,509] [0m<inf> main: TX type=DATA src=1:1 dst=1:254 assigned=1:1 parent=1:254 seq=5 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=0 tx_dbm=-20 result=0[0m
+[00:00:13.282,897] [0m<inf> main: RX type=HEARTBEAT src=3:254 dst=255:255 assigned=255:254 parent=1:254 seq=135 txn=2 state=REGISTERED uid=0000000000000000 flags=3 tx_dbm=8 rssi=-68 rssi_valid=1[0m
+[00:00:13.306,121] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=255:254 parent=1:254 seq=135 txn=2 state=REGISTERED uid=0000000000000000 flags=3 tx_dbm=4 rssi=-64 rssi_valid=1[0m
+[00:00:13.350,891] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=255:254 parent=1:254 seq=10 txn=1 state=REGISTERED uid=0000000000000000 flags=3 tx_dbm=8 rssi=-32 rssi_valid=1[0m
+[00:00:13.438,140] [0m<inf> main: TX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=4 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=3 tx_dbm=0 result=0[0m
+[00:00:14.268,249] [0m<inf> main: TX type=DATA src=1:1 dst=1:254 assigned=1:1 parent=1:254 seq=6 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=0 tx_dbm=-20 result=0[0m
+[00:00:14.321,563] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=255:254 parent=1:254 seq=136 txn=2 state=REGISTERED uid=0000000000000000 flags=3 tx_dbm=4 rssi=-65 rssi_valid=1[0m
+[00:00:14.387,176] [0m<inf> main: RX type=HEARTBEAT src=3:254 dst=255:255 assigned=255:254 parent=1:254 seq=136 txn=2 state=REGISTERED uid=0000000000000000 flags=3 tx_dbm=8 rssi=-68 rssi_valid=1[0m
+[00:00:14.431,976] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=255:254 parent=1:254 seq=11 txn=1 state=REGISTERED uid=0000000000000000 flags=3 tx_dbm=8 rssi=-32 rssi_valid=1[0m
+[00:00:14.496,795] [0m<inf> main: TX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=5 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=3 tx_dbm=0 result=0[0m
+[00:00:15.285,339] [0m<inf> main: TX type=DATA src=1:1 dst=1:254 assigned=1:1 parent=1:254 seq=7 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=0 tx_dbm=-20 result=0[0m
+[00:00:15.379,669] [0m<inf> main: RX type=HEARTBEAT src=2:254 dst=255:255 assigned=255:254 parent=1:254 seq=137 txn=2 state=REGISTERED uid=0000000000000000 flags=3 tx_dbm=4 rssi=-67 rssi_valid=1[0m
+[00:00:15.404,785] [0m<inf> main: RX type=HEARTBEAT src=3:254 dst=255:255 assigned=255:254 parent=1:254 seq=137 txn=2 state=REGISTERED uid=0000000000000000 flags=3 tx_dbm=8 rssi=-69 rssi_valid=1[0m
+[00:00:15.508,789] [0m<inf> main: RX type=HEARTBEAT src=1:254 dst=255:255 assigned=255:254 parent=1:254 seq=12 txn=1 state=REGISTERED uid=0000000000000000 flags=3 tx_dbm=8 rssi=-32 rssi_valid=1[0m
+[00:00:15.592,163] [0m<inf> main: TX type=HEARTBEAT src=1:1 dst=255:255 assigned=1:1 parent=1:254 seq=6 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=3 tx_dbm=0 result=0[0m

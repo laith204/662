@@ -1,0 +1,18 @@
+[00:00:00.002,349] <inf> main: START role=NODE state=UNREGISTERED address=255:254 uid=c0be0a54b95382c4 session=3711161279
+[00:00:00.027,984] <inf> radio: Interface UP: channel=15 PAN=0x1234 address=0xFFFE TX=0 dBm
+[00:00:00.169,189] <inf> main: STATE UNREGISTERED -> PROBING uid=c0be0a54b95382c4
+[00:00:00.169,281] <inf> main: LISTEN_START window_ms=4000 probe=0
+[00:00:04.187,957] <inf> main: SKIP_NOT_CONNECTED parent=2:254 heard=3
+[00:00:04.188,049] <inf> main: SKIP_NOT_CONNECTED parent=3:254 heard=3
+[00:00:04.188,110] <inf> main: SKIP_LOSSY parent=1:254 heard=2
+[00:00:04.188,171] <inf> main: DISCOVERY_EMPTY windows=1
+[00:00:04.188,262] <inf> main: LISTEN_START window_ms=4000 probe=1
+[00:00:04.188,323] <inf> main: DISCOVERY_PROBE power_dbm=8 seq=1
+[00:00:04.191,619] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1 txn=1 state=PROBING uid=c0be0a54b95382c4 flags=0 tx_dbm=8 result=0
+[00:00:08.190,124] <inf> main: PARENT_SELECTED parent=1:254 hop=1 loss_db=41 heard=4 probe_reply=1 uplink_dbm=-20
+[00:00:08.190,216] <inf> main: STATE PROBING -> WAITING_FOR_JOIN_RESPONSE uid=c0be0a54b95382c4
+[00:00:08.193,634] <inf> main: TX type=JOIN_REQ src=255:254 dst=1:254 assigned=255:254 parent=1:254 seq=2 txn=2 state=WAITING_FOR_JOIN_RESPONSE uid=c0be0a54b95382c4 flags=0 tx_dbm=-20 result=0
+[00:00:08.196,838] <inf> main: RX type=JOIN_RESP src=1:254 dst=1:1 assigned=1:1 parent=255:254 seq=2 txn=2 state=WAITING_FOR_JOIN_RESPONSE uid=c0be0a54b95382c4 flags=0 tx_dbm=8 rssi=-32 rssi_valid=1
+[00:00:08.231,201] <inf> radio: Interface UP: channel=15 PAN=0x1234 address=0x0101 TX=0 dBm
+[00:00:08.231,414] <inf> main: STATE WAITING_FOR_JOIN_RESPONSE -> REGISTERED uid=c0be0a54b95382c4
+[00:00:08.234,954] <inf> main: TX type=JOIN_ACK src=1:1 dst=1:254 assigned=1:1 parent=1:254 seq=3 txn=2 state=REGISTERED uid=c0be0a54b95382c4 flags=0 tx_dbm=-20 result=0

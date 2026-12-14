@@ -1,0 +1,23 @@
+[00:00:00.002,380] <inf> main: START role=NODE state=UNREGISTERED address=255:254 uid=1cbd7e1b9accdb76 session=811778983
+[00:00:00.118,011] <inf> main: STATE UNREGISTERED -> PROBING uid=1cbd7e1b9accdb76
+[00:00:00.118,103] <inf> main: DISCOVERY_START levels=8 probes_per_power=3
+[00:00:00.118,286] <inf> main: DISCOVERY_PROBE power_dbm=-20 attempt=1/3 seq=1
+[00:00:15.680,664] <inf> main: CANDIDATE parent=1:3 hop=1 rssi=-78 tested_dbm=-8 replies=3
+[00:00:31.967,834] <inf> main: RX type=HEARTBEAT src=1:254 dst=255:254 assigned=1:254 parent=1:254 seq=24 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=1 rssi=-72 rssi_valid=1
+[00:00:31.972,656] <inf> main: RX type=HEARTBEAT src=1:4 dst=255:254 assigned=1:4 parent=1:254 seq=24 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=1 rssi=-74 rssi_valid=1
+[00:00:31.996,398] <inf> main: RX type=HEARTBEAT src=1:3 dst=255:254 assigned=1:3 parent=1:254 seq=24 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=1 rssi=-63 rssi_valid=1
+[00:00:32.020,111] <inf> main: RX type=HEARTBEAT src=1:1 dst=255:254 assigned=1:1 parent=1:254 seq=24 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=1 rssi=-67 rssi_valid=1
+[00:00:32.302,185] <inf> main: PARENT_SELECTED parent=1:3 hop=2 tested_dbm=-8 uplink_dbm=-4
+[00:00:32.302,276] <inf> main: STATE PROBING -> WAITING_FOR_JOIN_RESPONSE uid=1cbd7e1b9accdb76
+[00:00:32.306,976] <inf> main: TX type=JOIN_REQ src=255:254 dst=1:3 assigned=255:254 parent=1:3 seq=2 txn=2 state=WAITING_FOR_JOIN_RESPONSE uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-4 result=0
+[00:00:32.321,197] <inf> main: RX type=JOIN_RESP src=1:3 dst=2:254 assigned=2:254 parent=1:3 seq=2 txn=2 state=WAITING_FOR_JOIN_RESPONSE uid=1cbd7e1b9accdb76 flags=0 rssi=-64 rssi_valid=1
+[00:00:32.347,442] <inf> radio: Interface UP: channel=15 PAN=0x1234 address=0x02FE TX=0 dBm
+[00:00:32.347,869] <inf> main: CLUSTERHEAD network=2 address=2:254 router=1:3 hop=2 uid=1cbd7e1b9accdb76
+[00:00:32.347,961] <inf> main: STATE WAITING_FOR_JOIN_RESPONSE -> CLUSTERHEAD uid=1cbd7e1b9accdb76
+[00:00:32.352,416] <inf> main: TX type=JOIN_ACK src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=26 txn=2 state=CLUSTERHEAD uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-4 result=0
+[00:00:33.344,360] <inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=1 txn=2 state=CLUSTERHEAD uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-4 result=0
+[00:00:34.346,679] <inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=2 txn=2 state=CLUSTERHEAD uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-4 result=0
+[00:00:35.347,991] <inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=3 txn=2 state=CLUSTERHEAD uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-4 result=0
+[00:00:36.348,663] <inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=4 txn=2 state=CLUSTERHEAD uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-4 result=0
+[00:00:37.353,515] <inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=5 txn=2 state=CLUSTERHEAD uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-4 result=0
+[00:00:38.369,110] <inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=6 txn=2 state=CLUSTERHEAD uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-4 result=0

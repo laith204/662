@@ -1,0 +1,31 @@
+[00:12:22.127,288] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=23 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=0 rssi=-61 rssi_valid=1
+[00:12:22.152,618] <inf> main: RX type=HEARTBEAT src=1:254 dst=255:254 assigned=1:254 parent=1:254 seq=23 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-68 rssi_valid=1
+[00:12:22.196,411] <inf> main: RX type=HEARTBEAT src=1:1 dst=255:254 assigned=1:1 parent=1:254 seq=23 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-79 rssi_valid=1
+[00:12:22.225,646] <inf> main: TX type=HEARTBEAT src=1:3 dst=255:254 assigned=1:3 parent=1:254 seq=23 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 tx_dbm=8 result=0
+[00:12:23.444,610] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=24 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=0 rssi=-61 rssi_valid=1
+[00:12:23.468,994] <inf> main: RX type=HEARTBEAT src=1:4 dst=255:254 assigned=1:4 parent=1:254 seq=24 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-71 rssi_valid=1
+[00:12:23.472,686] <inf> main: RX type=HEARTBEAT src=1:254 dst=255:254 assigned=1:254 parent=1:254 seq=24 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-70 rssi_valid=1
+[00:12:23.540,283] <inf> main: RX type=HEARTBEAT src=1:2 dst=255:254 assigned=1:2 parent=1:254 seq=24 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 rssi=-68 rssi_valid=1
+[00:12:23.543,853] <inf> main: TX type=HEARTBEAT src=1:3 dst=255:254 assigned=1:3 parent=1:254 seq=24 txn=0 state=REGISTERED uid=1cbd7e1b9accdb76 flags=1 tx_dbm=8 result=0
+[00:12:23.804,229] <inf> main: RX type=JOIN_REQ src=255:254 dst=1:3 assigned=255:254 parent=1:3 seq=2 txn=2 state=REGISTERED uid=1cbd7e1b9accdb76 flags=0 rssi=-74 rssi_valid=1
+[00:12:23.804,321] <inf> main: NETID_REQUEST joiner_uid=1cbd7e1b9accdb76 router=1:3 hop=2 txn=2
+[00:12:23.807,556] <inf> main: TX type=NETID_REQ src=1:3 dst=1:254 assigned=255:254 parent=1:3 seq=2 txn=2 state=REGISTERED uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0
+[00:12:23.811,889] <inf> main: RX type=NETID_RESP src=1:254 dst=1:3 assigned=2:254 parent=1:3 seq=2 txn=2 state=REGISTERED uid=1cbd7e1b9accdb76 flags=0 rssi=-70 rssi_valid=1
+[00:12:23.811,950] <inf> main: LOUD_CHILD uid=1cbd7e1b9accdb76 tx_dbm=8
+[00:12:23.812,072] <inf> main: NETID_RECEIVED network=2 clusterhead=2:254 joiner_uid=1cbd7e1b9accdb76
+[00:12:23.812,133] <inf> main: NETWORK_ROUTE network=2 via=2:254
+[00:12:23.815,063] <inf> main: TX type=JOIN_RESP src=1:3 dst=2:254 assigned=2:254 parent=1:3 seq=2 txn=2 state=REGISTERED uid=1cbd7e1b9accdb76 flags=0 tx_dbm=8 result=0
+[00:12:23.820,800] <inf> main: DROP invalid_packet error=-122
+[00:12:23.825,836] <inf> main: DROP invalid_packet error=-122
+[00:12:23.831,268] <inf> main: DROP invalid_packet error=-122
+[00:12:23.834,899] <inf> main: DROP invalid_packet error=-122
+[00:12:23.837,280] <inf> main: DROP invalid_packet error=-122
+[00:12:23.839,019] <inf> main: DROP invalid_packet error=-122
+[00:12:23.842,651] <inf> main: RX type=JOIN_ACK src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=26 txn=2 state=REGISTERED uid=1cbd7e1b9accdb76 flags=0 rssi=-74 rssi_valid=1
+[00:12:23.842,742] <inf> main: ROUTER between network=1 and network=2 uid=b6e9a3dcf7ea7756
+[00:12:23.842,834] <inf> main: STATE REGISTERED -> ROUTER uid=b6e9a3dcf7ea7756
+[00:12:23.847,656] <inf> main: TX type=JOIN_ACK src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=26 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0
+[00:12:24.823,242] <inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=1 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-74 rssi_valid=1
+[00:12:24.827,056] <inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=1 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0
+[00:12:25.833,282] <inf> main: RX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=2 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 rssi=-75 rssi_valid=1
+[00:12:25.841,033] <inf> main: TX type=DATA src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=2 txn=2 state=ROUTER uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0

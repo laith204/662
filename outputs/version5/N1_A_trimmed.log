@@ -1,0 +1,36 @@
+[00:00:00.002,380] <inf> main: START role=NODE state=UNREGISTERED address=255:254 uid=c0be0a54b95382c4 session=71163627
+[00:00:00.017,761] <inf> radio: Interface UP: channel=15 PAN=0x1234 address=0xFFFE TX=0 dBm
+[00:00:00.440,948] <inf> main: STATE UNREGISTERED -> PROBING uid=c0be0a54b95382c4
+[00:00:00.441,040] <inf> main: LISTEN_START window_ms=4000 probe=0
+[00:00:04.449,249] <inf> main: DISCOVERY_EMPTY windows=1
+[00:00:04.449,340] <inf> main: LISTEN_START window_ms=4000 probe=1
+[00:00:04.449,432] <inf> main: DISCOVERY_PROBE power_dbm=8 seq=1
+[00:00:04.453,369] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1 txn=1 state=PROBING uid=c0be0a54b95382c4 flags=0 tx_dbm=8 result=0
+[00:00:08.461,608] <inf> main: DISCOVERY_EMPTY windows=2
+[00:00:08.461,700] <inf> main: LISTEN_START window_ms=4000 probe=1
+[00:00:08.461,791] <inf> main: DISCOVERY_PROBE power_dbm=8 seq=2
+[00:00:08.465,393] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=2 txn=1 state=PROBING uid=c0be0a54b95382c4 flags=0 tx_dbm=8 result=0
+[00:00:12.473,632] <inf> main: DISCOVERY_EMPTY windows=3
+[00:00:12.473,724] <inf> main: LISTEN_START window_ms=4000 probe=1
+[00:00:12.473,815] <inf> main: DISCOVERY_PROBE power_dbm=8 seq=3
+[00:00:12.476,257] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=3 txn=1 state=PROBING uid=c0be0a54b95382c4 flags=0 tx_dbm=8 result=0
+[00:00:16.484,497] <inf> main: DISCOVERY_EMPTY windows=4
+[00:00:16.484,588] <inf> main: LISTEN_START window_ms=4000 probe=1
+[00:00:16.484,680] <inf> main: DISCOVERY_PROBE power_dbm=8 seq=4
+[00:00:16.487,121] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=4 txn=1 state=PROBING uid=c0be0a54b95382c4 flags=0 tx_dbm=8 result=0
+[00:00:20.495,361] <inf> main: DISCOVERY_EMPTY windows=5
+[00:00:20.495,452] <inf> main: LISTEN_START window_ms=4000 probe=1
+[00:00:20.495,544] <inf> main: DISCOVERY_PROBE power_dbm=8 seq=5
+[00:00:20.499,145] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=5 txn=1 state=PROBING uid=c0be0a54b95382c4 flags=0 tx_dbm=8 result=0
+[00:00:24.507,385] <inf> main: DISCOVERY_EMPTY windows=6
+[00:00:24.507,476] <inf> main: LISTEN_START window_ms=4000 probe=1
+[00:00:24.507,568] <inf> main: DISCOVERY_PROBE power_dbm=8 seq=6
+[00:00:24.510,864] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=6 txn=1 state=PROBING uid=c0be0a54b95382c4 flags=0 tx_dbm=8 result=0
+[00:00:28.519,104] <inf> main: DISCOVERY_EMPTY windows=7
+[00:00:28.519,195] <inf> main: LISTEN_START window_ms=4000 probe=1
+[00:00:28.519,287] <inf> main: DISCOVERY_PROBE power_dbm=8 seq=7
+[00:00:28.523,864] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=7 txn=1 state=PROBING uid=c0be0a54b95382c4 flags=0 tx_dbm=8 result=0
+[00:00:32.532,104] <inf> main: DISCOVERY_EMPTY windows=8
+[00:00:32.532,196] <inf> main: LISTEN_START window_ms=4000 probe=1
+[00:00:32.532,287] <inf> main: DISCOVERY_PROBE power_dbm=8 seq=8
+[00:00:32.544,921] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=8 txn=1 state=PROBING uid=c0be0a54b95382c4 flags=0 tx_dbm=8 result=0

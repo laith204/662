@@ -1,0 +1,39 @@
+[00:00:00.000,732] [0m<inf> ieee802154_nrf5: nRF5 802154 radio initialized[0m
+*** Booting nRF Connect SDK v3.4.0-99553055607b ***
+*** Using Zephyr OS v4.4.0-bf801e4e3d19 ***
+[00:00:00.002,380] [0m<inf> main: START role=NODE state=UNREGISTERED address=255:254 uid=c0be0a54b95382c4 session=71163627[0m
+[00:00:00.017,761] [0m<inf> radio: Interface UP: channel=15 PAN=0x1234 address=0xFFFE TX=0 dBm[0m
+[00:00:00.440,948] [0m<inf> main: STATE UNREGISTERED -> PROBING uid=c0be0a54b95382c4[0m
+[00:00:00.441,040] [0m<inf> main: LISTEN_START window_ms=4000 probe=0[0m
+[00:00:04.449,249] [0m<inf> main: DISCOVERY_EMPTY windows=1[0m
+[00:00:04.449,340] [0m<inf> main: LISTEN_START window_ms=4000 probe=1[0m
+[00:00:04.449,432] [0m<inf> main: DISCOVERY_PROBE power_dbm=8 seq=1[0m
+[00:00:04.453,369] [0m<inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1 txn=1 state=PROBING uid=c0be0a54b95382c4 flags=0 tx_dbm=8 result=0[0m
+[00:00:08.461,608] [0m<inf> main: DISCOVERY_EMPTY windows=2[0m
+[00:00:08.461,700] [0m<inf> main: LISTEN_START window_ms=4000 probe=1[0m
+[00:00:08.461,791] [0m<inf> main: DISCOVERY_PROBE power_dbm=8 seq=2[0m
+[00:00:08.465,393] [0m<inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=2 txn=1 state=PROBING uid=c0be0a54b95382c4 flags=0 tx_dbm=8 result=0[0m
+[00:00:12.473,632] [0m<inf> main: DISCOVERY_EMPTY windows=3[0m
+[00:00:12.473,724] [0m<inf> main: LISTEN_START window_ms=4000 probe=1[0m
+[00:00:12.473,815] [0m<inf> main: DISCOVERY_PROBE power_dbm=8 seq=3[0m
+[00:00:12.476,257] [0m<inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=3 txn=1 state=PROBING uid=c0be0a54b95382c4 flags=0 tx_dbm=8 result=0[0m
+[00:00:16.484,497] [0m<inf> main: DISCOVERY_EMPTY windows=4[0m
+[00:00:16.484,588] [0m<inf> main: LISTEN_START window_ms=4000 probe=1[0m
+[00:00:16.484,680] [0m<inf> main: DISCOVERY_PROBE power_dbm=8 seq=4[0m
+[00:00:16.487,121] [0m<inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=4 txn=1 state=PROBING uid=c0be0a54b95382c4 flags=0 tx_dbm=8 result=0[0m
+[00:00:20.495,361] [0m<inf> main: DISCOVERY_EMPTY windows=5[0m
+[00:00:20.495,452] [0m<inf> main: LISTEN_START window_ms=4000 probe=1[0m
+[00:00:20.495,544] [0m<inf> main: DISCOVERY_PROBE power_dbm=8 seq=5[0m
+[00:00:20.499,145] [0m<inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=5 txn=1 state=PROBING uid=c0be0a54b95382c4 flags=0 tx_dbm=8 result=0[0m
+[00:00:24.507,385] [0m<inf> main: DISCOVERY_EMPTY windows=6[0m
+[00:00:24.507,476] [0m<inf> main: LISTEN_START window_ms=4000 probe=1[0m
+[00:00:24.507,568] [0m<inf> main: DISCOVERY_PROBE power_dbm=8 seq=6[0m
+[00:00:24.510,864] [0m<inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=6 txn=1 state=PROBING uid=c0be0a54b95382c4 flags=0 tx_dbm=8 result=0[0m
+[00:00:28.519,104] [0m<inf> main: DISCOVERY_EMPTY windows=7[0m
+[00:00:28.519,195] [0m<inf> main: LISTEN_START window_ms=4000 probe=1[0m
+[00:00:28.519,287] [0m<inf> main: DISCOVERY_PROBE power_dbm=8 seq=7[0m
+[00:00:28.523,864] [0m<inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=7 txn=1 state=PROBING uid=c0be0a54b95382c4 flags=0 tx_dbm=8 result=0[0m
+[00:00:32.532,104] [0m<inf> main: DISCOVERY_EMPTY windows=8[0m
+[00:00:32.532,196] [0m<inf> main: LISTEN_START window_ms=4000 probe=1[0m
+[00:00:32.532,287] [0m<inf> main: DISCOVERY_PROBE power_dbm=8 seq=8[0m
+[00:00:32.544,921] [0m<inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=8 txn=1 state=PROBING uid=c0be0a54b95382c4 flags=0 tx_dbm=8 result=0[0m

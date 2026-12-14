@@ -1,0 +1,49 @@
+[00:01:04.471,466] <inf> main: DISCOVERY_PROBE power_dbm=-20 attempt=1/3 seq=49
+[00:01:04.475,494] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=49 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-20 result=0
+[00:01:05.938,873] <inf> main: DISCOVERY_PROBE power_dbm=-20 attempt=2/3 seq=50
+[00:01:05.943,237] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=50 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-20 result=0
+[00:01:07.205,413] <inf> main: DISCOVERY_PROBE power_dbm=-20 attempt=3/3 seq=51
+[00:01:07.208,221] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=51 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-20 result=0
+[00:01:08.421,203] <inf> main: DISCOVERY_PROBE power_dbm=-16 attempt=1/3 seq=52
+[00:01:08.424,072] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=52 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0
+[00:01:09.681,701] <inf> main: DISCOVERY_PROBE power_dbm=-16 attempt=2/3 seq=53
+[00:01:09.686,096] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=53 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0
+[00:01:11.185,699] <inf> main: DISCOVERY_PROBE power_dbm=-16 attempt=3/3 seq=54
+[00:01:11.189,758] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=54 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0
+[00:01:12.468,231] <inf> main: DISCOVERY_PROBE power_dbm=-12 attempt=1/3 seq=55
+[00:01:12.471,649] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=55 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-12 result=0
+[00:01:13.708,923] <inf> main: DISCOVERY_PROBE power_dbm=-12 attempt=2/3 seq=56
+[00:01:13.712,036] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=56 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-12 result=0
+[00:01:15.217,895] <inf> main: DISCOVERY_PROBE power_dbm=-12 attempt=3/3 seq=57
+[00:01:15.220,764] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=57 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-12 result=0
+[00:01:16.638,214] <inf> main: DISCOVERY_PROBE power_dbm=-8 attempt=1/3 seq=58
+[00:01:16.641,082] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=58 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-8 result=0
+[00:01:17.959,106] <inf> main: DISCOVERY_PROBE power_dbm=-8 attempt=2/3 seq=59
+[00:01:17.962,585] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=59 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-8 result=0
+[00:01:19.341,613] <inf> main: DISCOVERY_PROBE power_dbm=-8 attempt=3/3 seq=60
+[00:01:19.345,367] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=60 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-8 result=0
+[00:01:20.765,960] <inf> main: DISCOVERY_PROBE power_dbm=-4 attempt=1/3 seq=61
+[00:01:20.770,324] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=61 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-4 result=0
+[00:01:22.028,594] <inf> main: DISCOVERY_PROBE power_dbm=-4 attempt=2/3 seq=62
+[00:01:22.032,989] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=62 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-4 result=0
+[00:01:23.513,366] <inf> main: DISCOVERY_PROBE power_dbm=-4 attempt=3/3 seq=63
+[00:01:23.518,035] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=63 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-4 result=0
+[00:01:24.798,095] <inf> main: DISCOVERY_PROBE power_dbm=0 attempt=1/3 seq=64
+[00:01:24.801,177] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=64 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=0 result=0
+[00:01:26.256,927] <inf> main: DISCOVERY_PROBE power_dbm=0 attempt=2/3 seq=65
+[00:01:26.261,291] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=65 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=0 result=0
+[00:01:27.659,973] <inf> main: DISCOVERY_PROBE power_dbm=0 attempt=3/3 seq=66
+[00:01:27.663,696] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=66 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=0 result=0
+[00:01:28.923,309] <inf> main: DISCOVERY_PROBE power_dbm=4 attempt=1/3 seq=67
+[00:01:28.927,337] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=67 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=4 result=0
+[00:01:30.327,667] <inf> main: DISCOVERY_PROBE power_dbm=4 attempt=2/3 seq=68
+[00:01:30.331,695] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=68 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=4 result=0
+[00:01:31.650,726] <inf> main: DISCOVERY_PROBE power_dbm=4 attempt=3/3 seq=69
+[00:01:31.653,808] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=69 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=4 result=0
+[00:01:32.932,861] <inf> main: DISCOVERY_PROBE power_dbm=8 attempt=1/3 seq=70
+[00:01:32.936,248] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=70 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=8 result=0
+[00:01:34.298,889] <inf> main: DISCOVERY_PROBE power_dbm=8 attempt=2/3 seq=71
+[00:01:34.303,253] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=71 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=8 result=0
+[00:01:35.523,132] <inf> main: DISCOVERY_PROBE power_dbm=8 attempt=3/3 seq=72
+[00:01:35.527,496] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=72 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=8 result=0
+[00:01:35.874,298] <inf> main: DISCOVERY_EMPTY retry_after_ms=927

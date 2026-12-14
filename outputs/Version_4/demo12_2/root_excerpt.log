@@ -1,0 +1,15 @@
+[00:42:31.267,425] <inf> main: RX type=NETID_REQ src=1:3 dst=1:254 assigned=255:254 parent=1:3 seq=2 txn=2 state=CLUSTERHEAD uid=1cbd7e1b9accdb76 flags=0 rssi=-86 rssi_valid=1
+[00:42:31.267,517] <inf> main: NETID_REQ_ROOT router=1:3 joiner_uid=1cbd7e1b9accdb76 hop=2 txn=2
+[00:42:31.267,669] <inf> main: NETWORK_RESERVE network=2 clusterhead=2:254 router=1:3 uid=1cbd7e1b9accdb76 session=449629306 txn=2
+[00:42:31.270,843] <inf> main: TX type=NETID_RESP src=1:254 dst=1:3 assigned=2:254 parent=1:3 seq=2 txn=2 state=CLUSTERHEAD uid=1cbd7e1b9accdb76 flags=0 tx_dbm=8 result=0
+[00:42:31.274,505] <inf> main: RX type=JOIN_RESP src=1:3 dst=2:254 assigned=2:254 parent=1:3 seq=2 txn=2 state=CLUSTERHEAD uid=1cbd7e1b9accdb76 flags=0 rssi=-68 rssi_valid=1
+[00:42:31.308,105] <inf> main: RX type=JOIN_ACK src=2:254 dst=1:254 assigned=2:254 parent=1:3 seq=26 txn=2 state=CLUSTERHEAD uid=1cbd7e1b9accdb76 flags=0 rssi=-87 rssi_valid=1
+[00:42:31.308,227] <inf> main: NETWORK_ACTIVE network=2 clusterhead=2:254 router=1:3 hop=2 uid=1cbd7e1b9accdb76
+[00:42:32.300,781] <inf> main: REMOTE_NODE address=2:254 network=2 uid=1cbd7e1b9accdb76
+[00:42:34.791,381] <inf> main: ROOT_STATUS active_nodes=4 pending_joins=0 assigned_addresses=4 free_addresses=249 member_limit=253 networks=2 other_cluster_nodes=1 uid=aad29b2712797f66 session=2823796049
+[00:42:34.791,503] <inf> main: NETWORK id=2 clusterhead=2:254 router=1:3 hop=2 state=ACTIVE uid=1cbd7e1b9accdb76
+[00:42:34.791,687] <inf> main: TREE address=1:1 parent=1:254 hop=1 state=ACTIVE uid=b311f9a4769b66a0 received=2311 missing=116 quiet_ms=948 network=1 role=MEMBER
+[00:42:34.791,870] <inf> main: TREE address=1:2 parent=1:254 hop=1 state=ACTIVE uid=4af990155c3fd72e received=2149 missing=235 quiet_ms=556 network=1 role=MEMBER
+[00:42:34.792,022] <inf> main: TREE address=1:3 parent=1:254 hop=1 state=ACTIVE uid=b6e9a3dcf7ea7756 received=993 missing=94 quiet_ms=372 network=1 role=ROUTER
+[00:42:34.792,175] <inf> main: TREE address=1:4 parent=1:254 hop=1 state=ACTIVE uid=c0be0a54b95382c4 received=1052 missing=34 quiet_ms=412 network=1 role=MEMBER
+[00:42:34.792,388] <inf> main: TREE address=2:254 parent=1:3 hop=2 state=ACTIVE uid=1cbd7e1b9accdb76 received=3 missing=0 quiet_ms=471 network=2 role=CLUSTERHEAD

@@ -1,0 +1,28 @@
+[00:23:12.604,278] <inf> main: RELEASE address=3:1 state=ACTIVE uid=c0be0a54b95382c4 received=812 missing=140
+[00:23:13.555,114] <inf> main: RELEASE address=3:254 state=ACTIVE uid=b6e9a3dcf7ea7756 received=719 missing=236
+[00:23:13.555,206] <inf> main: RELEASE_NETWORK network=3 state=ACTIVE uid=b6e9a3dcf7ea7756
+[00:24:15.613,281] <inf> main: RX type=JOIN_REQ src=255:254 dst=1:254 assigned=255:254 parent=1:254 seq=2 txn=2 state=CLUSTERHEAD uid=b6e9a3dcf7ea7756 flags=0 rssi=-48 rssi_valid=1
+[00:24:15.613,494] <inf> main: RESERVE address=1:3 parent=1:254 uid=b6e9a3dcf7ea7756 session=1720502247 txn=2
+[00:24:15.616,699] <inf> main: TX type=JOIN_RESP src=1:254 dst=1:3 assigned=1:3 parent=1:254 seq=2 txn=2 state=CLUSTERHEAD uid=b6e9a3dcf7ea7756 flags=0 tx_dbm=8 result=0
+[00:24:15.642,852] <inf> main: RX type=JOIN_ACK src=1:3 dst=1:254 assigned=1:3 parent=1:254 seq=26 txn=2 state=CLUSTERHEAD uid=b6e9a3dcf7ea7756 flags=0 rssi=-48 rssi_valid=1
+[00:24:15.642,944] <inf> main: ACTIVE address=1:3 parent=1:254 hop=1 uid=b6e9a3dcf7ea7756
+[00:24:16.352,905] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=24 txn=0 state=CLUSTERHEAD uid=c0be0a54b95382c4 flags=0 rssi=-33 rssi_valid=1
+[00:24:16.378,265] <inf> main: RX type=HEARTBEAT src=1:3 dst=255:254 assigned=1:3 parent=1:254 seq=24 txn=0 state=CLUSTERHEAD uid=c0be0a54b95382c4 flags=1 rssi=-29 rssi_valid=1
+[00:24:16.378,356] <inf> main: DROP type=HEARTBEAT error=-22
+[00:24:16.404,876] <inf> main: TX type=HEARTBEAT src=1:254 dst=255:254 assigned=1:254 parent=1:254 seq=24 txn=0 state=CLUSTERHEAD uid=c0be0a54b95382c4 flags=1 tx_dbm=8 result=0
+[00:24:16.405,120] <inf> main: RX type=HEARTBEAT src=1:2 dst=255:254 assigned=1:2 parent=1:254 seq=24 txn=0 state=CLUSTERHEAD uid=c0be0a54b95382c4 flags=1 rssi=-67 rssi_valid=1
+[00:24:16.405,181] <inf> main: DROP type=HEARTBEAT error=-22
+[00:24:16.450,683] <inf> main: RX type=HEARTBEAT src=1:1 dst=255:254 assigned=1:1 parent=1:254 seq=24 txn=0 state=CLUSTERHEAD uid=c0be0a54b95382c4 flags=1 rssi=-60 rssi_valid=1
+[00:24:16.450,744] <inf> main: DROP type=HEARTBEAT error=-22
+[00:24:16.715,728] <inf> main: RX type=JOIN_REQ src=255:254 dst=1:254 assigned=255:254 parent=1:254 seq=2 txn=2 state=CLUSTERHEAD uid=c0be0a54b95382c4 flags=0 rssi=-52 rssi_valid=1
+[00:24:16.715,942] <inf> main: RESERVE address=1:4 parent=1:254 uid=c0be0a54b95382c4 session=1221267707 txn=2
+[00:24:16.719,451] <inf> main: TX type=JOIN_RESP src=1:254 dst=1:4 assigned=1:4 parent=1:254 seq=2 txn=2 state=CLUSTERHEAD uid=c0be0a54b95382c4 flags=0 tx_dbm=8 result=0
+[00:24:16.749,389] <inf> main: RX type=JOIN_ACK src=1:4 dst=1:254 assigned=1:4 parent=1:254 seq=26 txn=2 state=CLUSTERHEAD uid=c0be0a54b95382c4 flags=0 rssi=-52 rssi_valid=1
+[00:24:16.749,511] <inf> main: ACTIVE address=1:4 parent=1:254 hop=1 uid=c0be0a54b95382c4
+[00:24:17.748,046] <inf> main: ROOT_STATUS active_nodes=4 pending_joins=0 assigned_addresses=4 free_addresses=249 member_limit=253 networks=2 other_cluster_nodes=1 uid=aad29b2712797f66 session=2823796049
+[00:24:17.748,168] <inf> main: NETWORK id=2 clusterhead=2:254 router=1:1 hop=2 state=ACTIVE uid=1cbd7e1b9accdb76
+[00:24:17.748,352] <inf> main: TREE address=1:1 parent=1:254 hop=1 state=ACTIVE uid=b311f9a4769b66a0 received=1252 missing=90 quiet_ms=474 network=1 role=ROUTER
+[00:24:17.748,504] <inf> main: TREE address=1:2 parent=1:254 hop=1 state=ACTIVE uid=4af990155c3fd72e received=1177 missing=122 quiet_ms=269 network=1 role=MEMBER
+[00:24:17.748,657] <inf> main: TREE address=1:3 parent=1:254 hop=1 state=ACTIVE uid=b6e9a3dcf7ea7756 received=2 missing=0 quiet_ms=116 network=1 role=MEMBER
+[00:24:17.748,840] <inf> main: TREE address=1:4 parent=1:254 hop=1 state=ACTIVE uid=c0be0a54b95382c4 received=1 missing=0 quiet_ms=20 network=1 role=MEMBER
+[00:24:17.749,023] <inf> main: TREE address=2:254 parent=1:1 hop=2 state=ACTIVE uid=1cbd7e1b9accdb76 received=1063 missing=176 quiet_ms=244 network=2 role=CLUSTERHEAD

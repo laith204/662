@@ -1,0 +1,470 @@
+[00:00:46.721,099] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1232 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-75 rssi_valid=1
+[00:00:46.721,160] <inf> main: DROP type=PROBE error=-22
+[00:00:47.027,221] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=644 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-91 rssi_valid=1
+[00:00:47.027,282] <inf> main: DROP type=PROBE error=-22
+[00:00:47.289,337] <inf> main: DISCOVERY_PROBE power_dbm=-8 attempt=3/3 seq=36
+[00:00:47.292,419] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=36 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-8 result=0
+[00:00:48.289,184] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=645 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-92 rssi_valid=1
+[00:00:48.289,245] <inf> main: DROP type=PROBE error=-22
+[00:00:48.752,716] <inf> main: DISCOVERY_PROBE power_dbm=-4 attempt=1/3 seq=37
+[00:00:48.757,415] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=37 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-4 result=0
+[00:00:49.486,480] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1456 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-96 rssi_valid=1
+[00:00:49.486,572] <inf> main: DROP type=PROBE error=-22
+[00:00:49.715,972] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=646 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-92 rssi_valid=1
+[00:00:49.716,033] <inf> main: DROP type=PROBE error=-22
+[00:00:50.239,898] <inf> main: DISCOVERY_PROBE power_dbm=-4 attempt=2/3 seq=38
+[00:00:50.242,980] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=38 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-4 result=0
+[00:00:51.102,172] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=647 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-88 rssi_valid=1
+[00:00:51.102,264] <inf> main: DROP type=PROBE error=-22
+[00:00:51.525,421] <inf> main: DISCOVERY_PROBE power_dbm=-4 attempt=3/3 seq=39
+[00:00:51.528,808] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=39 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-4 result=0
+[00:00:51.956,390] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1458 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-96 rssi_valid=1
+[00:00:51.956,451] <inf> main: DROP type=PROBE error=-22
+[00:00:52.243,957] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1236 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-93 rssi_valid=1
+[00:00:52.244,018] <inf> main: DROP type=PROBE error=-22
+[00:00:52.511,108] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=648 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-89 rssi_valid=1
+[00:00:52.511,169] <inf> main: DROP type=PROBE error=-22
+[00:00:52.793,334] <inf> main: DISCOVERY_PROBE power_dbm=0 attempt=1/3 seq=40
+[00:00:52.796,112] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=40 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=0 result=0
+[00:00:53.660,919] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1237 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-93 rssi_valid=1
+[00:00:53.660,980] <inf> main: DROP type=PROBE error=-22
+[00:00:53.785,125] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=649 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-88 rssi_valid=1
+[00:00:53.785,186] <inf> main: DROP type=PROBE error=-22
+[00:00:54.208,374] <inf> main: DISCOVERY_PROBE power_dbm=0 attempt=2/3 seq=41
+[00:00:54.211,151] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=41 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=0 result=0
+[00:00:54.718,750] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1460 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-95 rssi_valid=1
+[00:00:54.718,811] <inf> main: DROP type=PROBE error=-22
+[00:00:55.046,234] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1238 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-95 rssi_valid=1
+[00:00:55.046,295] <inf> main: DROP type=PROBE error=-22
+[00:00:55.171,051] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=650 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-85 rssi_valid=1
+[00:00:55.171,112] <inf> main: DROP type=PROBE error=-22
+[00:00:55.473,449] <inf> main: DISCOVERY_PROBE power_dbm=0 attempt=3/3 seq=42
+[00:00:55.476,531] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=42 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=0 result=0
+[00:00:56.126,312] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1461 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-93 rssi_valid=1
+[00:00:56.126,403] <inf> main: DROP type=PROBE error=-22
+[00:00:56.473,022] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1239 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-91 rssi_valid=1
+[00:00:56.473,083] <inf> main: DROP type=PROBE error=-22
+[00:00:56.516,937] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=651 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-85 rssi_valid=1
+[00:00:56.516,998] <inf> main: DROP type=PROBE error=-22
+[00:00:56.678,344] <inf> main: DISCOVERY_PROBE power_dbm=4 attempt=1/3 seq=43
+[00:00:56.682,067] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=43 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=4 result=0
+[00:00:57.492,614] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1462 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-87 rssi_valid=1
+[00:00:57.492,706] <inf> main: DROP type=PROBE error=-22
+[00:00:57.757,843] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1240 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-89 rssi_valid=1
+[00:00:57.757,904] <inf> main: DROP type=PROBE error=-22
+[00:00:57.919,250] <inf> main: DISCOVERY_PROBE power_dbm=4 attempt=2/3 seq=44
+[00:00:57.922,637] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=44 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=4 result=0
+[00:00:58.028,869] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=652 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-84 rssi_valid=1
+[00:00:58.028,930] <inf> main: DROP type=PROBE error=-22
+[00:00:58.732,543] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1463 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-90 rssi_valid=1
+[00:00:58.732,635] <inf> main: DROP type=PROBE error=-22
+[00:00:59.040,252] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1241 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-92 rssi_valid=1
+[00:00:59.040,313] <inf> main: DROP type=PROBE error=-22
+[00:00:59.161,376] <inf> main: DISCOVERY_PROBE power_dbm=4 attempt=3/3 seq=45
+[00:00:59.165,100] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=45 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=4 result=0
+[00:00:59.309,722] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=653 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-80 rssi_valid=1
+[00:00:59.309,783] <inf> main: DROP type=PROBE error=-22
+[00:01:00.497,863] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1242 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-92 rssi_valid=1
+[00:01:00.497,955] <inf> main: DROP type=PROBE error=-22
+[00:01:00.602,233] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=654 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-79 rssi_valid=1
+[00:01:00.602,294] <inf> main: DROP type=PROBE error=-22
+[00:01:00.602,478] <inf> main: DISCOVERY_PROBE power_dbm=8 attempt=1/3 seq=46
+[00:01:00.606,231] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=46 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=8 result=0
+[00:01:01.578,948] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1465 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-83 rssi_valid=1
+[00:01:01.579,010] <inf> main: DROP type=PROBE error=-22
+[00:01:01.861,206] <inf> main: DISCOVERY_PROBE power_dbm=8 attempt=2/3 seq=47
+[00:01:01.865,570] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=47 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=8 result=0
+[00:01:01.971,496] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=655 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-79 rssi_valid=1
+[00:01:01.971,557] <inf> main: DROP type=PROBE error=-22
+[00:01:02.903,594] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1466 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-90 rssi_valid=1
+[00:01:02.903,686] <inf> main: DROP type=PROBE error=-22
+[00:01:03.266,418] <inf> main: DISCOVERY_PROBE power_dbm=8 attempt=3/3 seq=48
+[00:01:03.270,782] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=48 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=8 result=0
+[00:01:03.396,850] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=656 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-76 rssi_valid=1
+[00:01:03.396,942] <inf> main: DROP type=PROBE error=-22
+[00:01:03.460,662] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1244 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-87 rssi_valid=1
+[00:01:03.460,723] <inf> main: DROP type=PROBE error=-22
+[00:01:03.621,917] <inf> main: DISCOVERY_EMPTY retry_after_ms=845
+[00:01:04.330,169] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1467 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-89 rssi_valid=1
+[00:01:04.330,230] <inf> main: DROP type=PROBE error=-22
+[00:01:04.471,466] <inf> main: DISCOVERY_PROBE power_dbm=-20 attempt=1/3 seq=49
+[00:01:04.475,494] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=49 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-20 result=0
+[00:01:04.640,838] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=657 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-76 rssi_valid=1
+[00:01:04.640,899] <inf> main: DROP type=PROBE error=-22
+[00:01:04.887,786] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1245 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-87 rssi_valid=1
+[00:01:04.887,878] <inf> main: DROP type=PROBE error=-22
+[00:01:05.636,474] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1468 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-86 rssi_valid=1
+[00:01:05.636,566] <inf> main: DROP type=PROBE error=-22
+[00:01:05.938,873] <inf> main: DISCOVERY_PROBE power_dbm=-20 attempt=2/3 seq=50
+[00:01:05.943,237] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=50 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-20 result=0
+[00:01:05.988,433] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=658 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-75 rssi_valid=1
+[00:01:05.988,494] <inf> main: DROP type=PROBE error=-22
+[00:01:06.334,747] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1246 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-88 rssi_valid=1
+[00:01:06.334,808] <inf> main: DROP type=PROBE error=-22
+[00:01:06.903,015] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1469 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-84 rssi_valid=1
+[00:01:06.903,106] <inf> main: DROP type=PROBE error=-22
+[00:01:07.205,413] <inf> main: DISCOVERY_PROBE power_dbm=-20 attempt=3/3 seq=51
+[00:01:07.208,221] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=51 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-20 result=0
+[00:01:07.494,415] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=659 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-73 rssi_valid=1
+[00:01:07.494,476] <inf> main: DROP type=PROBE error=-22
+[00:01:08.421,203] <inf> main: DISCOVERY_PROBE power_dbm=-16 attempt=1/3 seq=52
+[00:01:08.424,072] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=52 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0
+[00:01:08.993,255] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=660 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-73 rssi_valid=1
+[00:01:08.993,316] <inf> main: DROP type=PROBE error=-22
+[00:01:09.057,037] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1248 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-86 rssi_valid=1
+[00:01:09.057,098] <inf> main: DROP type=PROBE error=-22
+[00:01:09.681,701] <inf> main: DISCOVERY_PROBE power_dbm=-16 attempt=2/3 seq=53
+[00:01:09.686,096] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=53 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0
+[00:01:10.334,228] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1249 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-85 rssi_valid=1
+[00:01:10.334,289] <inf> main: DROP type=PROBE error=-22
+[00:01:10.359,588] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=661 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-73 rssi_valid=1
+[00:01:10.359,649] <inf> main: DROP type=PROBE error=-22
+[00:01:11.185,699] <inf> main: DISCOVERY_PROBE power_dbm=-16 attempt=3/3 seq=54
+[00:01:11.189,758] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=54 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0
+[00:01:11.658,935] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1250 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-86 rssi_valid=1
+[00:01:11.658,996] <inf> main: DROP type=PROBE error=-22
+[00:01:11.682,403] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=662 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-69 rssi_valid=1
+[00:01:11.682,464] <inf> main: DROP type=PROBE error=-22
+[00:01:12.468,231] <inf> main: DISCOVERY_PROBE power_dbm=-12 attempt=1/3 seq=55
+[00:01:12.471,649] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=55 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-12 result=0
+[00:01:13.080,902] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1251 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-82 rssi_valid=1
+[00:01:13.080,963] <inf> main: DROP type=PROBE error=-22
+[00:01:13.164,825] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=663 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-69 rssi_valid=1
+[00:01:13.164,886] <inf> main: DROP type=PROBE error=-22
+[00:01:13.708,923] <inf> main: DISCOVERY_PROBE power_dbm=-12 attempt=2/3 seq=56
+[00:01:13.712,036] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=56 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-12 result=0
+[00:01:14.347,259] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1252 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-83 rssi_valid=1
+[00:01:14.347,320] <inf> main: DROP type=PROBE error=-22
+[00:01:14.532,806] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=664 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-69 rssi_valid=1
+[00:01:14.532,867] <inf> main: DROP type=PROBE error=-22
+[00:01:15.217,895] <inf> main: DISCOVERY_PROBE power_dbm=-12 attempt=3/3 seq=57
+[00:01:15.220,764] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=57 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-12 result=0
+[00:01:15.768,524] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1253 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-82 rssi_valid=1
+[00:01:15.768,585] <inf> main: DROP type=PROBE error=-22
+[00:01:15.852,447] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=665 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-66 rssi_valid=1
+[00:01:15.852,508] <inf> main: DROP type=PROBE error=-22
+[00:01:16.638,214] <inf> main: DISCOVERY_PROBE power_dbm=-8 attempt=1/3 seq=58
+[00:01:16.641,082] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=58 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-8 result=0
+[00:01:17.008,850] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1254 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-80 rssi_valid=1
+[00:01:17.008,911] <inf> main: DROP type=PROBE error=-22
+[00:01:17.133,056] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=666 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-66 rssi_valid=1
+[00:01:17.133,117] <inf> main: DROP type=PROBE error=-22
+[00:01:17.959,106] <inf> main: DISCOVERY_PROBE power_dbm=-8 attempt=2/3 seq=59
+[00:01:17.962,585] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=59 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-8 result=0
+[00:01:18.491,455] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1255 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-79 rssi_valid=1
+[00:01:18.491,516] <inf> main: DROP type=PROBE error=-22
+[00:01:18.575,988] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=667 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-67 rssi_valid=1
+[00:01:18.576,049] <inf> main: DROP type=PROBE error=-22
+[00:01:19.341,613] <inf> main: DISCOVERY_PROBE power_dbm=-8 attempt=3/3 seq=60
+[00:01:19.345,367] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=60 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-8 result=0
+[00:01:19.348,052] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1478 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-94 rssi_valid=1
+[00:01:19.348,114] <inf> main: DROP type=PROBE error=-22
+[00:01:19.855,865] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1256 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-80 rssi_valid=1
+[00:01:19.855,926] <inf> main: DROP type=PROBE error=-22
+[00:01:20.001,800] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=668 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-89 rssi_valid=1
+[00:01:20.001,861] <inf> main: DROP type=PROBE error=-22
+[00:01:20.644,836] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1479 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-93 rssi_valid=1
+[00:01:20.644,897] <inf> main: DROP type=PROBE error=-22
+[00:01:20.765,960] <inf> main: DISCOVERY_PROBE power_dbm=-4 attempt=1/3 seq=61
+[00:01:20.770,324] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=61 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-4 result=0
+[00:01:21.505,249] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=669 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-90 rssi_valid=1
+[00:01:21.505,310] <inf> main: DROP type=PROBE error=-22
+[00:01:21.967,895] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1480 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-93 rssi_valid=1
+[00:01:21.967,956] <inf> main: DROP type=PROBE error=-22
+[00:01:22.028,594] <inf> main: DISCOVERY_PROBE power_dbm=-4 attempt=2/3 seq=62
+[00:01:22.032,989] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=62 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-4 result=0
+[00:01:22.987,182] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=670 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-89 rssi_valid=1
+[00:01:22.987,243] <inf> main: DROP type=PROBE error=-22
+[00:01:23.412,384] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1481 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-94 rssi_valid=1
+[00:01:23.412,445] <inf> main: DROP type=PROBE error=-22
+[00:01:23.513,366] <inf> main: DISCOVERY_PROBE power_dbm=-4 attempt=3/3 seq=63
+[00:01:23.518,035] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=63 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-4 result=0
+[00:01:24.354,003] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=671 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-86 rssi_valid=1
+[00:01:24.354,095] <inf> main: DROP type=PROBE error=-22
+[00:01:24.636,718] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1482 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-90 rssi_valid=1
+[00:01:24.636,779] <inf> main: DROP type=PROBE error=-22
+[00:01:24.798,095] <inf> main: DISCOVERY_PROBE power_dbm=0 attempt=1/3 seq=64
+[00:01:24.801,177] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=64 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=0 result=0
+[00:01:25.576,416] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=672 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-85 rssi_valid=1
+[00:01:25.576,507] <inf> main: DROP type=PROBE error=-22
+[00:01:26.055,206] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1483 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-90 rssi_valid=1
+[00:01:26.055,267] <inf> main: DROP type=PROBE error=-22
+[00:01:26.256,927] <inf> main: DISCOVERY_PROBE power_dbm=0 attempt=2/3 seq=65
+[00:01:26.261,291] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=65 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=0 result=0
+[00:01:26.955,047] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=673 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-85 rssi_valid=1
+[00:01:26.955,108] <inf> main: DROP type=PROBE error=-22
+[00:01:27.317,291] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1484 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-92 rssi_valid=1
+[00:01:27.317,352] <inf> main: DROP type=PROBE error=-22
+[00:01:27.659,973] <inf> main: DISCOVERY_PROBE power_dbm=0 attempt=3/3 seq=66
+[00:01:27.663,696] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=66 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=0 result=0
+[00:01:28.338,226] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=674 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-81 rssi_valid=1
+[00:01:28.338,287] <inf> main: DROP type=PROBE error=-22
+[00:01:28.782,073] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1485 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-91 rssi_valid=1
+[00:01:28.782,135] <inf> main: DROP type=PROBE error=-22
+[00:01:28.923,309] <inf> main: DISCOVERY_PROBE power_dbm=4 attempt=1/3 seq=67
+[00:01:28.927,337] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=67 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=4 result=0
+[00:01:29.802,703] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=675 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-81 rssi_valid=1
+[00:01:29.802,795] <inf> main: DROP type=PROBE error=-22
+[00:01:30.186,401] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1486 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-89 rssi_valid=1
+[00:01:30.186,462] <inf> main: DROP type=PROBE error=-22
+[00:01:30.327,667] <inf> main: DISCOVERY_PROBE power_dbm=4 attempt=2/3 seq=68
+[00:01:30.331,695] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=68 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=4 result=0
+[00:01:30.639,343] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1264 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-94 rssi_valid=1
+[00:01:30.639,404] <inf> main: DROP type=PROBE error=-22
+[00:01:31.247,924] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=676 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-82 rssi_valid=1
+[00:01:31.248,016] <inf> main: DROP type=PROBE error=-22
+[00:01:31.610,168] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1487 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-88 rssi_valid=1
+[00:01:31.610,229] <inf> main: DROP type=PROBE error=-22
+[00:01:31.650,726] <inf> main: DISCOVERY_PROBE power_dbm=4 attempt=3/3 seq=69
+[00:01:31.653,808] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=69 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=4 result=0
+[00:01:31.940,032] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1265 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-95 rssi_valid=1
+[00:01:31.940,124] <inf> main: DROP type=PROBE error=-22
+[00:01:32.529,754] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=677 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-78 rssi_valid=1
+[00:01:32.529,815] <inf> main: DROP type=PROBE error=-22
+[00:01:32.932,861] <inf> main: DISCOVERY_PROBE power_dbm=8 attempt=1/3 seq=70
+[00:01:32.936,248] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=70 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=8 result=0
+[00:01:33.001,281] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1488 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-88 rssi_valid=1
+[00:01:33.001,342] <inf> main: DROP type=PROBE error=-22
+[00:01:33.388,580] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1266 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-96 rssi_valid=1
+[00:01:33.388,641] <inf> main: DROP type=PROBE error=-22
+[00:01:33.935,852] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=678 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-77 rssi_valid=1
+[00:01:33.935,913] <inf> main: DROP type=PROBE error=-22
+[00:01:34.278,472] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1489 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-77 rssi_valid=1
+[00:01:34.278,533] <inf> main: DROP type=PROBE error=-22
+[00:01:34.298,889] <inf> main: DISCOVERY_PROBE power_dbm=8 attempt=2/3 seq=71
+[00:01:34.303,253] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=71 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=8 result=0
+[00:01:34.651,519] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1267 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-88 rssi_valid=1
+[00:01:34.651,580] <inf> main: DROP type=PROBE error=-22
+[00:01:35.261,016] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=679 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-77 rssi_valid=1
+[00:01:35.261,108] <inf> main: DROP type=PROBE error=-22
+[00:01:35.523,132] <inf> main: DISCOVERY_PROBE power_dbm=8 attempt=3/3 seq=72
+[00:01:35.527,496] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=72 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=8 result=0
+[00:01:35.753,295] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1490 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-79 rssi_valid=1
+[00:01:35.753,356] <inf> main: DROP type=PROBE error=-22
+[00:01:35.874,298] <inf> main: DISCOVERY_EMPTY retry_after_ms=927
+[00:01:35.878,753] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1268 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-87 rssi_valid=1
+[00:01:35.878,814] <inf> main: DROP type=PROBE error=-22
+[00:01:36.750,427] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=680 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-74 rssi_valid=1
+[00:01:36.750,518] <inf> main: DROP type=PROBE error=-22
+[00:01:36.811,126] <inf> main: DISCOVERY_PROBE power_dbm=-20 attempt=1/3 seq=73
+[00:01:36.814,514] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=73 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-20 result=0
+[00:01:37.021,179] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1491 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-72 rssi_valid=1
+[00:01:37.021,240] <inf> main: DROP type=PROBE error=-22
+[00:01:37.125,549] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1269 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-83 rssi_valid=1
+[00:01:37.125,610] <inf> main: DROP type=PROBE error=-22
+[00:01:38.153,015] <inf> main: DISCOVERY_PROBE power_dbm=-20 attempt=2/3 seq=74
+[00:01:38.158,233] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=74 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-20 result=0
+[00:01:38.158,477] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=681 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-75 rssi_valid=1
+[00:01:38.158,538] <inf> main: DROP type=PROBE error=-22
+[00:01:38.363,891] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1492 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-72 rssi_valid=1
+[00:01:38.363,952] <inf> main: DROP type=PROBE error=-22
+[00:01:38.488,677] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1270 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-88 rssi_valid=1
+[00:01:38.488,739] <inf> main: DROP type=PROBE error=-22
+[00:01:39.400,665] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=682 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-74 rssi_valid=1
+[00:01:39.400,726] <inf> main: DROP type=PROBE error=-22
+[00:01:39.602,355] <inf> main: DISCOVERY_PROBE power_dbm=-20 attempt=3/3 seq=75
+[00:01:39.605,773] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=75 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-20 result=0
+[00:01:39.630,157] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1493 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-74 rssi_valid=1
+[00:01:39.630,249] <inf> main: DROP type=PROBE error=-22
+[00:01:39.775,726] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1271 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-84 rssi_valid=1
+[00:01:39.775,787] <inf> main: DROP type=PROBE error=-22
+[00:01:40.788,421] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=683 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-73 rssi_valid=1
+[00:01:40.788,482] <inf> main: DROP type=PROBE error=-22
+[00:01:40.849,121] <inf> main: DISCOVERY_PROBE power_dbm=-16 attempt=1/3 seq=76
+[00:01:40.852,539] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=76 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0
+[00:01:40.864,135] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1494 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-95 rssi_valid=1
+[00:01:40.864,196] <inf> main: DROP type=PROBE error=-22
+[00:01:41.272,552] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1272 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-81 rssi_valid=1
+[00:01:41.272,613] <inf> main: DROP type=PROBE error=-22
+[00:01:42.083,801] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1495 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-95 rssi_valid=1
+[00:01:42.083,892] <inf> main: DROP type=PROBE error=-22
+[00:01:42.103,607] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=684 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-72 rssi_valid=1
+[00:01:42.103,668] <inf> main: DROP type=PROBE error=-22
+[00:01:42.184,448] <inf> main: DISCOVERY_PROBE power_dbm=-16 attempt=2/3 seq=77
+[00:01:42.189,117] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=77 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0
+[00:01:42.577,667] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1273 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-82 rssi_valid=1
+[00:01:42.577,728] <inf> main: DROP type=PROBE error=-22
+[00:01:43.367,797] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1496 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-95 rssi_valid=1
+[00:01:43.367,858] <inf> main: DROP type=PROBE error=-22
+[00:01:43.408,355] <inf> main: DISCOVERY_PROBE power_dbm=-16 attempt=3/3 seq=78
+[00:01:43.412,719] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=78 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0
+[00:01:43.457,580] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=685 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-72 rssi_valid=1
+[00:01:43.457,672] <inf> main: DROP type=PROBE error=-22
+[00:01:44.025,238] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1274 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-84 rssi_valid=1
+[00:01:44.025,299] <inf> main: DROP type=PROBE error=-22
+[00:01:44.774,444] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1497 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-94 rssi_valid=1
+[00:01:44.774,505] <inf> main: DROP type=PROBE error=-22
+[00:01:44.855,316] <inf> main: DISCOVERY_PROBE power_dbm=-12 attempt=1/3 seq=79
+[00:01:44.858,398] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=79 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-12 result=0
+[00:01:44.963,684] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=686 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-68 rssi_valid=1
+[00:01:44.963,745] <inf> main: DROP type=PROBE error=-22
+[00:01:45.512,084] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1275 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-76 rssi_valid=1
+[00:01:45.512,145] <inf> main: DROP type=PROBE error=-22
+[00:01:46.261,657] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1498 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-94 rssi_valid=1
+[00:01:46.261,718] <inf> main: DROP type=PROBE error=-22
+[00:01:46.322,357] <inf> main: DISCOVERY_PROBE power_dbm=-12 attempt=2/3 seq=80
+[00:01:46.326,385] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=80 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-12 result=0
+[00:01:46.431,335] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=687 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-68 rssi_valid=1
+[00:01:46.431,396] <inf> main: DROP type=PROBE error=-22
+[00:01:46.919,677] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1276 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-75 rssi_valid=1
+[00:01:46.919,769] <inf> main: DROP type=PROBE error=-22
+[00:01:47.529,541] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1499 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-95 rssi_valid=1
+[00:01:47.529,602] <inf> main: DROP type=PROBE error=-22
+[00:01:47.570,098] <inf> main: DISCOVERY_PROBE power_dbm=-12 attempt=3/3 seq=81
+[00:01:47.573,486] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=81 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-12 result=0
+[00:01:47.699,218] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=688 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-68 rssi_valid=1
+[00:01:47.699,279] <inf> main: DROP type=PROBE error=-22
+[00:01:48.187,561] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1277 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-75 rssi_valid=1
+[00:01:48.187,622] <inf> main: DROP type=PROBE error=-22
+[00:01:48.895,935] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1500 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-92 rssi_valid=1
+[00:01:48.896,026] <inf> main: DROP type=PROBE error=-22
+[00:01:48.956,634] <inf> main: DISCOVERY_PROBE power_dbm=-8 attempt=1/3 seq=82
+[00:01:48.960,357] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=82 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-8 result=0
+[00:01:49.187,164] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=689 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-66 rssi_valid=1
+[00:01:49.187,255] <inf> main: DROP type=PROBE error=-22
+[00:01:49.514,709] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1278 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-72 rssi_valid=1
+[00:01:49.514,801] <inf> main: DROP type=PROBE error=-22
+[00:01:50.285,339] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1501 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-91 rssi_valid=1
+[00:01:50.285,430] <inf> main: DROP type=PROBE error=-22
+[00:01:50.285,614] <inf> main: DISCOVERY_PROBE power_dbm=-8 attempt=2/3 seq=83
+[00:01:50.288,482] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=83 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-8 result=0
+[00:01:50.392,822] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=690 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-65 rssi_valid=1
+[00:01:50.392,883] <inf> main: DROP type=PROBE error=-22
+[00:01:50.900,299] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1279 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-73 rssi_valid=1
+[00:01:50.900,360] <inf> main: DROP type=PROBE error=-22
+[00:01:51.508,209] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1502 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-92 rssi_valid=1
+[00:01:51.508,300] <inf> main: DROP type=PROBE error=-22
+[00:01:51.568,939] <inf> main: DISCOVERY_PROBE power_dbm=-8 attempt=3/3 seq=84
+[00:01:51.573,944] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=84 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-8 result=0
+[00:01:51.619,476] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=691 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-65 rssi_valid=1
+[00:01:51.619,537] <inf> main: DROP type=PROBE error=-22
+[00:01:52.289,093] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1280 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-74 rssi_valid=1
+[00:01:52.289,154] <inf> main: DROP type=PROBE error=-22
+[00:01:52.756,683] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1503 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-87 rssi_valid=1
+[00:01:52.756,744] <inf> main: DROP type=PROBE error=-22
+[00:01:52.938,232] <inf> main: DISCOVERY_PROBE power_dbm=-4 attempt=1/3 seq=85
+[00:01:52.941,314] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=85 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-4 result=0
+[00:01:53.006,652] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=692 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-89 rssi_valid=1
+[00:01:53.006,713] <inf> main: DROP type=PROBE error=-22
+[00:01:54.396,667] <inf> main: DISCOVERY_PROBE power_dbm=-4 attempt=2/3 seq=86
+[00:01:54.401,062] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=86 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-4 result=0
+[00:01:54.445,007] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=693 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-88 rssi_valid=1
+[00:01:54.445,068] <inf> main: DROP type=PROBE error=-22
+[00:01:55.473,480] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1505 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-87 rssi_valid=1
+[00:01:55.473,571] <inf> main: DROP type=PROBE error=-22
+[00:01:55.715,454] <inf> main: DISCOVERY_PROBE power_dbm=-4 attempt=3/3 seq=87
+[00:01:55.720,123] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=87 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-4 result=0
+[00:01:55.825,439] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=694 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-89 rssi_valid=1
+[00:01:55.825,500] <inf> main: DROP type=PROBE error=-22
+[00:01:56.274,108] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1283 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-96 rssi_valid=1
+[00:01:56.274,169] <inf> main: DROP type=PROBE error=-22
+[00:01:56.802,734] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1506 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-87 rssi_valid=1
+[00:01:56.802,825] <inf> main: DROP type=PROBE error=-22
+[00:01:57.185,699] <inf> main: DISCOVERY_PROBE power_dbm=0 attempt=1/3 seq=88
+[00:01:57.190,063] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=88 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=0 result=0
+[00:01:57.274,566] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=695 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-85 rssi_valid=1
+[00:01:57.274,627] <inf> main: DROP type=PROBE error=-22
+[00:01:57.580,322] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1284 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-93 rssi_valid=1
+[00:01:57.580,383] <inf> main: DROP type=PROBE error=-22
+[00:01:58.049,163] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1507 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-86 rssi_valid=1
+[00:01:58.049,255] <inf> main: DROP type=PROBE error=-22
+[00:01:58.432,128] <inf> main: DISCOVERY_PROBE power_dbm=0 attempt=2/3 seq=89
+[00:01:58.435,546] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=89 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=0 result=0
+[00:01:58.682,128] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=696 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-85 rssi_valid=1
+[00:01:58.682,189] <inf> main: DROP type=PROBE error=-22
+[00:01:58.988,830] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1285 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-94 rssi_valid=1
+[00:01:58.988,891] <inf> main: DROP type=PROBE error=-22
+[00:01:59.537,933] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1508 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-85 rssi_valid=1
+[00:01:59.538,024] <inf> main: DROP type=PROBE error=-22
+[00:01:59.820,190] <inf> main: DISCOVERY_PROBE power_dbm=0 attempt=3/3 seq=90
+[00:01:59.823,577] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=90 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=0 result=0
+[00:02:00.091,278] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=697 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-85 rssi_valid=1
+[00:02:00.091,339] <inf> main: DROP type=PROBE error=-22
+[00:02:00.235,626] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1286 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-92 rssi_valid=1
+[00:02:00.235,687] <inf> main: DROP type=PROBE error=-22
+[00:02:00.764,556] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1509 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-77 rssi_valid=1
+[00:02:00.764,617] <inf> main: DROP type=PROBE error=-22
+[00:02:01.107,238] <inf> main: DISCOVERY_PROBE power_dbm=4 attempt=1/3 seq=91
+[00:02:01.111,907] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=91 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=4 result=0
+[00:02:01.339,355] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=698 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-82 rssi_valid=1
+[00:02:01.339,416] <inf> main: DROP type=PROBE error=-22
+[00:02:01.504,425] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1287 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-87 rssi_valid=1
+[00:02:01.504,486] <inf> main: DROP type=PROBE error=-22
+[00:02:02.052,856] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1510 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-78 rssi_valid=1
+[00:02:02.052,917] <inf> main: DROP type=PROBE error=-22
+[00:02:02.516,387] <inf> main: DISCOVERY_PROBE power_dbm=4 attempt=2/3 seq=92
+[00:02:02.519,165] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=92 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=4 result=0
+[00:02:02.725,158] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1288 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-87 rssi_valid=1
+[00:02:02.725,219] <inf> main: DROP type=PROBE error=-22
+[00:02:02.829,833] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=699 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-80 rssi_valid=1
+[00:02:02.829,895] <inf> main: DROP type=PROBE error=-22
+[00:02:03.313,232] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1511 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-78 rssi_valid=1
+[00:02:03.313,323] <inf> main: DROP type=PROBE error=-22
+[00:02:03.942,840] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1289 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-87 rssi_valid=1
+[00:02:03.942,901] <inf> main: DROP type=PROBE error=-22
+[00:02:03.983,398] <inf> main: DISCOVERY_PROBE power_dbm=4 attempt=3/3 seq=93
+[00:02:03.987,121] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=93 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=4 result=0
+[00:02:04.333,770] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=700 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-80 rssi_valid=1
+[00:02:04.333,862] <inf> main: DROP type=PROBE error=-22
+[00:02:04.797,088] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1512 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-75 rssi_valid=1
+[00:02:04.797,149] <inf> main: DROP type=PROBE error=-22
+[00:02:05.244,476] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1290 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-85 rssi_valid=1
+[00:02:05.244,537] <inf> main: DROP type=PROBE error=-22
+[00:02:05.405,914] <inf> main: DISCOVERY_PROBE power_dbm=8 attempt=1/3 seq=94
+[00:02:05.408,996] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=94 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=8 result=0
+[00:02:05.776,763] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=701 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-78 rssi_valid=1
+[00:02:05.776,824] <inf> main: DROP type=PROBE error=-22
+[00:02:06.200,073] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1513 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-78 rssi_valid=1
+[00:02:06.200,134] <inf> main: DROP type=PROBE error=-22
+[00:02:06.643,432] <inf> main: DISCOVERY_PROBE power_dbm=8 attempt=2/3 seq=95
+[00:02:06.647,186] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=95 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=8 result=0
+[00:02:06.713,165] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1291 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-84 rssi_valid=1
+[00:02:06.713,226] <inf> main: DROP type=PROBE error=-22
+[00:02:07.181,640] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=702 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-77 rssi_valid=1
+[00:02:07.181,701] <inf> main: DROP type=PROBE error=-22
+[00:02:07.665,161] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1514 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-79 rssi_valid=1
+[00:02:07.665,222] <inf> main: DROP type=PROBE error=-22
+[00:02:07.947,418] <inf> main: DISCOVERY_PROBE power_dbm=8 attempt=3/3 seq=96
+[00:02:07.952,087] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=96 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=8 result=0
+[00:02:08.016,448] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1292 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-84 rssi_valid=1
+[00:02:08.016,510] <inf> main: DROP type=PROBE error=-22
+[00:02:08.298,553] <inf> main: DISCOVERY_EMPTY retry_after_ms=1055
+[00:02:08.423,553] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=703 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-78 rssi_valid=1
+[00:02:08.423,614] <inf> main: DROP type=PROBE error=-22
+[00:02:09.068,145] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1515 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-76 rssi_valid=1
+[00:02:09.068,206] <inf> main: DROP type=PROBE error=-22
+[00:02:09.335,235] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1293 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-81 rssi_valid=1
+[00:02:09.335,327] <inf> main: DROP type=PROBE error=-22
+[00:02:09.355,651] <inf> main: DISCOVERY_PROBE power_dbm=-20 attempt=1/3 seq=97
+[00:02:09.358,734] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=97 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-20 result=0
+[00:02:09.827,850] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=704 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-75 rssi_valid=1
+[00:02:09.827,911] <inf> main: DROP type=PROBE error=-22
+[00:02:10.551,696] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1516 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-75 rssi_valid=1
+[00:02:10.551,788] <inf> main: DROP type=PROBE error=-22
+[00:02:10.738,555] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1294 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-81 rssi_valid=1
+[00:02:10.738,616] <inf> main: DROP type=PROBE error=-22
+[00:02:10.779,083] <inf> main: DISCOVERY_PROBE power_dbm=-20 attempt=2/3 seq=98
+[00:02:10.784,088] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=98 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-20 result=0
+[00:02:11.211,029] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=705 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-75 rssi_valid=1
+[00:02:11.211,090] <inf> main: DROP type=PROBE error=-22
+[00:02:12.016,998] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1517 txn=0 state=PROBING uid=4af990155c3fd72e flags=0 rssi=-75 rssi_valid=1
+[00:02:12.017,089] <inf> main: DROP type=PROBE error=-22
+[00:02:12.040,771] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1295 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-81 rssi_valid=1
+[00:02:12.040,832] <inf> main: DROP type=PROBE error=-22
+[00:02:12.222,320] <inf> main: DISCOVERY_PROBE power_dbm=-20 attempt=3/3 seq=99
+[00:02:12.225,402] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=99 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-20 result=0
+[00:02:12.450,897] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=706 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-75 rssi_valid=1
+[00:02:12.450,958] <inf> main: DROP type=PROBE error=-22
+[00:02:13.446,136] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1296 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-79 rssi_valid=1
+[00:02:13.446,197] <inf> main: DROP type=PROBE error=-22
+[00:02:13.466,552] <inf> main: DISCOVERY_PROBE power_dbm=-16 attempt=1/3 seq=100
+[00:02:13.469,360] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=100 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0
+[00:02:13.714,691] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=707 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-72 rssi_valid=1
+[00:02:13.714,752] <inf> main: DROP type=PROBE error=-22
+[00:02:14.746,520] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=1297 txn=0 state=PROBING uid=c0be0a54b95382c4 flags=0 rssi=-79 rssi_valid=1
+[00:02:14.746,582] <inf> main: DROP type=PROBE error=-22
+[00:02:14.766,937] <inf> main: DISCOVERY_PROBE power_dbm=-16 attempt=2/3 seq=101
+[00:02:14.770,660] <inf> main: TX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=101 txn=0 state=PROBING uid=1cbd7e1b9accdb76 flags=0 tx_dbm=-16 result=0
+[00:02:15.137,786] <inf> main: RX type=PROBE src=255:254 dst=255:255 assigned=255:254 parent=255:254 seq=708 txn=0 state=PROBING uid=b6e9a3dcf7ea7756 flags=0 rssi=-72 rssi_valid=1
+[00:02:15.137,847] <inf> main: DROP type=PROBE error=-22
+[00:02:16.125,000] <inf> main: DISCOVERY_PROBE power_dbm=-16 attempt=3/3 s
